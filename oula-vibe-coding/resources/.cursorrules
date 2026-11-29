@@ -1,0 +1,203 @@
+# 欧拉设计系统 — Vibe Coding 规则
+
+> 本规则适用于使用 oula-vibe-coding skill 生成的离线 HTML 页面。
+> 样式三层架构：theme-variables.css + theme-variables-ext.css（CSS变量） → Antd ConfigProvider token（Antd主题） → theme-override.css + oula-patterns.css（CSS覆盖）
+
+---
+
+## 一、强制约束
+
+### 1. 禁止硬编码颜色
+所有颜色必须引用 `theme-variables.css` / `theme-variables-ext.css` 中的 CSS 变量，禁止直接写 HEX/RGB 值。
+
+**常用颜色速查：**
+| 用途 | 变量 | 值 |
+|------|------|-----|
+| 强调文字 | `var(--color-text-strong)` | #262626 |
+| 正文文字 | `var(--color-text)` | #595959 |
+| 辅助文字 | `var(--color-text-muted)` | #8C8C8C |
+| 主色(金) | `var(--color-primary-6)` | #D68E10 |
+| 蓝色辅色 | `var(--color-secondary-6)` | #296CD1 |
+| 成功 | `var(--color-success-6)` | #00B99A |
+| 警告 | `var(--color-warning-6)` | #F77224 |
+| 错误 | `var(--color-error-6)` | #F54940 |
+| 上涨/正收益 | `var(--color-rise)` | #F54940 |
+| 下跌/负收益 | `var(--color-fall)` | #00B99A |
+| 边框 | `var(--color-border)` | #D9D9D9 |
+| 浅边框 | `var(--color-border-soft)` | #E5E5E5 |
+| 页面背景 | `var(--color-bg-page)` | #FAFAFA |
+| 卡片背景 | `var(--color-bg-card)` | #FFFFFF |
+| 浅灰背景 | `var(--color-bg-muted)` | #F5F5F5 |
+
+### 2. 禁止硬编码间距
+| 值 | 变量 |
+|----|------|
+| 4px | `var(--space-xs)` |
+| 8px | `var(--space-sm)` |
+| 12px | `var(--space-md)` |
+| 16px | `var(--space-base)` |
+| 20px | `var(--space-lg)` |
+| 24px | `var(--space-xl)` |
+| 32px | `var(--space-2xl)` |
+
+### 3. 圆角只用两档
+- 按钮/输入框 → `var(--radius-button)` = 4px
+- 卡片/弹窗 → `var(--radius-card)` = 8px
+
+### 4. 阴影
+- 卡片 → `var(--shadow-card)`
+- 浮层 → `var(--shadow-medium)`
+- 弹窗 → `var(--shadow-heavy)`
+
+### 5. 禁止使用 emoji 图标（铁律）
+生成的页面中**禁止使用任何 emoji 图标装饰**。包括但不限于：
+`📧📋📨🔍📰🤖✏🆕➕💬📎⬇✓⚠⚙💾📁✕` 等。
+所有 UI 元素（按钮、标签、标题、菜单项、Tabs 标签等）均不得使用 emoji 字符。
+如果需要图标，应使用 Ant Design 内置的图标组件（如 `<Button icon={<SearchOutlined />}>`）或纯文字描述。
+
+### 6. 必须使用 Antd 原生组件（铁律）
+- 日期选择：用 `DatePicker`/`RangePicker`，禁止 `<input type="date">`
+- 开关：用 `Switch`，禁止自定义 div
+- 下拉：用 `Select`，禁止 `<select>`
+- 弹窗：用 `Modal`，禁止自定义 div
+- 凡是 Antd 有对应组件的一律用组件，配合 dayjs 使用正确 API
+
+### 7. 按钮尺寸必须合理统一（铁律）
+- 页面主操作按钮（查询、导出、保存、确认等）使用默认尺寸（32px），不要用 `size="small"`
+- 只有表格行内操作、Card title 区辅助按钮可用 `size="small"`
+- 同一区域内按钮尺寸必须一致
+
+### 8. 布局对齐必须整齐均衡（铁律）
+- 筛选栏用 `Form layout="inline"` + `Form.Item` 包裹
+- 标签文字统一 12px + fontWeight:500
+- 间距用 `var(--space-*)` 变量，禁止硬编码数字（如 `marginBottom:4`）
+- Checkbox 组用 `Checkbox.Group` 包裹
+- 左右分栏 padding 要一致
+
+---
+
+## 二、主题色 — 金色渐变系统
+
+**本设计系统的主色是金色，不是蓝色。**
+
+### 渐变色板（135deg）
+| 状态 | 变量 | 起止色 |
+|------|------|--------|
+| 默认 | `var(--gradient-primary-1)` | #F9DF9C → #EBC07B |
+| hover | `var(--gradient-primary-2)` | #FAE7B9 → #F1D3A2 |
+| active | `var(--gradient-primary-3)` | #DAC288 → #CEA86C |
+| disabled | `var(--gradient-primary-4)` | #FCF0D2 → #F5E2C3 |
+
+### 主色色阶（10级，seed=#D68E10）
+`--color-primary-1`(#FFFAE6) → `--color-primary-6`(#D68E10) → `--color-primary-10`(#3D1F00)
+
+---
+
+## 三、按钮规范
+
+| 类型 | 背景 | 文字色 |
+|------|------|--------|
+| **主按钮** | 金色渐变 | 深金色 `--color-primary-7`(#B06B04)，**不是白色** |
+| **次按钮** | 白色 | #262626 |
+| **危险按钮** | 粉红 | 白色 |
+| **文字按钮** | 透明 | #262626 |
+
+规则：
+- 同一操作区域最多 1 个主按钮
+- 主按钮文字色是深金色，不是白色
+- 次按钮 hover 是中性灰变化，不是变成主色
+
+---
+
+## 四、标签(Tag)规范
+
+- 高度 20px，胶囊圆角 56px，字号 12px
+- **默认优先使用无填充（线框型）标签**：`<Tag color="green">`，无需任何额外 className
+- 仅在有明确设计需求时才使用填色型：`<Tag color="green" className="tag-filled">`
+- 可点击：添加 `className="tag-clickable"`（CSS 会自动生成 `>` 箭头，无需在文字中写箭头）
+- 可点击标签文字示例：`查看报告`，**不要写** `查看报告 →` 或 `查看报告 >`
+- **黄色标签用 `color="gold"`**，颜色值使用 gold-7(#D48806) 色板，不是 primary 金色
+
+---
+
+## 五、进度条(Progress)规范
+
+- 正常/活跃状态：金色渐变（自动由 CSS 覆盖）
+- exception 状态：错误色 `var(--color-error-6)`
+- success 状态：成功色 `var(--color-success-6)`
+- 轨道背景：`var(--neutral-bg-light)` (#F5F5F5)
+
+---
+
+## 六、Statistic 组件规范
+
+- 百分比用 `suffix="%"`，不用 `prefix`
+- 币种符号用 `prefix="￥"` 或 `prefix="$"`
+- 单位在数字后：`suffix="万元"` / `suffix="份"`
+- 正确示例：`<Statistic title="涨幅" value={12.5} suffix="%" />`
+- **禁止**将 `%` 拼接在 `value` 内，必须使用 `suffix` 属性
+
+---
+
+## 七、页面风格约束
+
+### AI 只需关注
+页面头、内容区块（Card）、表单、表格、按钮
+
+### 不需要写
+- ❌ 面包屑（Breadcrumb）
+- ❌ 顶部导航（TopNav）
+- ❌ 侧边导航（SideNav）
+- ❌ Layout 壳子
+
+### 页面结构
+1. 页面头（标题 + 操作按钮，flex space-between align-items: center）
+2. 内容区块（Card 包裹）
+
+### 间距节奏
+- 容器内边距：12px 20px
+- 区块之间：16px
+- 卡片内元素：12px
+- 按钮组：8px
+
+### 信息层级
+- 页面标题：20px/600，`--color-text-strong`
+- 卡片标题：16px/600，`--color-text-strong`
+- 正文：14px，`--color-text`
+- 辅助：12px，`--color-text-muted`
+
+### 金融语义色（A股惯例）
+- 上涨 → **红色** `var(--color-rise)`
+- 下跌 → **绿色** `var(--color-fall)`
+
+---
+
+## 八、不要做的事
+
+- ❌ 不要给 Antd 组件写内联 style 覆盖颜色（主题已注入）
+- ❌ 不要硬编码颜色/间距
+- ❌ 不要用透明度做文字层级区分
+- ❌ 不要给 Card 写额外圆角和阴影（主题已注入）
+- ❌ 不要写导航/面包屑/Layout
+
+---
+
+## 九、正确 vs 错误
+
+```css
+/* ✅ 正确 */
+.my-card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: var(--space-xl);
+}
+
+/* ❌ 错误 — 硬编码 */
+.my-card {
+  background: #fff;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  padding: 24px;
+}
+```

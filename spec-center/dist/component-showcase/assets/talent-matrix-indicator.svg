@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" width="10.1552734375" height="16" viewBox="0 0 10.1552734375 16">
+  <defs>
+    <linearGradient x1="0.5003669857978821" y1="-0.00022000000171829015" x2="1.111664877796357" y2="1.0203741699045166" id="talent_indicator_primary">
+      <stop offset="0%" stop-color="#4764FB"/>
+      <stop offset="100%" stop-color="#4EF1FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient x1="0.11436399817466736" y1="0.03358900174498558" x2="0.23696898802391073" y2="0.8917695910641924" id="talent_indicator_mask_fill">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="talent_indicator_mask" maskUnits="userSpaceOnUse" x="-1.3388671875" y="0" width="12.993190288543701" height="16">
+      <path d="M0 11.783552C0 13.532192 1.9882333 14.538144 3.3970494 13.502304L7.9697299 10.14024C9.0829372 9.321744 9.1362619 7.677104 8.0784216 6.788208L3.5057511 2.9458399C2.1178751 1.779632 0 2.766304 0 4.5791202V11.783552Z" fill="url(#talent_indicator_mask_fill)"/>
+    </mask>
+    <filter id="talent_indicator_blur_a" x="-0.52346" y="-0.490506" width="2.04692" height="1.981012"><feGaussianBlur stdDeviation="0.78481"/></filter>
+    <filter id="talent_indicator_blur_b" x="-0.52346" y="-0.490506" width="2.04692" height="1.981012"><feGaussianBlur stdDeviation="0.78481"/></filter>
+  </defs>
+  <path d="M0 11.783552C0 13.532192 1.9882333 14.538144 3.3970494 13.502304L7.9697299 10.14024C9.0829372 9.321744 9.1362619 7.677104 8.0784216 6.788208L3.5057511 2.9458399C2.1178751 1.779632 0 2.766304 0 4.5791202V11.783552Z" fill="url(#talent_indicator_primary)"/>
+  <g mask="url(#talent_indicator_mask)">
+    <path d="M8.655775 13.866797C6.999725 13.866797 5.657227 12.434106 5.657227 10.666797S6.999725 7.466797 8.655775 7.466797s2.998548 1.432691 2.998548 3.2-1.342498 3.2-2.998548 3.2Z" fill="#45FFCE" fill-opacity=".9" filter="url(#talent_indicator_blur_a)"/>
+    <path d="M1.659681 6.400001C.003631 6.400001-1.338867 4.96731-1.338867 3.2S.003631 0 1.659681 0 4.658229 1.432691 4.658229 3.2 3.315732 6.400001 1.659681 6.400001Z" fill="#9180F0" fill-opacity=".9" filter="url(#talent_indicator_blur_b)"/>
+  </g>
+</svg>

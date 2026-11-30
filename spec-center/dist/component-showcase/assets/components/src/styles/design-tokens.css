@@ -1,0 +1,500 @@
+/**
+ * 南方基金 智慧办公 — Design Tokens v2.0
+ * 来源: MasterGo fileId=191527679881004
+ * 唯一真相源：所有颜色/间距/圆角/阴影/字体值一律引用此文件
+ */
+
+:root {
+
+  /* ============================================================
+   * 1. 主色 Brand (10阶)
+   * MasterGo board: Color 颜色 (0:1973)
+   * ============================================================ */
+  --color-brand-1: #fffae6;
+  --color-brand-2: #ffeeb5;
+  --color-brand-3: #fcde8b;
+  --color-brand-4: #f0c45d;
+  --color-brand-5: #e3a934;
+  --color-brand-6: #d68e10; /* 主色 */
+  --color-brand-7: #b06b04;
+  --color-brand-8: #8a4e00;
+  --color-brand-9: #703f00;
+  --color-brand-10: #703f00;
+
+  /* ============================================================
+   * 2. 中性色 Neutral (10阶)
+   * ============================================================ */
+  --color-g0: #FFFFFF;
+  --color-g1: #F5F7FA;
+  --color-g2: #F2F4F7;
+  --color-g3: #EBEDF0;
+  --color-g4: #DFE2E8;
+  --color-g5: #C9CED6;
+  --color-g6: #929AA6;
+  --color-g7: #5F6A7A;
+  --color-g8: #1F2733;
+  --color-g9: #262626;
+
+  /* ============================================================
+   * 3. 功能色 Error (10阶)
+   * ============================================================ */
+  --color-error-1: #FFECE8;
+  --color-error-2: #FDCDC5;
+  --color-error-3: #FBACA3;
+  --color-error-4: #F98981;
+  --color-error-5: #F76560;
+  --color-error-6: #F53F3F;
+  --color-error-7: #CB272D;
+  --color-error-8: #A1141A;
+  --color-error-9: #770708;
+  --color-error-10: #4D000A;
+
+  /* ============================================================
+   * 4. 功能色 Warning (10阶)
+   * ============================================================ */
+  --color-warning-1: #FFF7E8;
+  --color-warning-2: #FFE4BA;
+  --color-warning-3: #FFCF8B;
+  --color-warning-4: #FFB65D;
+  --color-warning-5: #FF9A2E;
+  --color-warning-6: #FF7D00;
+  --color-warning-7: #D25F00;
+  --color-warning-8: #A64500;
+  --color-warning-9: #792E00;
+  --color-warning-10: #4D1B00;
+
+  /* ============================================================
+   * 5. 功能色 Success (10阶)
+   * ============================================================ */
+  --color-success-1: #E8FFEA;
+  --color-success-2: #C3F4CC;
+  --color-success-3: #9DE9AD;
+  --color-success-4: #78DE8F;
+  --color-success-5: #52D370;
+  --color-success-6: #00B42A;
+  --color-success-7: #009A29;
+  --color-success-8: #007D1F;
+  --color-success-9: #006115;
+  --color-success-10: #004D1C;
+
+  /* ============================================================
+   * 6. 辅助色 — 柠檬黄 LimeYellow (10阶)
+   * ============================================================ */
+  --color-lemon-1: #FEFBE8;
+  --color-lemon-2: #FBFBA4;
+  --color-lemon-3: #F8F870;
+  --color-lemon-4: #F5F540;
+  --color-lemon-5: #F2F21A;
+  --color-lemon-6: #F5D300;
+  --color-lemon-7: #C9AD00;
+  --color-lemon-8: #9E8800;
+  --color-lemon-9: #736400;
+  --color-lemon-10: #483F00;
+
+  /* ============================================================
+   * 7. 辅助色 — 黄色 Yellow (10阶)
+   * ============================================================ */
+  --color-yellow-1: #FFFCE8;
+  --color-yellow-2: #FFF3BA;
+  --color-yellow-3: #FFE97E;
+  --color-yellow-4: #FFD85C;
+  --color-yellow-5: #FFCB36;
+  --color-yellow-6: #F7BA1E;
+  --color-yellow-7: #D49B00;
+  --color-yellow-8: #AD7C00;
+  --color-yellow-9: #875E00;
+  --color-yellow-10: #614000;
+
+  /* ============================================================
+   * 8. 辅助色 — 青色 Cyan (10阶)
+   * ============================================================ */
+  --color-cyan-1: #E8FFFB;
+  --color-cyan-2: #B5F5EC;
+  --color-cyan-3: #7BE4DA;
+  --color-cyan-4: #45D0C8;
+  --color-cyan-5: #1EBCB8;
+  --color-cyan-6: #14C9C9;
+  --color-cyan-7: #0A9F9F;
+  --color-cyan-8: #057676;
+  --color-cyan-9: #024F4F;
+  --color-cyan-10: #002A2A;
+
+  /* ============================================================
+   * 9. 辅助色 — 紫色 Purple (10阶)
+   * ============================================================ */
+  --color-purple-1: #F5E8FF;
+  --color-purple-2: #E3C6FF;
+  --color-purple-3: #CDA0FF;
+  --color-purple-4: #B478FF;
+  --color-purple-5: #9C53F0;
+  --color-purple-6: #722ED1;
+  --color-purple-7: #5A1CAA;
+  --color-purple-8: #430E84;
+  --color-purple-9: #2D055E;
+  --color-purple-10: #1A003A;
+
+  /* ============================================================
+   * 10. 辅助色 — 蓝紫色 BlueViolet / Indigo (10阶)
+   * ============================================================ */
+  --color-indigo-1: #EEF2FE;
+  --color-indigo-2: #CFDAFD;
+  --color-indigo-3: #A9BFFB;
+  --color-indigo-4: #82A3FA;
+  --color-indigo-5: #5F88FA;
+  --color-indigo-6: #3B6DFA;
+  --color-indigo-7: #2454D8;
+  --color-indigo-8: #123CB4;
+  --color-indigo-9: #062690;
+  --color-indigo-10: #01136A;
+
+  /* ============================================================
+   * 11. 辅助色 — 淡蓝色 LightBlue (10阶)
+   * ============================================================ */
+  --color-light-blue-1: #E8F7FF;
+  --color-light-blue-2: #BAE8FF;
+  --color-light-blue-3: #87D4FA;
+  --color-light-blue-4: #55BCEF;
+  --color-light-blue-5: #29A5E2;
+  --color-light-blue-6: #0FC6C2;
+  --color-light-blue-7: #0A9EA4;
+  --color-light-blue-8: #067680;
+  --color-light-blue-9: #034F59;
+  --color-light-blue-10: #012B35;
+
+  /* ============================================================
+   * 12. 辅助色 — 品红色 Magenta (10阶)
+   * ============================================================ */
+  --color-magenta-1: #FFE8FB;
+  --color-magenta-2: #FFC2F0;
+  --color-magenta-3: #FF96E1;
+  --color-magenta-4: #FF66D0;
+  --color-magenta-5: #FF3DB8;
+  --color-magenta-6: #F5319D;
+  --color-magenta-7: #D1267E;
+  --color-magenta-8: #AD1A61;
+  --color-magenta-9: #870E47;
+  --color-magenta-10: #62052E;
+
+  /* ============================================================
+   * 13. 语义别名 Semantic Alias
+   * MasterGo board: Color 映射表 (0:1763)
+   * ============================================================ */
+  --color-text-primary:    var(--color-g8);
+  --color-text-secondary:  var(--color-g7);
+  --color-text-tertiary:   #595959;
+  --color-text-placeholder: var(--color-g5);
+  --color-text-disabled:   var(--color-g5);
+  --color-text-inverse:    var(--color-g0);
+  --color-text-link:       var(--color-brand-6);
+  --color-text-danger:     var(--color-error-6);
+  --color-text-warning:    var(--color-warning-6);
+  --color-text-success:    var(--color-success-6);
+
+  --color-bg-base:         var(--color-g0);
+  --color-bg-layout:       var(--color-g1);
+  --color-bg-elevated:     var(--color-g0);
+  --color-bg-disabled:     var(--color-g2);
+  --color-bg-mask:         rgba(31,39,51,0.30);
+  --color-bg-mask-light:   rgba(31,39,51,0.20);
+
+  --color-border-base:     var(--color-g4);
+  --color-border-light:    var(--color-g3);
+  --color-border-strong:   var(--color-g5);
+  --color-border-focus:    var(--color-brand-6);
+  --color-border-error:    var(--color-error-6);
+  --color-border-success:  var(--color-success-6);
+  --color-border-warning:  var(--color-warning-6);
+
+  /* ============================================================
+   * 14. 渐变 Gradient
+   * ============================================================ */
+  --gradient-brand-h:     linear-gradient(90deg, #d68e10 0%, #3B6DFA 100%);
+  --gradient-brand-d:     linear-gradient(135deg, #d68e10 0%, #3B6DFA 100%);
+  --gradient-nav-top:     linear-gradient(135deg, #5E87FF 0%, #d68e10 100%);
+  --gradient-brand-tag:   linear-gradient(107deg, #6694FF 0%, #3B6DFA 100%);
+  --gradient-brand-btn:   linear-gradient(135deg, var(--color-brand-5) 0%, var(--color-brand-6) 100%);
+  --gradient-danger:      linear-gradient(135deg, #FF7D7D 0%, #F53F3F 100%);
+  --gradient-bg-page:     linear-gradient(180deg, #F5F7FA 0%, #FFFFFF 100%);
+
+  /* ============================================================
+   * 15. 涨跌色 Rise / Fall（金融场景）
+   * ============================================================ */
+  --color-rise:           #F53F3F;  /* 涨 — 红色（中国A股惯例） */
+  --color-rise-bg:        #FFECE8;  /* 涨背景 */
+  --color-fall:           #00B42A;  /* 跌 — 绿色（中国A股惯例） */
+  --color-fall-bg:        #E8FFEA;  /* 跌背景 */
+  --color-flat:           var(--color-g7);  /* 平 — 灰色 */
+
+  /* ============================================================
+   * 16. 图表色板 Chart Palette（8色）
+   * ============================================================ */
+  --chart-color-1: #d68e10;
+  --chart-color-2: #14C9C9;
+  --chart-color-3: #F7BA1E;
+  --chart-color-4: #722ED1;
+  --chart-color-5: #F53F3F;
+  --chart-color-6: #3B6DFA;
+  --chart-color-7: #0FC6C2;
+  --chart-color-8: #F5319D;
+
+  /* ============================================================
+   * 17. 间距 Spacing
+   * MasterGo board: 间距 (0:1394) — 4px 基准
+   * ============================================================ */
+  --spacing-1:  4px;
+  --spacing-2:  8px;
+  --spacing-3:  12px;
+  --spacing-4:  16px;
+  --spacing-5:  20px;
+  --spacing-6:  24px;
+  --spacing-8:  32px;
+  --spacing-16: 64px;
+  --layout-max-width: 1440px;
+  --card-gap: 16px;
+
+  /* ============================================================
+   * 18. 布局常量 Layout
+   * ============================================================ */
+  --layout-header-height: 56px;
+  --layout-sider-width: 208px;
+  --layout-sider-collapsed-width: 64px;
+  --layout-footer-height: 48px;
+  --layout-content-padding: 24px;
+
+  /* ============================================================
+   * 19. 圆角 Radius
+   * MasterGo board: Radius (0:3468)
+   * ============================================================ */
+  /* 圆角层级系统:
+   * 最小圆角: 4px (标签、小尺寸按钮)
+   * 常规/大尺寸: 6px (按钮、输入框、第二层级)
+   * 提示弹窗/第一层级卡片: 8px
+   * 模块/大弹窗: 12px
+   */
+  --radius-s:    4px;   /* 最小圆角：标签、小尺寸按钮 */
+  --radius-m:    4px;   /* 小尺寸组件 */
+  --radius-base: 6px;   /* 常规尺寸：按钮、输入框、第二层级 */
+  --radius-l:    8px;   /* 第一层级卡片、提示弹窗 */
+  --radius-xl:   12px;  /* 模块容器、大弹窗 */
+  --radius-full: 9999px;
+
+  /* ============================================================
+   * 20. 阴影 Shadow
+   * MasterGo board: Shadows + Container (0:3303)
+   * ============================================================ */
+  --shadow-hover:      0 1px 2px rgba(31,39,51,0.10);
+  --shadow-dropdown:   0 4px 10px rgba(31,39,51,0.10);
+  --shadow-dialog:     0 8px 20px rgba(31,39,51,0.10);
+  --shadow-nav-left:   -2px 0 5px rgba(31,39,51,0.10);
+  --shadow-nav-right:  2px 0 5px rgba(31,39,51,0.10);
+  --shadow-nav-top:    0 2px 5px rgba(31,39,51,0.10);
+  --shadow-tl:         -2px -2px 5px rgba(31,39,51,0.10);
+  --shadow-tr:         2px -2px 5px rgba(31,39,51,0.10);
+  --shadow-bl:         -2px 2px 5px rgba(31,39,51,0.10);
+  --shadow-inner-up:    inset 0 2px 4px #DFE2E8;
+  --shadow-inner-down:  inset 0 -2px 4px #DFE2E8;
+  --shadow-inner-left:  inset 2px 0 4px #DFE2E8;
+  --shadow-inner-right: inset -2px 0 4px #DFE2E8;
+
+  /* ============================================================
+   * 21. 字体 Typography
+   * MasterGo board: Fonts (0:3078)
+   * ============================================================ */
+  --font-family-cn:   'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-family-en:   'Helvetica Neue', Arial, sans-serif;
+  --font-family-base: var(--font-family-cn);
+
+  --font-size-xs:   10px;
+  --font-size-sm:   12px;
+  --font-size-base: 14px;
+  --font-size-md:   16px;
+  --font-size-lg:   18px;
+  --font-size-xl:   20px;
+  --font-size-2xl:  24px;
+  --font-size-3xl:  32px;
+
+  --font-weight-thin:     200;
+  --font-weight-regular:  400;
+  --font-weight-medium:   500;
+  --font-weight-semibold: 600;
+
+  --line-height-base: 1.43;
+  --line-height-sm:   20px;
+  --line-height-md:   22px;
+  --line-height-lg:   34px;
+
+  /* ============================================================
+   * 22. 按钮 Button Tokens
+   * MasterGo board: Button 分类2 (84:69049)
+   * ============================================================ */
+  --btn-height-mini: 20px;
+  --btn-height-sm:   24px;
+  --btn-height-md:   32px;
+  --btn-height-lg:   40px;
+
+  --btn-padding-x-mini: 8px;
+  --btn-padding-x-sm:   8px;
+  --btn-padding-x-md:   12px;
+  --btn-padding-x-lg:   16px;
+
+  --btn-font-size-mini: var(--font-size-xs);
+  --btn-font-size-sm:   var(--font-size-sm);
+  --btn-font-size-md:   var(--font-size-base);
+  --btn-font-size-lg:   var(--font-size-base);
+
+  --btn-radius-sm:   var(--radius-m);
+  --btn-radius-md:   var(--radius-base);
+  --btn-radius-full: var(--radius-full);
+
+  --btn-primary-bg:          var(--color-brand-6);
+  --btn-primary-bg-hover:    var(--color-brand-5);
+  --btn-primary-bg-active:   var(--color-brand-7);
+  --btn-primary-bg-disabled: var(--color-g2);
+  --btn-primary-color:       var(--color-text-inverse);
+  --btn-primary-border:      transparent;
+
+  --btn-default-bg:          var(--color-g0);
+  --btn-default-bg-hover:    var(--color-g1);
+  --btn-default-bg-active:   var(--color-g3);
+  --btn-default-bg-disabled: var(--color-g2);
+  --btn-default-border:      var(--color-g4);
+  --btn-default-color:       var(--color-text-primary);
+
+  --btn-outlined-bg:          transparent;
+  --btn-outlined-bg-hover:    var(--color-brand-1);
+  --btn-outlined-bg-active:   var(--color-brand-2);
+  --btn-outlined-border:      var(--color-brand-6);
+  --btn-outlined-border-disabled: var(--color-brand-3);
+  --btn-outlined-color:       var(--color-brand-6);
+
+  --btn-danger-bg:            var(--color-error-6);
+  --btn-danger-bg-hover:      var(--color-error-5);
+  --btn-danger-bg-active:     var(--color-error-7);
+  --btn-danger-color:         var(--color-text-inverse);
+
+  --btn-disabled-bg:     var(--color-g2);
+  --btn-disabled-border: var(--color-g4);
+  --btn-disabled-color:  var(--color-g5);
+
+  /* ============================================================
+   * 23. 输入框 Input Tokens
+   * ============================================================ */
+  --input-height-sm:   24px;
+  --input-height-md:   32px;
+  --input-height-lg:   40px;
+
+  --input-padding-x-sm: 8px;
+  --input-padding-x-md: 12px;
+  --input-padding-x-lg: 16px;
+
+  --input-font-size-sm: var(--font-size-sm);
+  --input-font-size-md: var(--font-size-base);
+  --input-font-size-lg: var(--font-size-base);
+
+  --input-radius:      var(--radius-base);
+  --input-bg:          var(--color-g0);
+  --input-bg-disabled: var(--color-g2);
+  --input-border:      var(--color-g4);
+  --input-border-hover: var(--color-brand-6);
+  --input-border-focus: var(--color-brand-6);
+  --input-border-error: var(--color-error-6);
+  --input-shadow-focus: 0 0 0 2px rgba(35,127,250,0.20);
+  --input-shadow-error: 0 0 0 2px rgba(245,63,63,0.20);
+  --input-color:          var(--color-text-primary);
+  --input-color-placeholder: var(--color-g5);
+  --input-color-disabled:    var(--color-g5);
+
+  /* ============================================================
+   * 24. Tag 标签 Tokens
+   * MasterGo board: Tag 标签 (90:76671)
+   * ============================================================ */
+  --tag-height-sm:   20px;
+  --tag-height-md:   24px;
+  --tag-height-lg:   32px;
+  --tag-padding-x:   8px;
+  --tag-font-size:   var(--font-size-sm);
+  --tag-radius:      var(--radius-s);
+
+  /* Tag 10色映射 */
+  --tag-blue-bg:       var(--color-brand-1);
+  --tag-blue-border:   var(--color-brand-6);
+  --tag-blue-text:     var(--color-brand-6);
+  --tag-cyan-bg:       var(--color-cyan-1);
+  --tag-cyan-border:   var(--color-cyan-6);
+  --tag-cyan-text:     var(--color-cyan-6);
+  --tag-gray-bg:       var(--color-g2);
+  --tag-gray-border:   var(--color-g5);
+  --tag-gray-text:     var(--color-g7);
+  --tag-purple-bg:     var(--color-purple-1);
+  --tag-purple-border: var(--color-purple-6);
+  --tag-purple-text:   var(--color-purple-6);
+  --tag-green-bg:      var(--color-success-1);
+  --tag-green-border:  var(--color-success-6);
+  --tag-green-text:    var(--color-success-6);
+  --tag-red-bg:        var(--color-error-1);
+  --tag-red-border:    var(--color-error-6);
+  --tag-red-text:      var(--color-error-6);
+  --tag-orange-bg:     var(--color-warning-1);
+  --tag-orange-border: var(--color-warning-6);
+  --tag-orange-text:   var(--color-warning-6);
+  --tag-yellow-bg:     var(--color-yellow-1);
+  --tag-yellow-border: var(--color-yellow-6);
+  --tag-yellow-text:   var(--color-yellow-6);
+  --tag-magenta-bg:    var(--color-magenta-1);
+  --tag-magenta-border: var(--color-magenta-6);
+  --tag-magenta-text:  var(--color-magenta-6);
+  --tag-lightblue-bg:  var(--color-light-blue-1);
+  --tag-lightblue-border: var(--color-light-blue-6);
+  --tag-lightblue-text: var(--color-light-blue-6);
+
+  /* ============================================================
+   * 25. Statistic 统计卡片 Tokens
+   * MasterGo board: Statistic 统计数值 (0:177205)
+   * ============================================================ */
+  --statistic-card-width:    284px;
+  --statistic-card-radius:   var(--radius-card-l1);  /* 8px 第一层级卡片 */
+  --statistic-card-bg:       var(--color-g0);
+  --statistic-card-padding-x: var(--spacing-5);
+  --statistic-card-padding-top: var(--spacing-4);
+  --statistic-label-color:   var(--color-g6);
+  --statistic-label-color-icon: var(--color-g7);
+  --statistic-value-size:    var(--font-size-2xl);
+  --statistic-value-color:   var(--color-g8);
+  --statistic-desc-size:     var(--font-size-base);
+  --statistic-desc-color:    var(--color-g7);
+  --statistic-time-size:     var(--font-size-sm);
+  --statistic-time-color:    var(--color-g6);
+  --statistic-divider-color: var(--color-g3);
+  --statistic-area-bg:       var(--color-g2);
+
+  /* ============================================================
+   * 25.5 圆角层级语义 Token
+   * 最小:4px → 常规:6px → 卡片/提示弹窗:8px → 模块/大弹窗:12px
+   * ============================================================ */
+  --radius-tag:        var(--radius-s);     /* 4px - 标签 */
+  --radius-btn-sm:     var(--radius-s);     /* 4px - 小尺寸按钮 */
+  --radius-btn:        var(--radius-base);  /* 6px - 常规/大尺寸按钮 */
+  --radius-input:      var(--radius-base);  /* 6px - 输入框 */
+  --radius-panel-l2:   var(--radius-base);  /* 6px - 第二层级（下拉面板、弹出层） */
+  --radius-card-l1:    var(--radius-l);     /* 8px - 第一层级卡片 */
+  --radius-alert:      var(--radius-l);     /* 8px - 提示弹窗 */
+  --radius-module:     var(--radius-xl);    /* 12px - 模块容器 */
+  --radius-modal-lg:   var(--radius-xl);    /* 12px - 大弹窗 */
+
+  /* ============================================================
+   * 26. 动效 Motion Tokens（蚂蚁5.0规范）
+   * 三原则：自然 / 高效 / 克制
+   * ============================================================ */
+
+  /* 时长 */
+  --motion-duration-fast:   100ms;  /* 极短反馈：checkbox / ripple */
+  --motion-duration-mid:    200ms;  /* 标准过渡：hover / focus / dropdown */
+  --motion-duration-slow:   300ms;  /* 较慢过渡：modal / drawer / collapse */
+
+  /* 缓动曲线 */
+  --motion-ease-out:        cubic-bezier(0.215, 0.61, 0.355, 1);   /* 标准减速，入场 */
+  --motion-ease-in-out:     cubic-bezier(0.645, 0.045, 0.355, 1);  /* 匀变速，位移 */
+  --motion-ease-out-back:   cubic-bezier(0.12, 0.4, 0.29, 1.46);  /* 带弹性，弹层出现 */
+  --motion-ease-out-circ:   cubic-bezier(0.08, 0.82, 0.17, 1);    /* 急速减速，快速展开 */
+  --motion-ease-in-back:    cubic-bezier(0.71, -0.46, 0.88, 0.6); /* 带拉扯，消失 */
+}

@@ -1,0 +1,170 @@
+/**
+ * 南方基金 智慧办公 — 全局样式 Reset v2.0
+ */
+
+:root { color-scheme: light; }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  color: var(--color-text-primary);
+  background: var(--color-bg-layout);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--color-text-link);
+  text-decoration: none;
+}
+a:hover { color: var(--color-brand-5); }
+a:active { color: var(--color-brand-7); }
+
+img { max-width: 100%; display: block; }
+
+/* ============================================================
+ * 间距工具类
+ * ============================================================ */
+.gap-1 { gap: var(--spacing-1); }
+.gap-2 { gap: var(--spacing-2); }
+.gap-3 { gap: var(--spacing-3); }
+.gap-4 { gap: var(--spacing-4); }
+.gap-5 { gap: var(--spacing-5); }
+.gap-6 { gap: var(--spacing-6); }
+.gap-8 { gap: var(--spacing-8); }
+
+.p-1 { padding: var(--spacing-1); }
+.p-2 { padding: var(--spacing-2); }
+.p-3 { padding: var(--spacing-3); }
+.p-4 { padding: var(--spacing-4); }
+.p-5 { padding: var(--spacing-5); }
+.p-6 { padding: var(--spacing-6); }
+
+.px-4 { padding-left: var(--spacing-4); padding-right: var(--spacing-4); }
+.px-5 { padding-left: var(--spacing-5); padding-right: var(--spacing-5); }
+.py-4 { padding-top: var(--spacing-4); padding-bottom: var(--spacing-4); }
+
+.m-0 { margin: 0; }
+.mb-4 { margin-bottom: var(--spacing-4); }
+.mb-6 { margin-bottom: var(--spacing-6); }
+.mt-4 { margin-top: var(--spacing-4); }
+
+/* ============================================================
+ * 布局工具类
+ * ============================================================ */
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.items-start { align-items: flex-start; }
+.items-end { align-items: flex-end; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.justify-end { justify-content: flex-end; }
+.flex-1 { flex: 1; }
+.flex-wrap { flex-wrap: wrap; }
+
+.page-container {
+  max-width: var(--layout-max-width);
+  margin: 0 auto;
+  padding: 0 var(--spacing-4);
+}
+
+.layout-header {
+  height: var(--layout-header-height);
+  background: var(--color-bg-base);
+  border-bottom: 1px solid var(--color-border-light);
+  box-shadow: var(--shadow-nav-top);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--spacing-6);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.layout-sider {
+  width: var(--layout-sider-width);
+  background: var(--color-bg-base);
+  border-right: 1px solid var(--color-border-light);
+  overflow-y: auto;
+}
+
+.layout-sider-collapsed {
+  width: var(--layout-sider-collapsed-width);
+}
+
+.layout-content {
+  padding: var(--layout-content-padding);
+  min-height: calc(100vh - var(--layout-header-height));
+}
+
+.layout-footer {
+  height: var(--layout-footer-height);
+  background: var(--color-bg-base);
+  border-top: 1px solid var(--color-border-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-tertiary);
+}
+
+/* ============================================================
+ * 文字工具类
+ * ============================================================ */
+.text-primary   { color: var(--color-text-primary); }
+.text-secondary { color: var(--color-text-secondary); }
+.text-tertiary  { color: var(--color-text-tertiary); }
+.text-disabled  { color: var(--color-text-disabled); }
+.text-link      { color: var(--color-text-link); }
+.text-danger    { color: var(--color-text-danger); }
+.text-success   { color: var(--color-success-6); }
+.text-warning   { color: var(--color-warning-6); }
+.text-rise      { color: var(--color-rise); }
+.text-fall      { color: var(--color-fall); }
+.text-flat      { color: var(--color-flat); }
+
+.text-xs   { font-size: var(--font-size-xs); }
+.text-sm   { font-size: var(--font-size-sm); }
+.text-base { font-size: var(--font-size-base); }
+.text-md   { font-size: var(--font-size-md); }
+.text-lg   { font-size: var(--font-size-lg); }
+.text-xl   { font-size: var(--font-size-xl); }
+.text-2xl  { font-size: var(--font-size-2xl); }
+.text-3xl  { font-size: var(--font-size-3xl); }
+
+.font-thin     { font-weight: var(--font-weight-thin); }
+.font-regular  { font-weight: var(--font-weight-regular); }
+.font-medium   { font-weight: var(--font-weight-medium); }
+.font-semibold { font-weight: var(--font-weight-semibold); }
+
+/* ============================================================
+ * 卡片通用
+ * ============================================================ */
+.card {
+  background: var(--color-bg-elevated);
+  border-radius: var(--radius-base);
+  box-shadow: var(--shadow-hover);
+}
+
+/* ============================================================
+ * 表单间距
+ * ============================================================ */
+.form-item-gap {
+  margin-bottom: var(--spacing-6);
+}
+.form-item-gap-sm {
+  margin-bottom: var(--spacing-4);
+}
+.form-label {
+  font-size: var(--font-size-base);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-1);
+  line-height: var(--line-height-sm);
+}

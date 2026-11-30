@@ -1,0 +1,24 @@
+<svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20.000000" height="20.000000" fill="none" clip-path="url(#clipPath_4)" customFrame="url(#clipPath_4)">
+	<defs>
+		<linearGradient id="paint_linear_9" x1="7.49999619" x2="23.3092709" y1="1.00000191" y2="11.6592999" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(55,160,251)" offset="0.00421940908" stop-opacity="1" />
+			<stop stop-color="rgb(55,107,251)" offset="0.659828603" stop-opacity="1" />
+			<stop stop-color="rgb(142,108,254)" offset="1" stop-opacity="1" />
+		</linearGradient>
+		<linearGradient id="paint_linear_10" x1="2.55555534" x2="4.48845243" y1="0" y2="19.8550968" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(255,255,255)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(184,218,252)" offset="1" stop-opacity="0.800000012" />
+		</linearGradient>
+		<clipPath id="clipPath_4">
+			<rect width="20.000000" height="20.000000" x="0.000000" y="0.000000" rx="6.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<linearGradient id="paint_linear_11" x1="4.5" x2="15.041666" y1="14.5" y2="14.5000019" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(255,255,255)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(255,255,255)" offset="1" stop-opacity="0" />
+		</linearGradient>
+	</defs>
+	<rect id="图标/20/待办" width="20.000000" height="20.000000" x="0.000000" y="0.000000" rx="6.000000" fill="url(#paint_linear_9)" />
+	<path id="矢量 244" d="M4.5 12.414L15.5 12.414L15.5 12.6063C15.5 12.8825 15.2761 13.1063 15 13.1063L5 13.1063C4.72386 13.1063 4.5 12.8825 4.5 12.6063L4.5 12.414ZM13.8077 10.1742C13.0113 10.3733 12.1154 10.224 11.7172 9.82579C11.5679 9.6267 11.6176 9.37783 12.0158 8.43213C12.3145 7.73529 12.4638 7.28733 12.4638 6.78959C12.4638 5.34615 11.4683 4.54977 10.0747 4.5L9.97511 4.5C8.58145 4.54977 7.58597 5.29638 7.58597 6.73982C7.58597 7.23756 7.73529 7.68552 8.03394 8.38235C8.43213 9.32805 8.4819 9.57692 8.23303 9.77602C7.83484 10.1742 6.93891 10.3235 6.14253 10.1244C5.34615 9.92534 4.5 10.5724 4.5 11.4683L4.5 12.414L15.5 12.414L15.5 11.4683C15.5 10.5724 14.6538 9.92534 13.8077 10.1742Z" fill="rgb(255,255,255)" fill-rule="nonzero" />
+	<path id="矩形 853" d="M5 13.5L15 13.5C15.2761 13.5 15.5 13.7239 15.5 14L15.5 15C15.5 15.2761 15.2761 15.5 15 15.5L5 15.5C4.72386 15.5 4.5 15.2761 4.5 15L4.5 14C4.5 13.7239 4.72386 13.5 5 13.5Z" fill="url(#paint_linear_11)" fill-rule="evenodd" />
+	<rect id="图标/20/待办" width="19.000000" height="19.000000" x="0.500000" y="0.500000" rx="5.500000" stroke="url(#paint_linear_10)" stroke-opacity="0" stroke-width="1.000000" />
+</svg>

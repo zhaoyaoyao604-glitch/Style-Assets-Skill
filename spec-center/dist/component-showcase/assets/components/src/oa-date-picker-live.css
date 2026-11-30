@@ -1,0 +1,86 @@
+/* ============================================================
+ *  Date Picker Interactive Demo（oa2 体系，与选择器展示样式一致）
+ * ============================================================ */
+#date-picker .oa2-control { width: 320px; }
+
+/* 日历弹层：复用 oa2-popup 定位，只限定宽度与内边距 */
+.oa2-date-panel {
+  width: 280px;
+  padding: 4px 8px 8px;
+}
+
+/* 范围触发器：两段日期 + 交换符，内嵌在 oa2-trigger 内 */
+.oa2-range-half {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.oa2-range-half.is-active { color: #d68e10; }
+.oa2-range-sep {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  flex-shrink: 0;
+  color: #929AA6;
+}
+.oa2-range-sep svg { pointer-events: none; }
+.oa2-control.is-disabled .oa2-range-half,
+.oa2-control.is-disabled .oa2-range-sep { color: #C9CED6; cursor: not-allowed; }
+
+/* Header */
+.oa-cal-header {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 40px; padding: 0 2px;
+}
+.oa-cal-header button {
+  width: 24px; height: 24px; border: none; background: transparent;
+  color: #5F6A7A; font-size: 14px; cursor: pointer;
+  border-radius: 4px; display: flex; align-items: center; justify-content: center;
+}
+.oa-cal-header button:hover { background: #F2F4F7; color: #262626; }
+.oa-cal-title { font-size: 14px; font-weight: 500; color: #262626; }
+
+/* Weekday headers */
+.oa-cal-weekdays {
+  display: grid; grid-template-columns: repeat(7, 1fr);
+  text-align: center; margin-bottom: 4px;
+}
+.oa-cal-weekday { font-size: 12px; color: #929AA6; height: 24px; line-height: 24px; }
+
+/* Day grid */
+.oa-cal-days {
+  display: grid; grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+.oa-cal-day {
+  width: 100%; height: 28px;
+  border: none; background: transparent;
+  font-size: 14px; color: #262626; cursor: pointer;
+  border-radius: 4px; display: flex; align-items: center; justify-content: center;
+  transition: background 80ms linear;
+}
+.oa-cal-day:hover { background: #F2F4F7; }
+.oa-cal-day.oa-prev, .oa-cal-day.oa-next { color: #C9CED6; }
+.oa-cal-day.oa-today {
+  border: 1px solid #d68e10; color: #d68e10;
+}
+.oa-cal-day.is-selected {
+  background: #d68e10; color: #fff; font-weight: 500;
+}
+.oa-cal-day.is-selected:hover { background: #d68e10; }
+
+/* Footer */
+.oa-cal-footer {
+  display: flex; justify-content: center;
+  padding-top: 8px; border-top: 1px solid #DFE2E8; margin-top: 8px;
+}
+.oa-cal-footer button {
+  height: 24px; padding: 0 8px; min-width: 40px;
+  color: #d68e10; background: transparent; border: none;
+  font-size: 12px; cursor: pointer; border-radius: 4px;
+}
+.oa-cal-footer button:hover { background: #EFF6FF; }

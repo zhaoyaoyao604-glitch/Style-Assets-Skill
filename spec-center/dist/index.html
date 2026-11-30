@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>规范资产中心</title><link rel="icon" type="image/png" href="asset-icon.png"><meta name="description" content="设计规范、典型页面与 Skill 包目录">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 "Microsoft YaHei",system-ui,sans-serif;color:#262626;background:#fbfcfe}button,a{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #4669ee;outline-offset:4px}[hidden]{display:none!important}
+header{position:relative;z-index:2;margin-inline:100px;height:94px;display:flex;align-items:center;justify-content:space-between}.brand{display:inline-flex;align-items:center;gap:12px;font-weight:800;font-size:22px;letter-spacing:.08em}.asset-icon{display:block;width:38px;height:38px;object-fit:contain;flex-shrink:0}.breadcrumb a:first-child{display:inline-flex;align-items:center;gap:4px}.breadcrumb .asset-icon{width:19px;height:19px}.dark,.solid{border:0;border-radius:9px;background:#222733;color:white;padding:10px 16px;font-size:14px;font-weight:700}.solid{background:#4162e9}.scene{min-height:calc(100svh - 94px);overflow:hidden;position:relative}.scene:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,#97acd342 1px,transparent 1.4px) 0 0/16px 16px;mask-image:linear-gradient(#000,transparent 78%)}.chapters{position:fixed;z-index:3;right:20px;top:49%;display:grid;gap:8px}.chapters button{display:flex;align-items:center;gap:7px;background:none;border:0;color:#687486;font-size:12px;text-align:left}.chapters i{display:block;width:10px;height:1px;background:currentColor}.chapters [aria-current=true]{color:#253048;font-weight:700}.chapters [aria-current=true] i{width:20px}.chapters span{display:none}.chapters [aria-current=true] span{display:inline}
+.catalog{display:grid;justify-items:center;align-items:center;padding:24px 0 118px}.catalog .grid{width:min(78vw,1980px);gap:clamp(14px,.8vw,20px)}.catalog .card{min-height:clamp(225px,12.2vw,315px);padding:clamp(21px,1.35vw,34px)}.catalog .card h2{font-size:clamp(17px,1.4vw,32px)}.catalog .card:first-child h2{font-size:clamp(22px,1.75vw,42px)}.catalog .card p{font-size:clamp(14px,.72vw,18px)}.catalog .art{height:clamp(145px,8vw,195px)}.grid{width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;position:relative;animation:rise .48s both}.card{position:relative;overflow:hidden;min-height:225px;padding:25px 21px;border:1px solid #e5eaf2;border-radius:12px;background:linear-gradient(165deg,#fff 25%,var(--wash) 100%);transition:transform .22s,border-color .22s,box-shadow .22s;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start}.card:first-child{grid-column:span 2}.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:var(--tone);box-shadow:0 10px 25px #22355417}.card h2{font-size:clamp(17px,1.53vw,25px);margin:0 0 12px;line-height:1.3}.card:first-child h2{font-size:clamp(22px,2vw,32px)}.card p{margin:0;color:#535e6c;font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-width:43ch}.tag{position:relative;margin-top:auto;border-radius:99px;background:#ffffffeb;padding:4px 11px;font-size:13px;color:#475063}.card.feature h2{color:#aa387e}.card-skill{display:none}@media(hover:hover){.card:hover .card-count{display:none}.card:hover .card-skill{display:inline}.card:hover .tag{background:var(--tone);color:#fff}}.art{position:absolute;z-index:-1;right:-24px;bottom:-44px;width:70%;height:145px;opacity:.84;pointer-events:none}.card:first-child .art{width:42%}.art-window,.art-front{position:absolute;border-radius:10px;background:#fffefc;border:1px solid #e6eaf0;box-shadow:0 8px 35px #384b7311}.art-window{inset:0 28px 0 0;padding:10px}.art-window b{display:block;color:#b9c5d7;font-size:12px;letter-spacing:3px}.art-front{inset:16px 0 0 30%;border:1px solid color-mix(in srgb,var(--tone),white 44%);padding:12px;color:var(--tone);font-size:10px;font-weight:750}.art i,.side-card i{display:block;height:5px;border-radius:5px;margin:8px 0;background:linear-gradient(90deg,var(--wash),#edf1f6);width:85%}.art i:nth-child(odd){width:57%}
+.detail{min-height:100svh;position:relative;overflow:hidden;background:radial-gradient(ellipse at -8% 27%,#d9f0fb,transparent 23%),radial-gradient(ellipse at 108% 26%,#d9f0fb,transparent 23%),#fff}.detail-inner{max-width:1120px;padding:0 24px 52px;margin:auto;position:relative;animation:rise .38s both}.breadcrumb{position:relative;z-index:1;max-width:1460px;margin:auto;padding:24px 28px;color:#667286;font-size:14px;display:flex;gap:11px;flex-wrap:wrap}.breadcrumb a:hover{color:#3154d4}.hero{display:grid;grid-template-columns:1fr 285px;gap:30px;align-items:center;padding:55px 0 44px}.hero h1{margin:0 0 10px;color:#334cca;font-size:clamp(34px,4vw,54px);line-height:1.14;letter-spacing:-.05em}.hero p,.panel p{margin:0;color:#586477;font-size:14px}.metadata,.panel{border:1px solid #e8edf5;border-radius:12px;background:#ffffffed}.metadata{padding:15px 18px;margin:0;display:grid;grid-template-columns:auto 1fr;gap:7px;font-size:14px}.metadata dt{color:#667286}.metadata dd{margin:0;text-align:right;font-weight:600}.section-title{display:flex;align-items:center;gap:13px;font-size:23px;margin:0 0 14px}.section-title:after{content:"";height:1px;background:#e4eaf5;flex:1}.section-title b,.blue{color:#3659dd}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}.row.bottom{grid-template-columns:1fr 2.1fr}.panel{padding:18px;background:linear-gradient(145deg,#f4f7fd,#fff 63%)}.panel h2{margin:0 0 12px;font-size:19px}.panel h3{margin:0 0 7px;font-size:16px}.panel-head{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}.light{font-size:13px;font-weight:650;color:#3558d4;border:1px solid #e1e8fa;background:#f0f4ff;border-radius:6px;padding:5px 9px;display:inline-block}.samples{display:grid;grid-template-columns:1fr 1fr;gap:8px}.samples button{text-align:left;background:white;border:1px solid #e5eaf3;color:#3859d5;font-size:14px;border-radius:8px;padding:12px}.samples button:hover,.light:hover{background:#e8efff}.facts{margin:18px 0 12px;font-size:14px}.facts div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #eef1f7}.facts dt{color:#677388}.facts dd{margin:0;text-align:right;font-weight:650}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px}.metrics div,.tree{background:#f4f7fc;border-radius:8px;padding:10px;color:#596980;font-size:13px}.metrics strong{display:block;font-size:19px;color:#26354f}.tree{margin-top:12px;max-height:255px;overflow:auto}.tree > div,.tree summary{padding:4px 8px}.tree details div{padding:4px 30px}.tree summary{cursor:pointer}.folder{color:#6079ab}.side-card{position:absolute;width:190px;padding:17px;border-radius:16px;border:1px solid #e8eef7;background:#fff;box-shadow:0 15px 45px #46649a18;color:#71829b;font-size:13px;opacity:.64;--wash:#dce8f6}.side-left{top:100px;left:-42px;transform:rotate(12deg)}.side-right{top:100px;right:-45px;transform:rotate(-16deg)}.side-lower{top:320px;right:-55px;transform:rotate(12deg)}dialog{width:min(460px,calc(100% - 28px));border:1px solid #e3e9f4;border-radius:8px;padding:22px;color:#263048;box-shadow:0 20px 80px #16224335}dialog::backdrop{background:#19244060}dialog h2{margin:0 0 10px}dialog p{color:#556274}dialog form{text-align:right}#notice{position:fixed;z-index:4;bottom:20px;left:50%;transform:translateX(-50%);background:#202b45;color:#fff;padding:8px 14px;border-radius:8px;white-space:nowrap}
+@keyframes rise{from{opacity:0;translate:0 13px}to{opacity:1;translate:0 0}}@media(max-width:1230px){.side-card{display:none}}@media(max-width:1050px){.catalog{padding:20px 28px 100px}.catalog .grid{width:100%}.chapters{position:relative;top:auto;right:auto;display:flex;justify-content:center;padding:12px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){header{height:68px}.brand{font-size:16px;gap:6px}.brand .asset-icon,.board-brand .asset-icon{width:31px;height:31px}.dark{padding:8px;font-size:12px}.scene{min-height:calc(100svh - 108px)}.catalog{padding:8px 14px 80px}.grid,.hero,.row,.row.bottom{grid-template-columns:1fr}.card:first-child{grid-column:auto}.catalog .card{min-height:184px;padding:21px}.hero{padding:25px 0;gap:17px}.detail-inner{padding:0 14px 36px}.breadcrumb{padding:17px 14px}.panel-head{flex-wrap:wrap}.samples{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+.catalog-glow{position:absolute;inset:auto 0 0;height:clamp(190px,31vh,380px);pointer-events:none;background:radial-gradient(ellipse 58% 105% at 4% 118%,#b7d4ffb8 0%,#d4e4fa77 49%,transparent 83%),radial-gradient(ellipse 53% 90% at 49% 119%,#d9d0fa9c 0%,#e7e0fa59 50%,transparent 86%),radial-gradient(ellipse 48% 95% at 94% 126%,#c0e5ee9e 0%,#dcf0f457 51%,transparent 85%)}
+.detail-section{margin-top:30px}.overview-banner{position:relative;isolation:isolate;overflow:hidden;min-height:176px;display:flex;align-items:center;padding:25px clamp(18px,4vw,45px);border:1px solid #e8edf5;border-radius:12px;background:linear-gradient(105deg,#f3f6fc,#f9fbff 53%,#eef1fa)}.overview-banner h3{font-size:clamp(20px,2.5vw,29px);margin:0 0 3px}.overview-banner p{color:#59677c;font-size:14px;margin:0 0 13px}.overview-banner .solid{display:inline-block;padding:8px 12px}.banner-art{position:absolute;inset:-19% 1% auto auto;width:58%;height:155%;transform:rotate(10deg);z-index:-1;display:grid;grid-template-columns:1fr 3fr 1.1fr;gap:8px;mask-image:linear-gradient(90deg,transparent,#000 24%,#000 83%,transparent)}.banner-window{align-self:center;display:grid;gap:10px;padding:12px;border:1px solid #e7edf8;border-radius:12px;background:#ffffffec;box-shadow:0 7px 25px #4560941a;color:#526389;font-size:12px}.banner-window i{display:block;height:8px;border-radius:6px;background:#eaf0fa}.banner-window i:first-child{background:#5978ed;width:28%}.banner-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.banner-stats span{padding:9px 6px;border:1px solid #e8edf5;border-radius:7px;font-weight:700;color:#2a468d}.component-summary{margin:12px 0 8px;display:flex;align-items:center;gap:13px;padding:12px 16px;background:linear-gradient(120deg,#f2f6fe,#fff 56%);border:1px solid #e8edf5;border-radius:10px}.component-summary .summary-icon{padding:7px 12px;border-radius:7px;background:#eaf0ff;color:#3659dd;font-size:22px}.component-summary small,.category-card small,.backup-card p,.backup-card time{color:#627188;font-size:13px}.component-summary strong{display:block}.category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.category-card{border:1px solid #e8edf5;border-radius:8px;padding:12px 14px;position:relative}.category-card h3{margin:0 24px 3px 0;font-size:16px}.category-card strong{position:absolute;right:14px;top:13px;font-size:21px}.category-note{color:#627188;font-size:13px;margin:8px 0 0}.backup-list{list-style:none;margin:0;padding:0 0 0 26px;position:relative;display:grid;gap:12px}.backup-list:before{content:"";position:absolute;top:8px;bottom:45px;left:7px;width:1px;background:#e0e8f6}.backup-card{position:relative;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1px solid #e9eef7;border-radius:8px;background:#f7f9fd}.backup-card:before{content:"";position:absolute;left:-24px;top:9px;width:8px;height:8px;border-radius:50%;background:#b6c2d6}.backup-card:first-child:before{background:#4c6deb;box-shadow:0 0 0 4px #eaf0ff}.backup-card p{margin:6px 0 0}.backup-card .tag{margin-left:6px;font-size:12px;padding:2px 7px}.backup-card .current{background:#e8efff;color:#3659dd}.backup-actions{text-align:right;white-space:nowrap}.backup-actions a[download]{margin:5px 0 0 5px}.section-empty{font-size:14px;color:#627188;margin:0;padding:13px 15px;border:1px solid #e8edf5;border-radius:8px;background:#f7f9fd}@media(max-width:760px){.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.banner-art{opacity:.42}.backup-card{align-items:flex-start;flex-direction:column}.backup-actions{text-align:left}.backup-actions a[download]{margin-left:0;margin-right:5px}}
+.board{min-height:100svh;color:#262626;background:#f4f6fa}.board-top{background:#fff;border-bottom:1px solid #e7ecf5}.board-top .breadcrumb{max-width:none;padding:12px clamp(16px,2vw,35px)}.board-body{padding:16px clamp(12px,2vw,34px) 30px}.board-hero{border:1px solid #e3e9f3;border-radius:12px;background:#fff}.board-hero{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:22px;background:radial-gradient(ellipse at 14% 0%,#e1ecff,transparent 58%),linear-gradient(108deg,#fff 55%,#fbf7e7);margin-bottom:14px}.board-hero h1{margin:0 0 8px;font-size:clamp(21px,3vw,30px)}.board-hero p{margin:0;color:#595959;font-size:14px}.board-search{width:min(100%,390px);padding:10px 12px;font:inherit;border:1px solid #cfd9ea;border-radius:8px;color:#25304a;background:#fff}.board-results{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.board-results p{margin:0;color:#58677e;font-size:14px}.showcase-frame{display:block;width:100%;height:calc(100svh - 220px);min-height:540px;border:1px solid #e3e9f3;border-radius:12px;background:#fff}@media(max-width:650px){.board-hero{flex-direction:column}.showcase-frame{min-height:500px}}
+.ui-icon{width:1.05em;height:1.05em;vertical-align:-.15em;flex:none}.light .ui-icon,.dark .ui-icon{margin-right:4px}.samples button{display:flex;align-items:center;justify-content:space-between;gap:6px}.samples .ui-icon,.breadcrumb .ui-icon{color:#8291ab}.tree .ui-icon{color:#687fa5}.summary-icon .ui-icon{display:block}.section-title .ui-icon{color:#3659dd}
+.home{position:relative;isolation:isolate;overflow:hidden;min-height:calc(100svh - 94px);text-align:center;background:#eaf2fc url("home-background.png") center bottom/cover no-repeat;color:#262626}.home-video{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;pointer-events:none}.home-upload,.home-cta{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;border-radius:8px;font-weight:550}.home-copy{position:relative;z-index:1;padding:clamp(48px,6.35vw,122px) 18px 60px;display:grid;justify-items:center;gap:clamp(16px,1.67vw,32px);animation:rise .75s both}.home-kicker,.home-subtitle{color:#595959;margin:0;font-family:Arial,sans-serif;font-size:clamp(13px,1.25vw,24px);font-weight:500;line-height:1.22}.home-kicker{margin-bottom:clamp(12px,1.04vw,20px)}.home-copy h1{font-size:clamp(25px,3.125vw,60px);font-weight:650;line-height:1.22;margin:0}.home-copy h1 span{color:#1d4ac5}.home-subtitle small{display:block;margin-top:4px;font-size:clamp(12px,1.04vw,20px)}.home-cta{gap:12px;padding:0 20px;height:48px;color:#fff;background:#000}.home-cta img{width:24px;height:24px}@media(max-width:650px){.home{min-height:calc(100svh - 68px);background-position:53% bottom}.home-copy{padding-top:clamp(55px,11vh,110px)}.home-copy h1 span{display:block}}
+@media(max-width:480px){#site-header{height:94px;flex-direction:column;justify-content:center;gap:4px;white-space:nowrap}.home{min-height:calc(100svh - 94px)}}@media(prefers-reduced-motion:reduce){.home-video{display:none}}
+@media(min-width:1051px) and (max-height:720px){.catalog{padding-bottom:24px}}
+.overview-banner .solid{--action-hover:#3353d5;--action-active:#233eb5;--action-shadow:#2846c533}
+#site-header .dark{--action-hover:#343c4f;--action-active:#161b25}
+.home-cta{--action-hover:#292929;--action-active:#111}
+:is(.overview-banner .solid,#site-header .dark,.home-cta){transition:background-color .15s ease,box-shadow .15s ease,transform .15s ease}
+@media(hover:hover){:is(.overview-banner .solid,#site-header .dark,.home-cta):hover{background-color:var(--action-hover);box-shadow:0 3px 9px var(--action-shadow,#11182738)}}
+:is(.overview-banner .solid,#site-header .dark,.home-cta):active{background-color:var(--action-active);box-shadow:inset 0 2px 4px #10182755;transform:translateY(1px)}
+:where(button, input, select, textarea){color:inherit}
+</style>
+<link rel="stylesheet" href="control-weights.css">
+<link rel="stylesheet" href="oula-fonts.css">
+<script>if (/(?:^|\s|\()Win(?:dows|32|64)\b/i.test([navigator.userAgentData?.platform, navigator.platform, navigator.userAgent].join(" "))) document.documentElement.dataset.oulaFontPlatform = "windows";</script>
+<header id="site-header"><a class="brand" href="#01"><img class="asset-icon" src="asset-icon.png" alt="">规范资产中心</a><button class="dark" type="button" data-resource="规范资源"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 16v4h16v-4"/></svg> 上传规范资源</button></header>
+<nav class="chapters" aria-label="页面分区" id="chapters"><button data-route="01">01 <i></i><span>开屏动画</span></button><button data-route="02">02 <i></i><span>规范目录</span></button></nav>
+<main><section class="home" id="intro" aria-label="首页" hidden>
+  <video class="home-video" autoplay muted loop playsinline preload="auto" poster="home-background.png" aria-hidden="true"><source src="azure-loop.mp4" type="video/mp4"></video>
+  <div class="home-copy">
+    <div><p class="home-kicker">OULA COMPONENTS</p><h1>让每一次设计 · <span>都始于同一套标准</span></h1></div>
+    <p class="home-subtitle">ENTERPRISE COMPONENT LIBRARY<small>BUILD ONCE / SCALE EVERYWHERE</small></p>
+    <a class="home-cta" href="#02">我的产品<img src="home-arrow.svg" alt=""></a>
+  </div>
+</section>
+<section class="scene catalog" id="catalog" aria-label="规范目录" hidden>
+  <div class="catalog-glow" aria-hidden="true"></div>
+  <div class="grid" id="grid"></div>
+</section>
+<section class="detail" id="detail" hidden></section><section class="board" id="board" hidden></section></main>
+<dialog id="dialog"><h2 id="dialog-title"></h2><p id="dialog-text"></p><input type="file" id="resource-file" hidden aria-label="选择本地资源"><form method="dialog"><button class="light">关闭</button></form></dialog>
+<input type="file" id="local-resource-file" hidden aria-label="选择本地规范资源">
+<div id="notice" role="status" hidden></div>
+<script>
+const projects = [
+  ['euler','南方欧拉系统规范','面向基金核心业务系统的统一设计规范，覆盖工作台、查询分析、表单录入、审批流转与数据管理等高频场景。',42,'#ad7024','#fbefdb','投研工作台','euler-design-skill'],
+  ['office','南方智慧办公设计规范','面向组织协同与日常办公场景，覆盖门户、待办、流程、会议、消息和任务协作等核心模块。',34,'#8653ce','#f0e3fb','协同办公','smart-office-design-skill'],
+  ['index','指数观澜规范','服务指数研究、市场观察与投研分析场景，统一指标筛选、行情对比、图表表达和数据下钻。',0,'#4079b7','#e1f0fa','行情概览','index-insights-design-skill'],
+  ['product-lifecycle','产品生命周期规范','围绕产品从筹备、创建、审批、发行到存续、变更与退出的完整链路，统一关键页面结构、阶段状态、协作动作与风险反馈，让产品全生命周期的推进过程清晰、可控、可追溯。',70,'#bd478d','#fae6f1','生命周期进度','product-lifecycle-design-skill'],
+  ['euler-mobile','南方欧拉移动端规范','面向移动办公和业务处理场景，覆盖首页、查询、审批、表单、消息与异常恢复等核心流程。',32,'#6955ca','#eae5ff','移动工作台','euler-mobile-design-skill'],
+  ['ai-pc','AI规范(PC端)','面向桌面端智能助手与业务 Copilot 场景，规范 AI 入口、对话、任务编排、建议呈现与结果确认。',24,'#17836c','#ddf4ef','AI问答','ai-desktop-design-skill'],
+  ['ai-mobile','AI规范(移动端)','面向移动端智能问答、内容生成和随身业务助手场景，统一唤起方式、对话节奏与生成反馈。',21,'#aa602b','#fbeada','随身业务助手','ai-mobile-design-skill']
+];
+const $ = id => document.getElementById(id);
+const lifecyclePages = ['图表总览页','ETF 研究驾驶舱','首页','养老金生命周期概览'];
+const makeArt = label => '<span class="art" aria-hidden="true"><span class="art-window"><b>●●●</b><i></i><i></i><i></i></span><span class="art-front">'+label+'<i></i><i></i><i></i></span></span>';
+const formatComponentCount = total => total + ' 个组件';
+$('grid').innerHTML = projects.map(([id,name,description,total,tone,wash,label]) =>
+  '<a href="#project/'+id+'" class="card '+(id==='product-lifecycle'?'feature':'')+'" style="--tone:'+tone+';--wash:'+wash+'"><h2>'+name+'</h2><p>'+description+'</p><span class="tag"><span class="card-count">'+formatComponentCount(total)+'</span><span class="card-skill" aria-hidden="true">查看 Skill 包</span></span>'+makeArt(label)+'</a>'
+).join('');
+const iconPaths = {
+  box:'<path d="M4 9V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3M3 9h6l1 3h4l1-3h6v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+  file:'<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h6"/>',
+  folder:'<path d="M3 18V6a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v2M3 18l3-8h16l-3 8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+  grid:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+  network:'<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M12 8v4m-5 4 5-4 5 4"/>',
+  archive:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M6 6h1m-1 6h1m-1 6h1"/>',
+  upload:'<path d="M12 16V3m-5 5 5-5 5 5M4 16v4h16v-4"/>',
+  download:'<path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/>',
+  calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/>',
+  chevron:'<path d="m9 5 7 7-7 7"/>'
+};
+const icon = name => '<svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+iconPaths[name]+'</svg>';
+const folder = (name,file) => '<details><summary>'+icon('folder')+' '+name+'/</summary><div>'+icon('file')+' '+file+'</div></details>';
+const fact = (label,value) => '<div><dt>'+label+'</dt><dd>'+value+'</dd></div>';
+const lifecycleCategories = [
+  ['全局',6],['通用',3,'GENERAL'],['布局',4,'LAYOUT'],['数据录入组件',21],
+  ['数据展示组件',20],['导航组件',7],['反馈组件',10],['其他组件',3],['核心指标卡片',2]
+];
+const lifecycleBackups = [
+  ['2026-10-20 14:01:08','页面更新'],
+  ['2026-10-20 11:13:08','页面更新'],
+  ['2026-10-19 09:56:19','完整更新']
+];
+function detailExtras(id,name,total,lifecycle){
+  const categories = lifecycle ? lifecycleCategories : [];
+  const categoryCards = categories.map(([label,count,english='CATEGORY']) =>
+    '<article class="category-card"><small>'+english+'</small><h3>'+label+'</h3><strong>'+count+'</strong><small>占全部组件 '+(count/total*100).toFixed(1)+'%</small></article>'
+  ).join('');
+  const backups = lifecycleBackups.map(([date,type],index) =>
+    '<li class="backup-card"><div><strong>V1.1.0</strong>'+(index===0?'<span class="tag current">当前</span>':'')+'<span class="tag">'+type+'</span><p>'+total+' 个组件已发布，组件可用率 100%。</p></div><div class="backup-actions"><time datetime="'+date.replace(' ','T')+'">'+icon('calendar')+' '+date+'</time><div>'+downloadLink('oula-vibe-coding.zip','Skill 包')+downloadLink('euler-component-overview.html','页面资源包')+'</div></div></li>'
+  ).join('');
+  return '<section class="detail-section" aria-labelledby="overview-title"><h2 class="section-title" id="overview-title">'+icon('grid')+' 组件概况</h2>'+
+    '<div class="overview-banner"><div><h3>'+name+'</h3>'+(lifecycle?'<p>Product Lifecycle Design Guidelines</p>':'')+'<a class="solid" href="#project/'+id+'/components">查看组件总览页</a></div>'+
+    '<div class="banner-art" aria-hidden="true"><div class="banner-window"><i></i><i></i><i></i></div><div class="banner-window"><i></i><i></i><div class="banner-stats"><span>工作台</span><span>产品概览</span><span>数据分析</span></div><i></i><i></i></div><div class="banner-window"><i></i><i></i><i></i></div></div></div>'+
+    '<div class="component-summary" id="component-summary" tabindex="-1"><span class="summary-icon" aria-hidden="true">'+icon('network')+'</span><div><small>组件总数</small><strong><span class="blue">'+total+'</span> 个组件'+(lifecycle?'，分布于 <span class="blue">'+categories.length+'</span> 个分类':'')+'</strong></div></div>'+
+    (lifecycle?'<div class="category-grid">'+categoryCards+'</div><p class="category-note">分类件数按参考图展示，合计 76。组件总数按参考图展示为 70。</p>':'')+'</section>'+
+    '<section class="detail-section" aria-labelledby="backups-title"><h2 class="section-title" id="backups-title">'+icon('archive')+' 版本备份</h2>'+
+    '<ol class="backup-list">'+backups+'</ol>'+'</section>';
+}
+function showDetail(project){
+  const [id,name,description,total,,,,packageName] = project;
+  const lifecycle = id==='product-lifecycle';
+  const pages = lifecyclePages;
+  const version = 'V1.1.0';
+  const date = '2026-10-19';
+  const owner = '设计系统团队';
+  const side = (className,label) => '<div aria-hidden="true" class="side-card '+className+'">'+label+'<i></i><i></i><i></i></div>';
+  $('detail').innerHTML = side('side-left','设计任务')+side('side-right','设计评审')+side('side-lower','页面资源')+
+    '<nav class="breadcrumb" aria-label="面包屑"><a href="#01"><img class="asset-icon" src="asset-icon.png" alt="">规范资产中心</a>'+icon('chevron')+'<a href="#02">规范目录</a>'+icon('chevron')+'<strong>'+name+'</strong></nav><div class="detail-inner">'+
+    '<div class="hero"><div><h1>'+name+'</h1><p>'+description+'</p></div><dl class="metadata"><dt>当前版本</dt><dd>'+version+'</dd><dt>负责人</dt><dd>'+owner+'</dd><dt>更新时间</dt><dd>'+date+'</dd><dt>Skill 包</dt><dd>'+downloadLink('oula-vibe-coding.zip','立即下载')+'</dd></dl></div>'+
+    '<h2 class="section-title">'+icon('box')+' Skill 包</h2><div class="row">'+
+    '<section class="panel"><h2>'+icon('file')+' 本次更新</h2><h3>'+'上传并更新 '+name+' Skill 包。'+'</h3><p>'+(lifecycle?'规范由设计系统团队维护，当前覆盖 9 个组件分类。':'规范由设计系统团队维护，当前共 '+total+' 个组件。')+'</p></section>'+
+    '<section class="panel"><div class="panel-head"><h2>'+icon('folder')+' 典型页面</h2><button class="light" data-resource="页面资源">'+icon('upload')+' 更新页面资源</button></div><div class="samples">'+pages.map(page=>'<button data-sample="'+page+'">'+page+icon('chevron')+'</button>').join('')+'</div></section></div>'+
+    '<div class="row bottom"><section class="panel"><h2>包信息</h2><dl class="facts">'+fact('规范名称',name)+fact('当前版本',version)+fact('典型页面',pages.length)+fact('更新时间',date)+'</dl><div class="metrics"><div>组件总数<strong>'+formatComponentCount(total)+'</strong></div><div>发布状态<strong class="blue">'+'已发布'+'</strong></div></div></section>'+
+    '<section class="panel"><div class="panel-head"><div><h2>'+icon('folder')+' '+packageName+'/</h2><p>Skill 包目录结构示意</p></div><button class="light" data-resource="Skill 包">'+icon('upload')+' 更新 Skill 包</button></div><div class="tree" aria-label="Skill 包文件目录"><div>'+icon('folder')+' '+packageName+'/</div>'+folder('references','README.md')+folder('tests','README.md')+folder('agents','openai.yaml')+'<div>'+icon('file')+' .gitignore</div>'+folder('scripts','README.md')+'<div>'+icon('file')+' SKILL.md</div>'+folder('skills','README.md')+'<div>'+icon('file')+' DESIGN.md</div><div>'+icon('file')+' AGENTS.md</div></div></section></div>'+detailExtras(id,name,total,lifecycle)+'</div>';
+}
+const showcasePage = 'component-showcase/component-showcase.html';
+const showcaseItems = [{"id":"collection","label":"集合色","keywords":"色彩 色彩系统"},{"id":"typography","label":"字体"},{"id":"spacing","label":"间距"},{"id":"radius","label":"圆角"},{"id":"shadow","label":"阴影"},{"id":"icon","label":"图标"},{"id":"button","label":"按钮"},{"id":"link","label":"链接"},{"id":"layout","label":"栅格布局"},{"id":"divider","label":"分割线"},{"id":"nav-menu","label":"导航菜单"},{"id":"tabs","label":"页签"},{"id":"pagination","label":"分页"},{"id":"steps","label":"步骤条"},{"id":"input","label":"输入框"},{"id":"input-number","label":"数字输入框"},{"id":"select","label":"选择器"},{"id":"cascader","label":"级联选择"},{"id":"time-picker","label":"时间选择器"},{"id":"date-picker","label":"日期选择器"},{"id":"contacts","label":"通讯录"},{"id":"radio","label":"单选框"},{"id":"checkbox","label":"复选框"},{"id":"switch","label":"开关"},{"id":"slider","label":"滑动输入条"},{"id":"upload","label":"上传"},{"id":"rate","label":"评分"},{"id":"avatar","label":"头像"},{"id":"badge","label":"徽标"},{"id":"tag","label":"标签"},{"id":"drag-sort","label":"拖拽排序"},{"id":"form","label":"表单"},{"id":"table","label":"表格"},{"id":"desc-list","label":"描述列表"},{"id":"collapse","label":"折叠面板"},{"id":"list","label":"列表"},{"id":"card","label":"卡片"},{"id":"carousel","label":"图片轮播"},{"id":"statistic","label":"数值显示"},{"id":"empty","label":"空状态"},{"id":"modal","label":"弹窗"},{"id":"modal-msg","label":"消息弹窗"},{"id":"notification","label":"通知提醒框"},{"id":"message","label":"全局提示"},{"id":"alert","label":"警告提示"},{"id":"popconfirm","label":"气泡确认框"},{"id":"tooltip","label":"文字气泡"},{"id":"result","label":"结果页"},{"id":"progress","label":"进度条"},{"id":"scrollbar","label":"滚动条"},{"id":"back-top","label":"返回顶部"}];
+function populateShowcaseResults(){
+  const query = $('board-search').value.trim().toLowerCase();
+  const results = $('board-results');
+  results.hidden = !query;
+  if(!query){
+    results.innerHTML = '';
+    return;
+  }
+  const matches = showcaseItems.filter(item=>(item.label+' '+item.id+' '+(item.keywords || '')).toLowerCase().includes(query));
+  results.innerHTML = matches.length ? matches.map(item=>'<a class="light" href="'+showcasePage+'#'+item.id+'" target="component-showcase">'+item.label+'</a>').join('') : '<p>没有找到匹配的组件。</p>';
+}
+function showBoard([id,name]){
+  const projectRoute = '#project/'+id;
+  $('board').innerHTML = '<div class="board-top"><nav class="breadcrumb" aria-label="面包屑"><a href="#01"><img class="asset-icon" src="asset-icon.png" alt="">规范资产中心</a>'+icon('chevron')+'<a href="#02">规范目录</a>'+icon('chevron')+'<a href="'+projectRoute+'">'+name+'</a>'+icon('chevron')+'<strong>组件总览页</strong></nav></div>'+
+    '<div class="board-body"><div class="board-hero"><div><h1>'+name+'组件总览</h1><p>基础规范、组件示例与设计 Token</p></div><input class="board-search" id="board-search" type="search" placeholder="搜索组件或基础规范" aria-label="搜索组件或基础规范"></div>'+
+    '<div class="board-results" id="board-results" aria-label="搜索结果" hidden></div>'+
+    '<iframe class="showcase-frame" id="showcase-frame" name="component-showcase" title="组件规范与示例" sandbox="allow-same-origin allow-scripts allow-popups" src="'+showcasePage+'#typography"></iframe></div>';
+  $('board-search').addEventListener('input',populateShowcaseResults);
+  $('board-results').addEventListener('click',event=>{
+    const result = event.target.closest('a');
+    if(!result) return;
+    event.preventDefault();
+    $('showcase-frame').src = result.getAttribute('href');
+    $('board-search').value = '';
+    $('board-search').focus();
+    populateShowcaseResults();
+  });
+}
+let currentProject;
+function render(){
+  const route = location.hash.slice(1);
+  currentProject = projects.find(([id])=>route==='project/'+id || route==='project/'+id+'/components');
+  const inBoard = Boolean(currentProject && route.endsWith('/components'));
+  const inDetail = Boolean(currentProject && !inBoard);
+  const intro = !currentProject && (route==='' || route==='01');
+  $('site-header').hidden = Boolean(currentProject);
+  $('chapters').hidden = intro || Boolean(currentProject);
+  $('intro').hidden = !intro;
+  $('catalog').hidden = intro || Boolean(currentProject);
+  $('detail').hidden = !inDetail;
+  $('board').hidden = !inBoard;
+  document.querySelectorAll('#chapters button').forEach(button=>button.setAttribute('aria-current',String(button.dataset.route===(intro?'01':'02'))));
+  if(inDetail){
+    showDetail(currentProject);
+    prepareLocalPageDownload();
+  }
+  if(inBoard) showBoard(currentProject);
+  document.title = currentProject ? (inBoard?'组件总览 · ':'')+currentProject[1]+' · 规范资产中心' : '规范资产中心';
+  const homeVideo = document.querySelector('.home-video');
+  if(homeVideo) intro ? homeVideo.play().catch(()=>{}) : homeVideo.pause();
+  window.scrollTo(0,0);
+}
+function openDialog(title,message,chooseFile=false){
+  $('dialog-title').textContent = title;
+  $('dialog-text').textContent = message;
+  $('resource-file').value = '';
+  $('resource-file').hidden = !chooseFile;
+  $('dialog').showModal();
+}
+$('resource-file').addEventListener('change',event=>{
+  const [file] = event.target.files;
+  if(!file) return;
+  $('dialog-text').textContent = '已选择 '+file.name+'。当前预览仅在本地选择文件。';
+});
+function downloadLink(filename,label){
+  const href = filename === pageDownloadFilename && pageDownloadUrl ? pageDownloadUrl : './'+filename;
+  return '<a class="light" href="'+href+'" download="'+filename+'">'+icon('download')+' '+label+'</a>';
+}
+const pageDownloadFilename = 'euler-component-overview.html';
+const pageDownloadSelector = 'a[download="'+pageDownloadFilename+'"]';
+let pageDownloadUrl;
+let pendingPageDownload;
+let pageDownloadFrame;
+let pageDownloadTimeout;
+function finishPageDownload(){
+  clearTimeout(pageDownloadTimeout);
+  pageDownloadFrame?.remove();
+  pageDownloadFrame = null;
+}
+function showPageDownloadError(){
+  finishPageDownload();
+  pendingPageDownload = null;
+  $('notice').textContent = '页面资源包下载失败，请重试。';
+  $('notice').hidden = false;
+}
+function prepareLocalPageDownload(){
+  if (location.protocol !== 'file:' || pageDownloadUrl || pageDownloadFrame) return;
+  pageDownloadFrame = document.createElement('iframe');
+  pageDownloadFrame.hidden = true;
+  pageDownloadFrame.title = '页面资源包下载';
+  pageDownloadFrame.src = './'+pageDownloadFilename+'?download=1';
+  document.body.append(pageDownloadFrame);
+  pageDownloadTimeout = setTimeout(showPageDownloadError,30000);
+}
+window.addEventListener('message', event=>{
+  if (!pageDownloadFrame || event.source !== pageDownloadFrame.contentWindow ||
+      event.data?.type !== 'component-overview-download' || !(event.data.file instanceof Blob)) return;
+  pageDownloadUrl = URL.createObjectURL(event.data.file);
+  document.querySelectorAll(pageDownloadSelector).forEach(link=>link.href = pageDownloadUrl);
+  finishPageDownload();
+  const link = pendingPageDownload;
+  pendingPageDownload = null;
+  if (link?.isConnected) link.click();
+});
+document.addEventListener('click',event=>{
+  const pageDownload = event.target.closest(pageDownloadSelector);
+  if (pageDownload && location.protocol === 'file:' && !pageDownloadUrl){
+    event.preventDefault();
+    $('notice').hidden = true;
+    pendingPageDownload = pageDownload;
+    prepareLocalPageDownload();
+    return;
+  }
+  const button = event.target.closest('button');
+  if(!button) return;
+  if(button.dataset.route) location.hash = button.dataset.route;
+  if(button.dataset.sample) openDialog(button.dataset.sample,'此页面没有可打开的本地预览。');
+  if(button.dataset.resource==='规范资源'){
+    const picker = $('local-resource-file');
+    picker.value = '';
+    picker.click();
+  }else if(button.dataset.resource){
+    openDialog(button.textContent.trim(),'选择本地'+button.dataset.resource+'文件。',true);
+  }
+});
+window.addEventListener('hashchange',render);
+render();
+</script></html>

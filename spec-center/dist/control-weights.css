@@ -1,0 +1,19 @@
+/* Control text stays regular until a tab or navigation item is selected. */
+:is(button, [role="button"], [role="tab"], .btn, .btn-op, .home-cta, .solid, .dark, .light,
+    .tab, .ant-tabs-tab-btn, .ant-segmented-item-label, .button-tab, .ds-ant-tab-item,
+    .tag, .ant-tag, .ds-live-tag, .tag-filled, .value-tag, .hero-tag, .hero-tag__text,
+    .nav-cat, .nav a, .ant-menu-item, .ant-menu-submenu-title, .chapters [data-route]) {
+  font-weight: 400 !important;
+}
+
+:is(button, [role="button"], [role="tab"], .tag, .ant-tag, .ds-live-tag) :is(b, strong) {
+  font-weight: inherit !important;
+}
+
+.ant-tabs .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn,
+:is([role="tab"][aria-selected="true"], .tab.active, .button-tab.button-tab-active,
+    .ds-ant-tab-item[aria-selected="true"], .nav a.active, .ant-menu-item-selected,
+    .ant-menu-submenu-selected > .ant-menu-submenu-title, .chapters [aria-current="true"]),
+#tabs .ant-segmented-item-selected .ant-segmented-item-label {
+  font-weight: 600 !important;
+}

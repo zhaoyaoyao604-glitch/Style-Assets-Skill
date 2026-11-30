@@ -1,0 +1,45 @@
+/**
+ * 南方基金 智慧办公 — HiUI Icons CSS
+ * 基于 Xiaomi HiUI @hi-ui/icons (packages/icons/icon-resources)
+ * 替代 Font Awesome，使用 SVG sprite
+ *
+ * 用法：<i class="hiui hiui-search"></i>
+ * 尺寸：.hiui-sm (12px) .hiui-md (16px, 默认) .hiui-lg (20px) .hiui-xl (24px)
+ */
+
+/* ── SVG Sprite 引入 ── */
+/* 在 HTML 中引入 hiui-sprite.svg 后即可使用 */
+
+/* ── 基础样式 ── */
+.hiui {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  fill: currentColor;
+  overflow: hidden;
+}
+.hiui use {
+  width: 100%;
+  height: 100%;
+}
+
+/* ── 尺寸变体 ── */
+.hiui-xs { font-size: 10px; }
+.hiui-sm { font-size: 12px; }
+.hiui-md { font-size: 16px; }
+.hiui-lg { font-size: 20px; }
+.hiui-xl { font-size: 24px; }
+.hiui-2xl { font-size: 32px; }
+
+/* ── 旋转/翻转 ── */
+.hiui-spin { animation: hiui-spin 1s linear infinite; }
+.hiui-rotate-90 { transform: rotate(90deg); }
+.hiui-rotate-180 { transform: rotate(180deg); }
+.hiui-flip-h { transform: scaleX(-1); }
+.hiui-flip-v { transform: scaleY(-1); }
+
+@keyframes hiui-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

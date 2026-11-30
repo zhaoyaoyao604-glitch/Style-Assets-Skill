@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="208" viewBox="0 0 208 208">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E8EDF3"/><stop offset="100%" stop-color="#D5DCE6"/></linearGradient></defs>
+  <rect width="208" height="208" fill="url(#g)"/>
+  <g transform="translate(64,44)" fill="none" stroke="#8CA0B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="8" y="0" width="52" height="72" rx="4" fill="#F5F7FA"/>
+    <path d="M8,0 L8,72 Q8,76 12,76 L56,76 Q60,76 60,72 L60,16 L44,0 Z" fill="#F5F7FA"/>
+    <path d="M44,0 L44,16 L60,16"/>
+    <line x1="20" y1="30" x2="48" y2="30"/>
+    <line x1="20" y1="40" x2="48" y2="40"/>
+    <line x1="20" y1="50" x2="40" y2="50"/>
+  </g>
+  <text x="104" y="148" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#8CA0B8">文档示例</text>
+</svg>

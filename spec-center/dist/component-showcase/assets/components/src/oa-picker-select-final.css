@@ -1,0 +1,205 @@
+/* Final interaction corrections for TimePicker, DatePicker and Select demos. */
+#time-picker .oa-final-control,
+#date-picker .oa-final-control,
+#select .oa-final-control {
+  position: relative;
+  overflow: visible;
+}
+
+#time-picker .oa-final-control input,
+#date-picker .oa-final-control input,
+#select .oa-final-control input {
+  box-sizing: border-box;
+  padding-right: 32px;
+}
+
+#time-picker .oa-final-trigger-icon,
+#date-picker .oa-final-trigger-icon,
+#select .oa-final-trigger-icon {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  z-index: 4;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #5f6a7a;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: color 100ms linear, transform 100ms linear;
+}
+
+#time-picker .oa-final-trigger-icon:hover,
+#date-picker .oa-final-trigger-icon:hover,
+#select .oa-final-trigger-icon:hover {
+  color: #d68e10;
+}
+
+#select .oa-final-control[aria-expanded="true"] .oa-final-trigger-icon {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+#time-picker .oa-final-popup,
+#select .oa-final-popup {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  z-index: 1200;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 120px;
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #d9dfe8;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(31, 45, 61, 0.14);
+}
+
+#time-picker .oa-final-popup[hidden],
+#select .oa-final-popup[hidden] {
+  display: none;
+}
+
+#time-picker .oa-final-time-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  height: 204px;
+}
+
+#time-picker .oa-final-time-column {
+  min-width: 0;
+  overflow-y: auto;
+  border-right: 1px solid #ebeef5;
+  scrollbar-width: thin;
+}
+
+#time-picker .oa-final-time-column:last-child {
+  border-right: 0;
+}
+
+#time-picker .oa-final-time-option,
+#select .oa-final-option {
+  box-sizing: border-box;
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #5f6a7a;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+  white-space: nowrap;
+}
+
+#time-picker .oa-final-time-option {
+  height: 34px;
+  padding: 0;
+  text-align: center;
+}
+
+#time-picker .oa-final-time-option:hover,
+#select .oa-final-option:hover {
+  background: #f3f8ff;
+  color: #d68e10;
+}
+
+#time-picker .oa-final-time-option.is-selected,
+#select .oa-final-option.is-selected {
+  background: #eaf3ff;
+  color: #d68e10;
+  font-weight: 500;
+}
+
+#time-picker .oa-final-time-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 40px;
+  padding: 0 8px;
+  border-top: 1px solid #ebeef5;
+}
+
+#time-picker .oa-final-time-now {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #d68e10;
+  cursor: pointer;
+  font: inherit;
+}
+
+#time-picker .oa-final-time-confirm {
+  min-width: 56px;
+  height: 28px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 4px;
+  background: #d68e10;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+
+#select .oa-final-popup {
+  max-height: 240px;
+  overflow-y: auto;
+  padding: 4px 0;
+}
+
+#select .oa-final-option {
+  min-height: 34px;
+  padding: 7px 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#select .oa-final-option[aria-disabled="true"] {
+  color: #c3cad4;
+  cursor: not-allowed;
+  background: transparent;
+}
+
+#select .oa-final-option-check {
+  display: inline-flex;
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #c9d2df;
+  border-radius: 2px;
+  vertical-align: -3px;
+}
+
+#select .oa-final-option.is-selected .oa-final-option-check {
+  border-color: #d68e10;
+  background: #d68e10;
+  color: #fff;
+}
+
+#select .oa-final-option.is-selected .oa-final-option-check::after {
+  content: "✓";
+  font-size: 11px;
+  line-height: 1;
+}
+
+#select .oa-final-light {
+  min-width: 120px;
+}
+
+#select .oa-final-light .oa-final-trigger-icon {
+  right: 8px;
+}
+
+#select .oa-final-control.is-disabled .oa-final-trigger-icon,
+#time-picker .oa-final-control.is-disabled .oa-final-trigger-icon,
+#date-picker .oa-final-control.is-disabled .oa-final-trigger-icon {
+  color: #c3cad4;
+  cursor: not-allowed;
+}
+

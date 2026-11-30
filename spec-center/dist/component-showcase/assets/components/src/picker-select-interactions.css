@@ -1,0 +1,558 @@
+.oa-interactive-section {
+  color: #1f2937;
+}
+
+.oa-interactive-section .oa-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 28px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e5eaf0;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.oa-interactive-section .oa-demo-card {
+  margin-bottom: 24px;
+  padding: 24px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgb(31 41 55 / 8%);
+}
+
+.oa-interactive-section .oa-demo-card h3 {
+  margin: 0 0 18px;
+  color: #8b96a7;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.oa-demo-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.oa-demo-toolbar button {
+  min-width: 64px;
+  height: 32px;
+  padding: 0 14px;
+  color: #5f6a7a;
+  background: #fff;
+  border: 1px solid #d7dee8;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: color 100ms linear, border-color 100ms linear, background 100ms linear;
+}
+
+.oa-demo-toolbar button:hover,
+.oa-demo-toolbar button.is-active {
+  color: #d68e10;
+  border-color: #d68e10;
+}
+
+.oa-demo-toolbar button.is-active {
+  background: #eef6ff;
+}
+
+.oa-picker-demo,
+.oa-select-demo {
+  position: relative;
+  width: 320px;
+  max-width: 100%;
+}
+
+.oa-trigger-label {
+  display: block;
+  margin-bottom: 8px;
+  color: #8b96a7;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ─── 时间选择器触发器（span-based，非 input） ─── */
+.oa-timepicker-interactive .oa-picker-demo {
+  width: 240px;
+}
+
+.oa-timepicker-interactive .oa-picker-trigger {
+  width: 100%;
+  height: 32px;
+  padding: 0 36px 0 12px;
+  border: 1px solid #DFE2E8;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #262626;
+}
+
+.oa-timepicker-interactive .oa-picker-demo.is-open .oa-picker-trigger {
+  border: 1.5px solid #d68e10;
+  box-shadow: 0 0 0 2px rgba(59, 109, 250, 0.2);
+}
+
+.oa-tp-start,
+.oa-tp-end {
+  font-size: 13px;
+  color: #262626;
+  white-space: nowrap;
+}
+
+.oa-tp-start[data-placeholder],
+.oa-tp-end[data-placeholder] {
+  color: #C9CED6;
+}
+
+.oa-tp-start[data-placeholder]::before {
+  content: attr(data-placeholder);
+}
+
+.oa-tp-end[data-placeholder]::before {
+  content: attr(data-placeholder);
+}
+
+.oa-tp-sep {
+  font-size: 11px;
+  color: #C9CED6;
+  padding: 0 4px;
+  flex-shrink: 0;
+}
+
+/* 单时间模式: start 占满 */
+.oa-timepicker-interactive .oa-picker-demo[data-tp-mode="single"] .oa-tp-start,
+.oa-timepicker-interactive .oa-picker-demo .oa-tp-start:only-of-type {
+  flex: 1;
+}
+
+/* 范围模式: start/end 各占一半 */
+.oa-tp-start,
+.oa-tp-end {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.oa-picker-icon {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  color: #929AA6;
+  background: transparent;
+  border: 0;
+  border-radius: 3px;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.oa-picker-icon:hover {
+  color: #d68e10;
+}
+
+.oa-picker-icon:disabled {
+  color: #C9CED6;
+  cursor: not-allowed;
+}
+
+/* 面板打开时图标变色 */
+.oa-timepicker-interactive .oa-picker-demo.is-open .oa-picker-icon {
+  color: #d68e10;
+}
+
+/* ─── 面板 ─── */
+.oa-timepicker-interactive .oa-picker-panel {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 80;
+  width: 240px;
+  background: #fff;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0px 4px 10px rgba(31, 39, 51, 0.1);
+  padding: 4px 8px 8px;
+  overflow: hidden;
+}
+
+/* 时间列 */
+.oa-timepicker-interactive .oa-time-columns {
+  display: grid;
+  height: 168px;
+  padding: 0;
+  margin: 0 -8px;
+}
+
+.oa-timepicker-interactive .oa-time-columns.oa-cols-1 {
+  grid-template-columns: 1fr;
+}
+
+.oa-timepicker-interactive .oa-time-columns.oa-cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.oa-timepicker-interactive .oa-time-columns.oa-cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.oa-timepicker-interactive .oa-time-column {
+  overflow-y: auto;
+  border-right: 1px solid #DFE2E8;
+  scrollbar-width: thin;
+}
+
+.oa-timepicker-interactive .oa-time-column:last-child {
+  border-right: 0;
+}
+
+.oa-timepicker-interactive .oa-time-column button {
+  display: block;
+  width: 100%;
+  height: 24px;
+  padding: 0;
+  color: #262626;
+  background: #fff;
+  border: 0;
+  font-size: 14px;
+  line-height: 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: background 80ms linear;
+}
+
+.oa-timepicker-interactive .oa-time-column button:hover {
+  background: #F2F4F7;
+}
+
+.oa-timepicker-interactive .oa-time-column button.is-selected {
+  color: #d68e10;
+  background: #EFF6FF;
+  font-weight: 500;
+}
+
+/* 面板底部按钮 */
+.oa-timepicker-interactive .oa-panel-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0 0;
+  margin: 0;
+  border-top: none;
+}
+
+.oa-timepicker-interactive .oa-panel-actions.oa-center {
+  justify-content: center;
+}
+
+.oa-timepicker-interactive .oa-panel-actions button {
+  width: 40px;
+  height: 24px;
+  padding: 0;
+  color: #262626;
+  background: #fff;
+  border: 1px solid #DFE2E8;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color 80ms linear;
+}
+
+.oa-timepicker-interactive .oa-panel-actions button:hover {
+  border-color: #d68e10;
+  color: #d68e10;
+}
+
+.oa-timepicker-interactive .oa-panel-actions .oa-primary {
+  color: #fff;
+  background: #d68e10;
+  border-color: #d68e10;
+}
+
+.oa-timepicker-interactive .oa-panel-actions .oa-primary:hover {
+  background: #1a6fe8;
+  border-color: #1a6fe8;
+  color: #fff;
+}
+
+/* 范围模式端点切换 */
+.oa-timepicker-interactive .oa-time-endpoints {
+  display: flex;
+  padding: 4px 0 8px;
+  border-bottom: 1px solid #DFE2E8;
+  margin: 0 -8px 4px;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.oa-timepicker-interactive .oa-time-endpoints button {
+  flex: 1;
+  height: 28px;
+  color: #5F6A7A;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.oa-timepicker-interactive .oa-time-endpoints button.is-active {
+  color: #d68e10;
+  background: #EFF6FF;
+  border-radius: 4px;
+}
+
+/* ─── 禁用/异常状态 ─── */
+.oa-timepicker-interactive .oa-picker-demo.is-disabled .oa-picker-trigger {
+  background: #F5F7FA;
+  border-color: #fff;
+  cursor: not-allowed;
+  color: #C9CED6;
+}
+
+.oa-timepicker-interactive .oa-picker-demo.is-disabled .oa-tp-start,
+.oa-timepicker-interactive .oa-picker-demo.is-disabled .oa-tp-end,
+.oa-timepicker-interactive .oa-picker-demo.is-disabled .oa-tp-sep {
+  color: #C9CED6;
+}
+
+.oa-timepicker-interactive .oa-picker-demo.is-error .oa-picker-trigger {
+  border-color: #F53F3F;
+  box-shadow: none;
+}
+
+/* ─── 选择器触发器 ─── */
+.oa-select-trigger {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 120px;
+  height: 36px;
+  padding: 0 38px 0 12px;
+  color: #4e5969;
+  background: #fff;
+  border: 1px solid #d7dee8;
+  border-radius: 4px;
+  transition: border-color 100ms linear, box-shadow 100ms linear;
+}
+
+.oa-select-demo.is-open .oa-select-trigger {
+  border-color: #d68e10;
+  box-shadow: 0 0 0 2px rgb(35 127 250 / 12%);
+}
+
+.oa-select-demo.is-error .oa-select-trigger {
+  border-color: #f53f3f;
+  box-shadow: none;
+}
+
+.oa-select-demo.is-disabled .oa-select-trigger {
+  color: #c5cbd4;
+  background: #f3f5f8;
+  border-color: #edf0f4;
+  cursor: not-allowed;
+}
+
+.oa-select-arrow,
+.oa-select-clear {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  color: #8290a3;
+  background: transparent;
+  border: 0;
+  border-radius: 3px;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.oa-select-arrow:hover,
+.oa-select-clear:hover {
+  color: #d68e10;
+  background: #eef6ff;
+}
+
+.oa-select-arrow:disabled {
+  color: #c5cbd4;
+  background: transparent;
+  cursor: not-allowed;
+}
+
+.oa-triangle {
+  width: 0;
+  height: 0;
+  border-right: 4px solid transparent;
+  border-left: 4px solid transparent;
+  border-top: 5px solid currentColor;
+  transition: transform 100ms linear;
+}
+
+.is-open .oa-triangle {
+  transform: rotate(180deg);
+}
+
+.oa-select-panel {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  z-index: 80;
+  width: 240px;
+  overflow: hidden;
+  background: #fff;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgb(31 39 51 / 10%);
+}
+
+.oa-picker-panel[hidden],
+.oa-select-panel[hidden] {
+  display: none;
+}
+
+.oa-error-text {
+  min-height: 20px;
+  margin-top: 6px;
+  color: #f53f3f;
+  font-size: 13px;
+}
+
+.oa-select-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.oa-select-trigger {
+  gap: 6px;
+  padding-right: 38px;
+  overflow: hidden;
+  cursor: default;
+}
+
+.oa-select-value,
+.oa-select-placeholder {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.oa-select-placeholder {
+  color: #c5cbd4;
+}
+
+.oa-select-prefix {
+  align-self: stretch;
+  display: inline-flex;
+  align-items: center;
+  margin: 0 6px 0 -12px;
+  padding: 0 12px;
+  color: #5f6a7a;
+  background: #f5f7fa;
+  border-right: 1px solid #d7dee8;
+}
+
+.oa-select-clear {
+  right: 32px;
+  font-size: 16px;
+}
+
+.oa-select-tags {
+  display: flex;
+  min-width: 0;
+  gap: 4px;
+  overflow: hidden;
+}
+
+.oa-select-tag {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  height: 24px;
+  padding: 0 7px;
+  color: #d68e10;
+  background: #eef6ff;
+  border-radius: 3px;
+  white-space: nowrap;
+}
+
+.oa-select-tag button {
+  margin-left: 4px;
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.oa-select-panel {
+  max-height: 224px;
+  overflow-y: auto;
+}
+
+.oa-select-option {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 36px;
+  padding: 0 12px;
+  color: #4e5969;
+  background: #fff;
+  border: 0;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.oa-select-option:hover {
+  background: #f5f8fc;
+}
+
+.oa-select-option.is-selected {
+  color: #d68e10;
+  background: #eef6ff;
+  font-weight: 600;
+}
+
+.oa-select-option input {
+  margin-right: 8px;
+}
+
+.oa-light-select .oa-select-trigger {
+  width: 160px;
+  border-radius: 4px;
+}
+
+/* oa2 组件（.oa2-icon-button）自带图标定位：日历 right:8px、清除 right:30px，保证与结束日期字段最小间隔 8px，此处必须排除 */
+#date-picker [data-lucide="calendar"]:not(.oa2-icon-button),
+#date-picker [class*="calendar-icon"]:not(.oa2-icon-button),
+#date-picker [class*="date-icon"]:not(.oa2-icon-button),
+#date-picker [aria-label*="calendar" i]:not(.oa2-icon-button),
+#date-picker [aria-label*="日期"]:not(.oa2-icon-button) {
+  position: absolute !important;
+  top: 50% !important;
+  right: 8px !important;
+  left: auto !important;
+  width: 16px !important;
+  height: 16px !important;
+  margin: 0 !important;
+  transform: translateY(-50%) !important;
+}
+
+@media (max-width: 920px) {
+  .oa-select-grid {
+    grid-template-columns: 1fr;
+  }
+}

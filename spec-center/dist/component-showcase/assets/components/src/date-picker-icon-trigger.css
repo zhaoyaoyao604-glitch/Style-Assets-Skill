@@ -1,0 +1,36 @@
+#date-picker .oa-date-icon-only-trigger {
+  position: relative !important;
+  padding-right: 32px !important;
+}
+
+#date-picker .oa-date-icon-only-trigger input {
+  padding-right: 32px !important;
+}
+
+#date-picker .oa-date-icon-only-trigger .oa-date-calendar-button {
+  position: absolute !important;
+  top: 50% !important;
+  right: 8px !important;
+  inset-inline-end: 8px !important;
+  width: 16px !important;
+  height: 16px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transform: translateY(-50%) !important;
+  color: inherit;
+  cursor: pointer;
+  z-index: 2;
+}
+
+#date-picker .oa-date-icon-only-trigger .oa-date-calendar-button svg {
+  width: 16px !important;
+  height: 16px !important;
+  pointer-events: none;
+}
+
+#date-picker .oa-date-icon-only-trigger[aria-disabled="true"] .oa-date-calendar-button,
+#date-picker .oa-date-icon-only-trigger.is-disabled .oa-date-calendar-button,
+#date-picker .oa-date-icon-only-trigger.disabled .oa-date-calendar-button {
+  cursor: not-allowed;
+}

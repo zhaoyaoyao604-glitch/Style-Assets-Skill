@@ -1,0 +1,111 @@
+<svg viewBox="0 0 750 769.625" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="750.000000" height="769.624756" fill="none" customFrame="#000000">
+	<defs>
+		<clipPath id="clipPath_52">
+			<rect width="750.000000" height="750.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_53">
+			<rect width="750.000000" height="750.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<linearGradient id="paint_linear_345" x1="82.0313263" x2="667.96875" y1="703.125" y2="703.125" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(99,82,255)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(255,255,255)" offset="1" stop-opacity="0" />
+		</linearGradient>
+		<linearGradient id="paint_linear_346" x1="46.875" x2="580.078247" y1="-3.05175781e-05" y2="516.190552" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(198,191,255)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(108,92,255)" offset="0.884572089" stop-opacity="1" />
+		</linearGradient>
+		<g id="pixso_custom_effect_170">
+			<effect visibility="visible" effectType="backgroundBlur" saturation="0" stdDeviation="117.1875" />
+		</g>
+		<filter id="filter_170" width="375.000000" height="390.204590" x="152.343750" y="105.468750" filterUnits="userSpaceOnUse" customEffect="url(#pixso_custom_effect_170)" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix" />
+			<feBlend result="shape" in="SourceGraphic" in2="BackgroundImageFix" mode="normal" />
+		</filter>
+		<clipPath id="outline_mask_77" transform="matrix(1,0,0,1,-152.344,-105.469)">
+			<path d="M363.494 415.016L459.73 456.681C466.791 459.738 474.833 455.276 475.975 447.667L525.521 117.613C525.567 117.303 525.59 116.999 525.59 116.701C525.59 116.688 525.589 116.674 525.589 116.661C525.56 112.295 520.724 109.36 516.757 111.692L171.455 314.673C167.577 316.952 165.675 320.862 165.675 324.763C165.675 324.784 165.675 324.805 165.675 324.826C165.677 325.071 165.685 325.316 165.702 325.561C165.713 325.73 165.728 325.899 165.746 326.067C166.162 329.87 168.4 333.488 172.391 335.372L250.74 372.364L471.879 171.255L488.494 156.146L474.449 173.67L297.612 394.323L295.493 479.074C295.492 479.103 295.491 479.132 295.491 479.161C295.487 479.475 295.507 479.78 295.547 480.075C296.203 484.901 302.466 486.962 305.819 483.01L363.494 415.016Z" fill="rgb(255,255,255)" fill-rule="evenodd" />
+		</clipPath>
+		<linearGradient id="paint_linear_347" x1="501.865601" x2="300.369965" y1="121.781944" y2="465.666107" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(255,255,255)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(255,255,255)" offset="0.551121116" stop-opacity="0.5" />
+			<stop stop-color="rgb(188,181,255)" offset="0.996738076" stop-opacity="0.800000012" />
+		</linearGradient>
+		<linearGradient id="paint_linear_348" x1="260.896423" x2="476.216522" y1="411.389771" y2="160.075333" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(228,224,255)" offset="0.00725023588" stop-opacity="0" />
+			<stop stop-color="rgb(233,231,255)" offset="0.492415458" stop-opacity="0" />
+			<stop stop-color="rgb(255,255,255)" offset="1" stop-opacity="1" />
+		</linearGradient>
+		<g id="pixso_custom_effect_171">
+			<effect visibility="visible" effectType="backgroundBlur" saturation="0" stdDeviation="128.173828" />
+		</g>
+		<filter id="filter_171" width="351.562500" height="304.687500" x="386.718750" y="386.718750" filterUnits="userSpaceOnUse" customEffect="url(#pixso_custom_effect_171)" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix" />
+			<feBlend result="shape" in="SourceGraphic" in2="BackgroundImageFix" mode="normal" />
+		</filter>
+		<clipPath id="outline_mask_78" transform="matrix(1,0,0,1,-386.719,-386.719)">
+			<path d="M738.281 480.469C738.281 428.692 696.308 386.719 644.531 386.719L386.719 386.719L386.719 597.656C386.719 649.433 428.692 691.406 480.469 691.406L738.281 691.406L738.281 480.469Z" fill="rgb(255,255,255)" fill-rule="evenodd" />
+		</clipPath>
+		<linearGradient id="paint_linear_349" x1="406.25" x2="718.75" y1="386.71875" y2="678.710938" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(231,228,255)" offset="0.0017451694" stop-opacity="1" />
+			<stop stop-color="rgb(211,206,255)" offset="0.578921199" stop-opacity="1" />
+			<stop stop-color="rgb(188,181,255)" offset="0.995392382" stop-opacity="1" />
+		</linearGradient>
+		<linearGradient id="paint_linear_350" x1="410.15625" x2="627.072571" y1="386.71875" y2="677.054138" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(255,255,255)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(255,255,255)" offset="0.393494636" stop-opacity="0" />
+			<stop stop-color="rgb(201,195,255)" offset="0.673827767" stop-opacity="0.776470602" />
+			<stop stop-color="rgb(201,195,255)" offset="0.996208012" stop-opacity="1" />
+		</linearGradient>
+		<g id="pixso_custom_effect_172">
+			<effect x="0.000000" y="28.125002" visibility="visible" fill="rgb(144,132,255)" fill-opacity="0.90196079" effectType="dropShadow" stdDeviation="98.3203201" radius="0" />
+		</g>
+		<filter id="filter_172" width="372.421875" height="406.226318" x="370.429688" y="363.398438" filterUnits="userSpaceOnUse" customEffect="url(#pixso_custom_effect_172)" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix" />
+			<feOffset dx="0.000000" dy="28.125002" in="SourceAlpha" />
+			<feGaussianBlur stdDeviation="32.7734413" />
+			<feColorMatrix type="matrix" values="0 0 0 0 0.564706 0 0 0 0 0.517647 0 0 0 0 1 0 0 0 0.901961 0 " />
+			<feBlend result="effect_dropShadow_1" in2="BackgroundImageFix" mode="normal" />
+			<feBlend result="shape" in="SourceGraphic" in2="effect_dropShadow_1" mode="normal" />
+		</filter>
+	</defs>
+	<rect id="南方股权出差申请" width="750.000000" height="750.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" fill-opacity="0" />
+	<g id="IconGrid" opacity="0" clip-path="url(#clipPath_52)" customFrame="url(#clipPath_52)">
+		<rect id="IconGrid" width="750.000000" height="750.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" fill-opacity="0" />
+		<path id="Vector 4" d="M0 0L750 0" stroke="rgb(233,54,54)" stroke-width="2.343750" transform="matrix(0,1,-1,0,375,0)" />
+		<path id="Vector 5" d="M0 375L750 375" stroke="rgb(233,54,54)" stroke-width="2.343750" />
+		<line id="直线 1" x1="0" x2="1060.35571" y1="0" y2="0" stroke="rgb(233,54,54)" stroke-width="2.343750" transform="matrix(0.706904,-0.70731,0.70731,0.706904,0.428711,750)" />
+		<line id="直线 2" x1="0" x2="1060.35571" y1="0" y2="0" stroke="rgb(233,54,54)" stroke-width="2.343750" transform="matrix(-0.706904,-0.70731,-0.70731,0.706904,750,750)" />
+		<rect id="Rectangle 9" width="653.906250" height="466.406250" x="48.046875" y="141.796875" rx="22.265625" stroke="rgb(233,54,54)" stroke-width="2.343750" />
+		<rect id="Rectangle 11" width="560.156250" height="560.156250" x="94.921875" y="94.921875" rx="22.265625" stroke="rgb(233,54,54)" stroke-width="2.343750" />
+		<rect id="Rectangle 10" width="653.906250" height="466.406281" x="1.171875" y="1.171875" rx="22.265625" stroke="rgb(233,54,54)" stroke-width="2.343750" transform="matrix(-4.37114e-08,-1,1,-4.37114e-08,140.625,703.125)" />
+		<circle id="Ellipse 2" cx="375" cy="375" r="326.953125" stroke="rgb(233,54,54)" stroke-width="2.343750" />
+		<circle id="Ellipse 3" cx="375" cy="375" r="139.453125" stroke="rgb(233,54,54)" stroke-width="2.343750" />
+	</g>
+	<g id="南方股权出差申请" opacity="0.889999986" clip-path="url(#clipPath_53)" customFrame="url(#clipPath_53)">
+		<rect id="南方股权出差申请" width="750.000000" height="750.000000" x="0.000000" y="0.000000" fill="rgb(196,196,196)" fill-opacity="0" />
+		<ellipse id="阴影" rx="292.968750" ry="46.875000" cx="375" cy="703.125" fill="url(#paint_linear_345)" fill-opacity="0.200000003" />
+		<circle id="椭圆 39" cx="375" cy="328.125" r="328.125" fill="url(#paint_linear_346)" />
+		<g data-pixso-skip-parse="true">
+			<foreignObject width="375.000000" height="390.204590" x="152.343750" y="105.468750">
+				<div xmlns="http://www.w3.org/1999/xhtml" style="clip-path:url(#outline_mask_77);height:100%;backdrop-filter:blur(58.593750px);width:100%;-webkit-backdrop-filter:blur(58.593750px);" />
+			</foreignObject>
+		</g>
+		<g filter="url(#filter_170)">
+			<path id="path" d="M363.494 415.016L459.73 456.681C466.791 459.738 474.833 455.276 475.975 447.667L525.521 117.613C526.252 112.739 521.006 109.194 516.757 111.692L171.455 314.673C163.34 319.443 163.878 331.353 172.391 335.372L250.74 372.364L488.494 156.146L297.612 394.323L295.493 479.074C295.355 484.6 302.243 487.226 305.819 483.01L363.494 415.016Z" fill="url(#paint_linear_347)" fill-rule="nonzero" />
+			<path id="path" d="M363.494 415.016L305.819 483.01C302.278 487.184 295.491 484.651 295.491 479.237C295.491 479.183 295.491 479.128 295.493 479.074L297.612 394.323L474.449 173.67L488.494 156.146L471.879 171.255L250.74 372.364L172.391 335.372C168.224 333.405 165.967 329.547 165.702 325.561C165.684 325.295 165.675 325.029 165.675 324.763C165.675 320.862 167.577 316.952 171.455 314.673L516.757 111.692C520.736 109.353 525.59 112.313 525.59 116.701C525.59 116.999 525.567 117.303 525.521 117.613L475.975 447.667C474.833 455.276 466.791 459.738 459.73 456.681L363.494 415.016ZM491.237 158.344L301.097 395.596L299.007 479.162C299.007 479.19 299.006 479.219 299.006 479.247C299.006 479.762 299.125 480.197 299.364 480.553C299.615 480.927 299.999 481.213 300.515 481.41C301.032 481.607 301.509 481.649 301.946 481.537Q302.601 481.369 303.138 480.736L362.499 410.754L461.127 453.455C462.362 453.99 463.584 454.228 464.79 454.169C465.997 454.109 467.189 453.753 468.366 453.1Q470.131 452.121 471.164 450.633L471.165 450.631C471.854 449.639 472.298 448.476 472.498 447.145L522.044 117.091C522.066 116.943 522.077 116.8 522.077 116.662C522.077 116.345 522.019 116.053 521.902 115.788C521.735 115.406 521.447 115.077 521.038 114.801C520.63 114.525 520.217 114.381 519.801 114.368C519.384 114.355 518.963 114.473 518.539 114.723L173.237 317.703C171.817 318.538 170.77 319.576 170.097 320.816L170.097 320.817Q169.188 322.492 169.188 324.66Q169.188 324.9 169.199 325.146C169.274 326.791 169.702 328.202 170.484 329.376C171.266 330.551 172.402 331.49 173.892 332.193L250.115 368.181L486.128 153.545L491.237 158.344Z" fill="url(#paint_linear_348)" fill-opacity="0.5" fill-rule="evenodd" />
+		</g>
+	</g>
+	<g id="折线">
+		<g data-pixso-skip-parse="true">
+			<foreignObject width="351.562500" height="304.687500" x="386.718750" y="386.718750">
+				<div xmlns="http://www.w3.org/1999/xhtml" style="clip-path:url(#outline_mask_78);height:100%;backdrop-filter:blur(64.086914px);width:100%;-webkit-backdrop-filter:blur(64.086914px);" />
+			</foreignObject>
+		</g>
+		<g filter="url(#filter_171)">
+			<path id="矩形 15" d="M386.719 386.719L644.531 386.719C696.308 386.719 738.281 428.692 738.281 480.469L738.281 691.406L480.469 691.406C428.692 691.406 386.719 649.433 386.719 597.656L386.719 386.719Z" fill="url(#paint_linear_349)" fill-opacity="0.5" fill-rule="evenodd" />
+			<path id="矩形 15" d="M386.719 597.656L386.719 386.719L644.531 386.719C696.308 386.719 738.281 428.692 738.281 480.469L738.281 691.406L480.469 691.406C428.692 691.406 386.719 649.433 386.719 597.656ZM644.531 392.578L392.578 392.578L392.578 597.656C392.578 602.058 392.899 606.413 393.541 610.719L393.542 610.724L393.543 610.73L393.543 610.731Q393.891 613.062 394.364 615.375C394.948 618.232 395.672 621.046 396.534 623.816C397.383 626.541 398.365 629.224 399.483 631.865Q400.878 635.164 402.532 638.327L402.533 638.329L402.534 638.331C404.054 641.237 405.737 644.058 407.585 646.793C409.035 648.939 410.573 651.013 412.199 653.016Q415.076 656.56 418.321 659.804C420.489 661.973 422.757 664.018 425.126 665.94C427.123 667.561 429.192 669.094 431.332 670.54Q435.433 673.31 439.79 675.589C441.901 676.693 444.058 677.711 446.26 678.642C448.904 679.761 451.591 680.745 454.32 681.594Q458.47 682.885 462.75 683.761C464.297 684.078 465.85 684.352 467.41 684.585C471.715 685.226 476.068 685.547 480.469 685.547L732.422 685.547L732.422 480.469C732.422 476.068 732.101 471.716 731.46 467.411C731.227 465.851 730.953 464.297 730.636 462.75C730.052 459.896 729.33 457.085 728.468 454.317C727.619 451.589 726.636 448.904 725.517 446.26C724.588 444.062 723.573 441.91 722.471 439.803C720.95 436.893 719.265 434.07 717.415 431.332C715.967 429.189 714.43 427.116 712.806 425.115C710.887 422.751 708.844 420.486 706.679 418.321Q703.434 415.075 699.889 412.197L699.886 412.195C697.885 410.57 695.812 409.034 693.668 407.585C690.931 405.736 688.108 404.051 685.199 402.53Q682.037 400.877 678.74 399.483Q674.786 397.81 670.706 396.539L670.693 396.535C667.922 395.672 665.108 394.949 662.25 394.364C660.704 394.047 659.151 393.773 657.592 393.541Q651.133 392.578 644.531 392.578Z" fill="url(#paint_linear_350)" fill-opacity="0.800000012" fill-rule="evenodd" />
+		</g>
+		<g filter="url(#filter_172)">
+			<path id="矢量 54" d="M644.531 519.333C644.531 585.739 556.641 643.179 556.641 643.179C556.641 643.179 468.75 585.739 468.75 519.333C468.75 471.98 508.1 433.594 556.641 433.594C605.181 433.594 644.531 471.98 644.531 519.333ZM556.641 487.68C537.971 487.68 522.837 502.815 522.837 521.484C522.837 540.154 537.971 555.289 556.641 555.289C575.31 555.289 590.445 540.154 590.445 521.484C590.445 502.815 575.31 487.68 556.641 487.68Z" fill="rgb(255,255,255)" fill-rule="evenodd" />
+		</g>
+	</g>
+</svg>

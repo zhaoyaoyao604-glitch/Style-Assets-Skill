@@ -1,0 +1,22 @@
+/*
+ * Interaction states may change color, border and shadow, but must preserve
+ * the component's original corner geometry.
+ */
+[data-oa-radius-locked],
+[data-oa-radius-locked]:hover,
+[data-oa-radius-locked]:focus,
+[data-oa-radius-locked]:focus-visible,
+[data-oa-radius-locked]:active,
+[data-oa-radius-locked][aria-selected="true"],
+[data-oa-radius-locked][aria-expanded="true"],
+[data-oa-radius-locked][aria-pressed="true"],
+[data-oa-radius-locked].active,
+[data-oa-radius-locked].selected,
+[data-oa-radius-locked].is-active,
+[data-oa-radius-locked].is-selected,
+[data-oa-radius-locked].ds-state-active {
+  border-top-left-radius: var(--oa-radius-top-left) !important;
+  border-top-right-radius: var(--oa-radius-top-right) !important;
+  border-bottom-right-radius: var(--oa-radius-bottom-right) !important;
+  border-bottom-left-radius: var(--oa-radius-bottom-left) !important;
+}

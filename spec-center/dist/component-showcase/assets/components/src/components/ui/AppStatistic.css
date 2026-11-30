@@ -1,0 +1,127 @@
+/* AppStatistic.css — 南方基金智慧办公统计卡片样式 v2.0 */
+
+.app-stat {
+  width: var(--statistic-card-width);
+  background: var(--statistic-card-bg);
+  border-radius: var(--statistic-card-radius);
+  padding: var(--statistic-card-padding-top) var(--statistic-card-padding-x);
+  box-shadow: var(--shadow-hover);
+  position: relative;
+}
+
+/* ============================================================
+ * 卡片标题
+ * ============================================================ */
+.app-stat__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 48px;
+  border-bottom: 1px solid var(--statistic-divider-color);
+  margin: calc(-1 * var(--statistic-card-padding-top)) calc(-1 * var(--statistic-card-padding-x)) 0;
+  padding: 0 var(--statistic-card-padding-x);
+}
+
+.app-stat--with-header { padding-top: 0; }
+
+.app-stat__card-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.app-stat__time {
+  font-size: var(--statistic-time-size);
+  color: var(--statistic-time-color);
+}
+
+/* ============================================================
+ * 主体
+ * ============================================================ */
+.app-stat__body { padding-top: 16px; position: relative; }
+
+/* ============================================================
+ * 对齐方式
+ * ============================================================ */
+.app-stat--left .app-stat__data { text-align: left; }
+.app-stat--center .app-stat__data { text-align: center; }
+.app-stat--right .app-stat__data { text-align: right; }
+
+/* ============================================================
+ * 数据区
+ * ============================================================ */
+.app-stat__data {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.app-stat__label {
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.app-stat__value {
+  font-size: var(--statistic-value-size);
+  font-weight: 500;
+  color: var(--statistic-value-color);
+  line-height: 34px;
+}
+
+/* ============================================================
+ * 图标
+ * ============================================================ */
+.app-stat__icon {
+  position: absolute;
+  top: 16px;
+  right: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-g1);
+  color: var(--color-brand-6);
+  font-size: 20px;
+}
+
+/* ============================================================
+ * 图表区
+ * ============================================================ */
+.app-stat__chart {
+  background: var(--statistic-area-bg);
+  border-radius: 4px;
+  height: 54px;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: var(--color-text-tertiary);
+}
+
+/* ============================================================
+ * 分隔线
+ * ============================================================ */
+.app-stat__divider {
+  height: 1px;
+  background: var(--statistic-divider-color);
+  margin: 8px calc(-1 * var(--statistic-card-padding-x));
+}
+
+/* ============================================================
+ * 底部描述
+ * ============================================================ */
+.app-stat__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 var(--statistic-card-padding-x);
+}
+
+.app-stat__desc {
+  font-size: var(--statistic-desc-size);
+  color: var(--statistic-desc-color);
+  line-height: 20px;
+}

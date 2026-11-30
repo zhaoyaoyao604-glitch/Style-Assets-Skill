@@ -1,0 +1,408 @@
+.oa-picker-live-v3 {
+  --oa-primary: #d68e10;
+  --oa-primary-hover: #4b96ff;
+  --oa-text: #1f2937;
+  --oa-text-secondary: #7f8b9d;
+  --oa-border: #d9e0ea;
+  --oa-fill: #f5f7fa;
+  --oa-option: #eef6ff;
+  color: var(--oa-text);
+}
+
+.oa-picker-live-v3 * {
+  box-sizing: border-box;
+}
+
+.oa-picker-live-v3 .oa-picker-intro {
+  margin: 0 0 24px;
+  color: var(--oa-text-secondary);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.oa-picker-live-v3 .oa-picker-group {
+  margin-bottom: 28px;
+}
+
+.oa-picker-live-v3 .oa-picker-group-title {
+  margin: 0 0 12px;
+  color: #707d90;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.oa-picker-live-v3 .oa-picker-surface {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 24px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(31, 45, 61, 0.08);
+}
+
+.oa-picker-live-v3 .oa-picker-example {
+  width: 320px;
+}
+
+.oa-picker-live-v3 .oa-picker-label {
+  display: block;
+  min-height: 22px;
+  margin-bottom: 8px;
+  color: #8793a5;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.oa-picker-live-v3 .oa-picker-control {
+  position: relative;
+  width: 320px;
+}
+
+.oa-picker-live-v3 .oa-picker-input {
+  display: block;
+  width: 100%;
+  height: 36px;
+  padding: 0 38px 0 12px;
+  overflow: hidden;
+  border: 1px solid var(--oa-border);
+  border-radius: 4px;
+  outline: 0;
+  background: #fff;
+  color: var(--oa-text);
+  font: inherit;
+  font-size: 14px;
+  line-height: 34px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: border-color 0.1s linear, box-shadow 0.1s linear;
+}
+
+.oa-picker-live-v3 .oa-picker-input::placeholder {
+  color: #b8c1ce;
+}
+
+.oa-picker-live-v3 .oa-picker-control:hover .oa-picker-input {
+  border-color: var(--oa-primary-hover);
+}
+
+.oa-picker-live-v3 .oa-picker-control.is-open .oa-picker-input {
+  border-color: var(--oa-primary);
+  box-shadow: 0 0 0 2px rgba(35, 127, 250, 0.14);
+}
+
+.oa-picker-live-v3 .oa-picker-control.is-error .oa-picker-input {
+  border-color: #f04444;
+}
+
+.oa-picker-live-v3 .oa-picker-control.is-disabled .oa-picker-input {
+  background: var(--oa-fill);
+  color: #b8c1ce;
+  cursor: not-allowed;
+}
+
+.oa-picker-live-v3 .oa-picker-icon-button {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  right: 8px;
+  display: inline-flex;
+  width: 20px;
+  height: 20px;
+  padding: 2px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #8491a4;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(-50%);
+}
+
+.oa-picker-live-v3 .oa-picker-icon-button:hover,
+.oa-picker-live-v3 .oa-picker-control.is-open .oa-picker-icon-button {
+  color: var(--oa-primary);
+}
+
+.oa-picker-live-v3 .oa-picker-icon-button svg {
+  display: block;
+  width: 16px;
+  height: 16px;
+}
+
+.oa-picker-live-v3 .oa-picker-control.is-disabled .oa-picker-icon-button {
+  color: #cbd2dc;
+  cursor: not-allowed;
+}
+
+.oa-picker-live-v3 .oa-picker-control.oa-size-large .oa-picker-input {
+  height: 40px;
+  line-height: 38px;
+}
+
+.oa-picker-live-v3 .oa-picker-control.oa-size-small .oa-picker-input {
+  height: 28px;
+  padding-left: 8px;
+  font-size: 12px;
+  line-height: 26px;
+}
+
+.oa-picker-live-v3 .oa-picker-popup {
+  position: absolute;
+  z-index: 80;
+  top: calc(100% + 2px);
+  left: 0;
+  display: none;
+  width: 100%;
+  min-width: 120px;
+  overflow: hidden;
+  border: 1px solid #edf0f5;
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(31, 45, 61, 0.16);
+}
+
+.oa-picker-live-v3 .oa-picker-control.is-open .oa-picker-popup {
+  display: block;
+}
+
+.oa-picker-live-v3 .oa-time-columns {
+  display: grid;
+  min-height: 216px;
+  grid-template-columns: repeat(var(--oa-time-columns, 3), minmax(0, 1fr));
+}
+
+.oa-picker-live-v3 .oa-time-column {
+  max-height: 216px;
+  overflow-y: auto;
+  border-right: 1px solid #edf0f5;
+  scrollbar-width: thin;
+}
+
+.oa-picker-live-v3 .oa-time-column:last-child {
+  border-right: 0;
+}
+
+.oa-picker-live-v3 .oa-time-option,
+.oa-picker-live-v3 .oa-select-option {
+  display: flex;
+  width: 100%;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 0;
+  background: #fff;
+  color: #69768a;
+  font: inherit;
+  font-size: 14px;
+  white-space: nowrap;
+  cursor: pointer;
+  align-items: center;
+}
+
+.oa-picker-live-v3 .oa-time-option {
+  justify-content: center;
+}
+
+.oa-picker-live-v3 .oa-time-option:hover,
+.oa-picker-live-v3 .oa-select-option:hover {
+  background: #f5f8fc;
+}
+
+.oa-picker-live-v3 .oa-time-option.is-selected,
+.oa-picker-live-v3 .oa-select-option.is-selected {
+  background: var(--oa-option);
+  color: var(--oa-primary);
+  font-weight: 500;
+}
+
+.oa-picker-live-v3 .oa-picker-popup-footer {
+  display: flex;
+  min-height: 42px;
+  padding: 6px 10px;
+  border-top: 1px solid #edf0f5;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.oa-picker-live-v3 .oa-link-button,
+.oa-picker-live-v3 .oa-primary-button {
+  min-height: 28px;
+  padding: 0 12px;
+  border-radius: 4px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.oa-picker-live-v3 .oa-link-button {
+  border: 0;
+  background: transparent;
+  color: var(--oa-primary);
+}
+
+.oa-picker-live-v3 .oa-primary-button {
+  border: 1px solid var(--oa-primary);
+  background: var(--oa-primary);
+  color: #fff;
+}
+
+.oa-picker-live-v3 .oa-primary-button:hover {
+  border-color: var(--oa-primary-hover);
+  background: var(--oa-primary-hover);
+}
+
+.oa-picker-live-v3 .oa-range-control .oa-picker-input {
+  padding-left: 12px;
+}
+
+.oa-picker-live-v3 .oa-select-value {
+  position: absolute;
+  top: 0;
+  right: 38px;
+  bottom: 0;
+  left: 12px;
+  display: flex;
+  overflow: hidden;
+  color: var(--oa-text);
+  font-size: 14px;
+  pointer-events: none;
+  white-space: nowrap;
+  align-items: center;
+}
+
+.oa-picker-live-v3 .oa-select-value.is-placeholder {
+  color: #b8c1ce;
+}
+
+.oa-picker-live-v3 .oa-select-control .oa-picker-input {
+  color: transparent;
+  caret-color: transparent;
+}
+
+.oa-picker-live-v3 .oa-select-control.is-searchable .oa-picker-input {
+  color: var(--oa-text);
+  caret-color: var(--oa-primary);
+}
+
+.oa-picker-live-v3 .oa-select-control.is-searchable .oa-select-value {
+  display: none;
+}
+
+.oa-picker-live-v3 .oa-caret {
+  transition: transform 0.1s linear;
+}
+
+.oa-picker-live-v3 .oa-picker-control.is-open .oa-caret {
+  transform: rotate(180deg);
+}
+
+.oa-picker-live-v3 .oa-select-options {
+  max-height: 224px;
+  overflow-y: auto;
+  padding: 4px 0;
+}
+
+.oa-picker-live-v3 .oa-select-option {
+  justify-content: space-between;
+}
+
+.oa-picker-live-v3 .oa-select-check {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  border: 1px solid #c4cdda;
+  border-radius: 2px;
+  color: transparent;
+  line-height: 14px;
+  text-align: center;
+}
+
+.oa-picker-live-v3 .oa-select-option.is-selected .oa-select-check {
+  border-color: var(--oa-primary);
+  background: var(--oa-primary);
+  color: #fff;
+}
+
+.oa-picker-live-v3 .oa-tag-list {
+  position: absolute;
+  top: 0;
+  right: 38px;
+  bottom: 0;
+  left: 8px;
+  display: flex;
+  min-width: 0;
+  overflow: hidden;
+  pointer-events: none;
+  align-items: center;
+  gap: 4px;
+}
+
+.oa-picker-live-v3 .oa-tag {
+  display: inline-flex;
+  max-width: 92px;
+  height: 24px;
+  padding: 0 6px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: #eef6ff;
+  color: var(--oa-primary);
+  font-size: 12px;
+  line-height: 24px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.oa-picker-live-v3 .oa-tag-remove {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.oa-picker-live-v3 .oa-prefix-control {
+  position: relative;
+  width: 320px;
+}
+
+.oa-picker-live-v3 .oa-prefix {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  width: 54px;
+  border-right: 1px solid var(--oa-border);
+  background: #f7f9fc;
+  color: #5f6c80;
+  align-items: center;
+  justify-content: center;
+}
+
+.oa-picker-live-v3 .oa-prefix-control .oa-picker-input {
+  padding-left: 66px;
+}
+
+.oa-picker-live-v3 .oa-select-note {
+  margin-top: 8px;
+  color: #98a3b3;
+  font-size: 12px;
+}
+
+/* Existing date controls keep the calendar icon at a stable 8px inset. */
+#date-picker .oa-picker-icon-button,
+#date-picker [class*="date"] [class*="icon"],
+#date-picker [class*="picker"] [class*="suffix"],
+#date-picker [class*="calendar"] {
+  right: 8px !important;
+}
+
+#date-picker input {
+  padding-right: 36px !important;
+}
+

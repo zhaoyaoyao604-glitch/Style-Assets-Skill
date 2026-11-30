@@ -1,0 +1,138 @@
+/* South OA selector alignment: keep values inside controls and suffix icons 8px from the edge. */
+:is(#select, #cascader, #time-picker, #date-picker) .ant-select-selector,
+:is(#select, #cascader, #time-picker, #date-picker) .ant-picker,
+:is(#select, #cascader, #time-picker, #date-picker) .soa-control-shell {
+  position: relative !important;
+  box-sizing: border-box !important;
+  padding-right: 32px !important;
+}
+
+:is(#select, #cascader) .ant-select-selection-overflow,
+:is(#select, #cascader) .ant-select-selection-wrap,
+:is(#select, #cascader) .soa-selection-values {
+  display: flex !important;
+  min-width: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  gap: 4px !important;
+  overflow: hidden !important;
+}
+
+:is(#select, #cascader) .ant-select-selection-overflow-item,
+:is(#select, #cascader) .ant-select-selection-item,
+:is(#select, #cascader) .soa-selection-item {
+  display: inline-flex !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  align-items: center !important;
+  flex: 0 1 auto !important;
+  white-space: nowrap !important;
+}
+
+:is(#select, #cascader) .ant-select-selection-item-content,
+:is(#select, #cascader) .soa-selection-item-label {
+  min-width: 0 !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+:is(#select, #cascader) .ant-select-selection-item-remove,
+:is(#select, #cascader) .soa-selection-item-remove {
+  position: static !important;
+  display: inline-flex !important;
+  width: 14px !important;
+  height: 14px !important;
+  margin-left: 2px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 14px !important;
+  line-height: 14px !important;
+}
+
+:is(#select, #cascader) .ant-select-selection-item-remove > *,
+:is(#select, #cascader) .soa-selection-item-remove > * {
+  width: 12px !important;
+  height: 12px !important;
+}
+
+:is(#select, #cascader) .ant-select-arrow,
+:is(#time-picker, #date-picker) .ant-picker-suffix,
+:is(#select, #cascader, #time-picker, #date-picker) .soa-control-icon {
+  position: absolute !important;
+  top: 50% !important;
+  right: 8px !important;
+  inset-inline-end: 8px !important;
+  margin: 0 !important;
+  transform: translateY(-50%) !important;
+  z-index: 2 !important;
+}
+
+:is(#select, #cascader) .ant-select-clear,
+:is(#time-picker, #date-picker) .ant-picker-clear,
+:is(#select, #cascader, #time-picker, #date-picker) .soa-control-clear {
+  position: absolute !important;
+  top: 50% !important;
+  right: 28px !important;
+  inset-inline-end: 28px !important;
+  margin: 0 !important;
+  transform: translateY(-50%) !important;
+  z-index: 3 !important;
+}
+
+:is(#select, #cascader, #time-picker, #date-picker) .soa-control-icon,
+:is(#select, #cascader, #time-picker, #date-picker) .soa-control-clear {
+  display: inline-flex !important;
+  width: 16px !important;
+  height: 16px !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+:is(#select, #cascader, #time-picker, #date-picker) .soa-control-icon > *,
+:is(#select, #cascader, #time-picker, #date-picker) .soa-control-clear > * {
+  width: 14px !important;
+  height: 14px !important;
+}
+
+/* Interaction feedback must never mutate the component's original radius. */
+:is(#time-picker, #date-picker) .ant-picker,
+#time-picker .soa-control-shell {
+  border-radius: var(--radius-inner, 4px) !important;
+}
+
+:is(#time-picker, #date-picker) .ant-picker-input:has(.ant-picker-suffix) {
+  position: static;
+}
+
+#date-picker .oula-live-demo .ant-picker {
+  width: 200px;
+  min-height: 32px;
+}
+
+#date-picker .oula-live-demo .ant-picker-range {
+  width: 410px;
+}
+
+:is(#select, #cascader, #time-picker, #date-picker) .soa-control-shell:hover,
+:is(#select, #cascader, #time-picker, #date-picker) .soa-control-shell:focus,
+:is(#select, #cascader, #time-picker, #date-picker) .soa-control-shell:focus-within,
+:is(#select, #cascader, #time-picker, #date-picker) .soa-control-shell:active {
+  border-radius: inherit !important;
+}
+
+#time-picker .soa-control-shell:is(:hover, :focus, :focus-within, :active) {
+  border-radius: var(--radius-inner, 4px) !important;
+}
+
+:is(#time-picker, #date-picker) .ant-picker-suffix svg {
+  width: 14px;
+  height: 14px;
+}
+
+:is(#time-picker, #date-picker) .ant-picker:not(.ant-picker-disabled, .ant-picker-status-error, .ant-picker-status-warning) .ant-picker-suffix,
+#oa2-date-control:not(.is-disabled, .is-error) .oa2-icon-button:has(.oa2-calendar) {
+  color: var(--neutral-mid, #595959);
+}

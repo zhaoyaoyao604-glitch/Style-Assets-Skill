@@ -1,0 +1,191 @@
+/**
+ * 南方基金 智慧办公 — Ant Design v4.6 覆盖样式
+ *
+ * ── 核心策略：交互动画不断层 ──
+ *
+ * 本文件配合 Ant Design v4.6 官方 CSS 工作：
+ *
+ * 1. 先引入 antd/dist/antd.css，保留 v4.6 官方组件结构、状态类和动效。
+ *
+ * 2. 再通过 .ant-btn / .ant-input 等 v4.6 稳定类名映射南方 OA 视觉变量。
+ *
+ * 3. 本文件不写任何 !important
+ *    所有覆盖通过复合选择器优先级生效。
+ *    Antd 生成的 transition/animation 声明不被打断。
+ *
+ * 4. 不写任何 transition / animation 覆盖，让 Ant Design v4.6 的 hover、focus、
+ *    active、弹层进入离开等交互节奏保持原生。
+ */
+
+
+/* ============================================================
+ * Button 按钮 — Token 无法覆盖的变体
+ *
+ * 说明：Antd Button Token 覆盖了 primary/default/dashed/text/link 的基础色，
+ * 但以下场景需要 CSS 补充（Antd 没有 outlined/danger-outlined/danger-text 的 Token）：
+ * ============================================================ */
+
+/* Outlined 线框按钮（Antd default 变体 + 自定义类名） */
+.ant-btn.app-btn--outlined {
+  color: var(--color-brand-6);
+  border-color: var(--color-brand-6);
+  background: transparent;
+}
+.ant-btn.app-btn--outlined:hover {
+  background: var(--color-brand-1);
+  border-color: var(--color-brand-6);
+  color: var(--color-brand-6);
+}
+.ant-btn.app-btn--outlined:active {
+  background: var(--color-brand-2);
+  color: var(--color-brand-7);
+  border-color: var(--color-brand-7);
+}
+.ant-btn.app-btn--outlined:disabled {
+  border-color: var(--color-brand-3);
+  color: var(--btn-disabled-color);
+  background: transparent;
+}
+
+/* Danger-outlined 危险线框 */
+.ant-btn.app-btn--danger-outlined {
+  border-color: var(--color-error-6);
+  color: var(--color-error-6);
+  background: transparent;
+}
+.ant-btn.app-btn--danger-outlined:hover {
+  background: var(--color-error-1);
+  border-color: var(--color-error-6);
+  color: var(--color-error-6);
+}
+.ant-btn.app-btn--danger-outlined:active {
+  background: var(--color-error-2);
+  color: var(--color-error-7);
+  border-color: var(--color-error-7);
+}
+
+/* Danger-text 危险文字 */
+.ant-btn.app-btn--danger-text {
+  color: var(--color-error-6);
+}
+.ant-btn.app-btn--danger-text:hover {
+  background: var(--color-g1);
+  color: var(--color-error-5);
+}
+.ant-btn.app-btn--danger-text:active {
+  background: var(--color-g2);
+  color: var(--color-error-7);
+}
+
+/* Danger primary hover/active 精确覆盖
+ * （Antd dangerColor token 只覆盖基础色，hover/active 需要精确覆盖） */
+.ant-btn.app-btn--danger.ant-btn-primary:not(:disabled):hover {
+  background: var(--btn-danger-bg-hover);
+}
+.ant-btn.app-btn--danger.ant-btn-primary:not(:disabled):active {
+  background: var(--color-error-7);
+}
+
+
+/* ============================================================
+ * Input 输入框 — Token 已覆盖 activeShadow/hoverBorderColor，
+ * 此处仅补充 disabled 状态（Antd 的 disabledBg token 可能不够精确）
+ * ============================================================ */
+.ant-input-disabled,
+.ant-input-affix-wrapper-disabled {
+  background: var(--input-bg-disabled);
+  color: var(--input-color-disabled);
+  cursor: not-allowed;
+}
+
+
+/* ============================================================
+ * Tag 标签 — 南方OA 10色映射（Token 只支持4色语义色）
+ * 注意：AppTag 组件自身 CSS 处理颜色，此处仅控制交互行为
+ * ============================================================ */
+.ant-tag:not(.ant-tag-checkable):not([class*='clickable']):hover {
+  cursor: default;
+  opacity: 1;
+}
+.ant-tag.clickable { cursor: pointer; }
+.ant-tag.clickable:hover { opacity: 0.85; }
+
+/* TOP 渐变标签 */
+.ant-tag.tag-top {
+  background: linear-gradient(107deg, #6694FF 0%, #3B6DFA 100%);
+  border: none;
+  color: #fff;
+}
+
+
+/* ============================================================
+ * Table 表格 — 斑马纹（可选，仅视觉效果，不影响动画）
+ * ============================================================ */
+.ant-table-tbody > tr:nth-child(even) > td {
+  background: var(--color-g1);
+}
+
+
+/* ============================================================
+ * 涨跌色工具类（金融场景）
+ * ============================================================ */
+.text-rise { color: var(--color-rise); }
+.text-rise-bg { background: var(--color-rise-bg); color: var(--color-rise); }
+.text-fall { color: var(--color-fall); }
+.text-fall-bg { background: var(--color-fall-bg); color: var(--color-fall); }
+.text-flat { color: var(--color-flat); }
+
+
+/* ============================================================
+ * 图表色板工具类
+ * ============================================================ */
+.chart-color-1 { color: var(--chart-color-1); }
+.chart-color-2 { color: var(--chart-color-2); }
+.chart-color-3 { color: var(--chart-color-3); }
+.chart-color-4 { color: var(--chart-color-4); }
+.chart-color-5 { color: var(--chart-color-5); }
+.chart-color-6 { color: var(--chart-color-6); }
+.chart-color-7 { color: var(--chart-color-7); }
+.chart-color-8 { color: var(--chart-color-8); }
+
+.chart-bg-1 { background: var(--chart-color-1); }
+.chart-bg-2 { background: var(--chart-color-2); }
+.chart-bg-3 { background: var(--chart-color-3); }
+.chart-bg-4 { background: var(--chart-color-4); }
+.chart-bg-5 { background: var(--chart-color-5); }
+.chart-bg-6 { background: var(--chart-color-6); }
+.chart-bg-7 { background: var(--chart-color-7); }
+.chart-bg-8 { background: var(--chart-color-8); }
+
+
+/* ============================================================
+ * Scrollbar 滚动条
+ * ============================================================ */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb {
+  background: var(--color-g4);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-g5);
+}
+::-webkit-scrollbar-track { background: transparent; }
+
+
+/* ============================================================
+ * 动效保障声明
+ *
+ * 本文件不写任何 transition / animation / animation-duration 覆盖。
+ *
+ * Ant Design v4.6 官方 CSS 为每个组件提供完整的交互样式，包括：
+ *   - Button:    transition: all 0.2s cubic-bezier(0.645, 0.045, 0.355, 1)
+ *   - Input:     transition: all 0.2s (border-color + box-shadow)
+ *   - Select:    transition: all 0.2s
+ *   - Modal:     animation: antZoomIn 0.3s (弹出) / antZoomOut 0.2s (关闭)
+ *   - Drawer:    transition: transform 0.3s (滑入/滑出)
+ *   - Dropdown:  animation: antSlideUpIn 0.2s / antSlideUpOut 0.15s
+ *   - Collapse:  transition: height 0.3s (展开/收起)
+ *   - Steps:     transition: all 0.3s (步骤切换)
+ *
+ * 南方视觉覆盖只改色值、边框和背景，不替换 transition/animation 属性。
+ * ============================================================ */

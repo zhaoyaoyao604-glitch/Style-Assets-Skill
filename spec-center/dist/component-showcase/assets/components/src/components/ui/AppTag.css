@@ -1,0 +1,94 @@
+/* AppTag.css — 南方基金智慧办公标签样式 v3.0 */
+
+/* ============================================================
+ * 基础尺寸
+ * ============================================================ */
+.app-tag--sm { height: var(--tag-height-sm); font-size: 11px; padding: 0 6px; }
+.app-tag--md { height: var(--tag-height-md); font-size: var(--tag-font-size); padding: 0 var(--tag-padding-x); }
+.app-tag--lg { height: var(--tag-height-lg); font-size: 14px; padding: 0 var(--tag-padding-x); }
+
+.app-tag {
+  --tag-color: #d68e10;
+  --tag-bg: #fffae6;
+  --tag-hover-bg: #ffeeb5;
+  --tag-strong-hover: #e3a934;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--tag-radius);
+  line-height: 1;
+  font-weight: 500;
+  transition: color 100ms linear, background-color 100ms linear, border-color 100ms linear;
+}
+
+.app-tag--lightblue { --tag-color:#6372FF; --tag-bg:#E5EBFE; --tag-hover-bg:#CCD8FF; --tag-strong-hover:#8090FF; }
+.app-tag--red { --tag-color:#F53F3F; --tag-bg:#FFECE8; --tag-hover-bg:#FDCDC5; --tag-strong-hover:#F76560; }
+.app-tag--yellow { --tag-color:#F7BA1E; --tag-bg:#FFFCE8; --tag-hover-bg:#FDF4BF; --tag-strong-hover:#F9CC45; }
+.app-tag--gray { --tag-color:#1F2733; --tag-bg:#F2F4F7; --tag-hover-bg:#EBEDF0; --tag-strong-hover:#929AA6; }
+.app-tag--orange { --tag-color:#FF7D00; --tag-bg:#FFF7E8; --tag-hover-bg:#FFE4BA; --tag-strong-hover:#FF9A2E; }
+.app-tag--blue { --tag-color:#d68e10; --tag-bg:#fffae6; --tag-hover-bg:#ffeeb5; --tag-strong-hover:#e3a934; }
+.app-tag--green { --tag-color:#00B42A; --tag-bg:#E8FFEA; --tag-hover-bg:#AFF0B5; --tag-strong-hover:#23C343; }
+.app-tag--magenta { --tag-color:#F5319D; --tag-bg:#FFE8F1; --tag-hover-bg:#FDC2DB; --tag-strong-hover:#F754A8; }
+.app-tag--cyan { --tag-color:#14C9C9; --tag-bg:#E8FFFB; --tag-hover-bg:#B7F4EC; --tag-strong-hover:#37D4CF; }
+.app-tag--purple { --tag-color:#722ED1; --tag-bg:#F5E8FF; --tag-hover-bg:#DDBEF6; --tag-strong-hover:#8D4EDA; }
+
+/* ============================================================
+ * Basic 类型 — 浅色背景 + 深色边框文字
+ * ============================================================ */
+.app-tag--basic { background:var(--tag-bg); border-color:transparent; color:var(--tag-color); }
+.app-tag--basic:hover { background:var(--tag-hover-bg); color:var(--tag-color); }
+
+/* ============================================================
+ * Solid 类型 — 实色填充 + 白字
+ * ============================================================ */
+.app-tag--strong { background:var(--tag-color); border-color:var(--tag-color); color:#FFFFFF; }
+.app-tag--strong:hover { background:var(--tag-strong-hover); border-color:var(--tag-strong-hover); color:#FFFFFF; }
+
+/* ============================================================
+ * Outlined 类型 — 透明背景 + 色边框文字
+ * ============================================================ */
+.app-tag--outline { background:#FFFFFF; border-color:var(--tag-color); color:var(--tag-color); }
+.app-tag--outline:hover { background:var(--tag-bg); border-color:var(--tag-color); color:var(--tag-color); }
+
+/* ============================================================
+ * 可删除标签
+ * ============================================================ */
+.app-tag--closable .anticon-close {
+  font-size: 10px;
+  margin-left: 4px;
+  color: var(--color-g6);
+}
+
+.app-tag[disabled],
+.app-tag.is-disabled {
+  pointer-events: none;
+  background:#F2F4F7;
+  border-color:#DFE2E8;
+  color:#C9CED6;
+  opacity:1;
+}
+
+/* ============================================================
+ * 可添加标签
+ * ============================================================ */
+.app-tag--addable {
+  background: #FFFFFF;
+  border: 1px dashed var(--color-g4);
+  color: var(--color-g7);
+  cursor: pointer;
+}
+.app-tag--addable:hover {
+  border-color: var(--color-brand-6);
+  color: var(--color-brand-6);
+}
+.app-tag__plus { margin-right: 2px; }
+
+/* ============================================================
+ * TOP 渐变标签
+ * ============================================================ */
+.app-tag--top {
+  background: linear-gradient(107deg, #6694FF 0%, #3B6DFA 100%);
+  border: none;
+  color: #FFFFFF;
+  font-weight: 600;
+}

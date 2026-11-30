@@ -1,0 +1,24 @@
+<svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20.000000" height="20.000000" fill="none" clip-path="url(#clipPath_2)" customFrame="url(#clipPath_2)">
+	<defs>
+		<linearGradient id="paint_linear_3" x1="7.49999619" x2="23.3092709" y1="1.00000191" y2="11.6592999" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(55,160,251)" offset="0.00421940908" stop-opacity="1" />
+			<stop stop-color="rgb(55,107,251)" offset="0.659828603" stop-opacity="1" />
+			<stop stop-color="rgb(142,108,254)" offset="1" stop-opacity="1" />
+		</linearGradient>
+		<linearGradient id="paint_linear_4" x1="2.55555534" x2="4.48845243" y1="0" y2="19.8550968" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(255,255,255)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(184,218,252)" offset="1" stop-opacity="0.800000012" />
+		</linearGradient>
+		<clipPath id="clipPath_2">
+			<rect width="20.000000" height="20.000000" x="0.000000" y="0.000000" rx="6.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<linearGradient id="paint_linear_5" x1="11.9997568" x2="11.9997568" y1="4.49963379" y2="7.49963474" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(255,255,255)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(255,255,255)" offset="1" stop-opacity="0" />
+		</linearGradient>
+	</defs>
+	<rect id="图标/20/余额" width="20.000000" height="20.000000" x="0.000000" y="0.000000" rx="6.000000" fill="url(#paint_linear_3)" />
+	<path id="减去顶层" d="M5.03906 7.49951L15.0385 7.49951L14.4443 5.97669C14.0428 4.94768 12.8832 4.43897 11.8542 4.84046L5.03906 7.49951Z" fill="url(#paint_linear_5)" fill-rule="evenodd" />
+	<path id="减去顶层" d="M15 8L5 8C4.72386 8 4.5 8.22386 4.5 8.5L4.5 12.5C4.5 13.6046 5.39543 14.5 6.5 14.5L13.5 14.5C14.6046 14.5 15.5 13.6046 15.5 12.5L15.5 8.5C15.5 8.22386 15.2761 8 15 8ZM9 11.5C9 11.2239 8.77614 11 8.5 11L6.5 11C6.22386 11 6 11.2239 6 11.5C6 11.7761 6.22386 12 6.5 12L8.5 12C8.77614 12 9 11.7761 9 11.5Z" fill="rgb(255,255,255)" fill-rule="evenodd" />
+	<rect id="图标/20/余额" width="19.000000" height="19.000000" x="0.500000" y="0.500000" rx="5.500000" stroke="url(#paint_linear_4)" stroke-opacity="0" stroke-width="1.000000" />
+</svg>

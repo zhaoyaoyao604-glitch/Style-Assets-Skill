@@ -1,0 +1,90 @@
+/**
+ * AppButton.css — 按钮组件样式
+ *
+ * 基于 Ant Design v4.6 Button，使用复合选择器
+ * （.app-btn--xxx.ant-btn-xxx:hover）覆盖南方视觉样式。
+ * 不写 !important，不写 transition/animation，让 Antd v4.6 动效完整运行。
+ */
+
+/* ============================================================
+ * 尺寸修正（迷你 20px Antd 无对应 size）
+ * ============================================================ */
+.app-btn--mini.ant-btn-sm {
+  height: var(--btn-height-mini);
+  padding: 0 var(--btn-padding-x-mini);
+  font-size: var(--btn-font-size-mini);
+  line-height: var(--btn-height-mini);
+}
+
+/* ============================================================
+ * Outlined 线框按钮
+ * 选择器 .app-btn--outlined.ant-btn-default 优先级 > Antd 的 :where(.ant-btn)
+ * ============================================================ */
+.app-btn--outlined.ant-btn-default {
+  color: var(--btn-outlined-color);
+  border-color: var(--btn-outlined-border);
+  background: var(--btn-outlined-bg);
+}
+.app-btn--outlined.ant-btn-default:hover {
+  background: var(--btn-outlined-bg-hover);
+  border-color: var(--btn-outlined-border);
+  color: var(--btn-outlined-color);
+}
+.app-btn--outlined.ant-btn-default:active {
+  background: var(--btn-outlined-bg-active);
+}
+.app-btn--outlined.ant-btn-default:disabled {
+  border-color: var(--btn-outlined-border-disabled);
+  color: var(--btn-disabled-color);
+  background: transparent;
+}
+
+/* ============================================================
+ * 圆形图标按钮
+ * ============================================================ */
+.app-btn--circle.ant-btn-circle {
+  border-radius: var(--btn-radius-full);
+  padding: 0;
+}
+.app-btn--circle.app-btn--mini { width: var(--btn-height-mini); }
+.app-btn--circle.app-btn--sm   { width: var(--btn-height-sm); }
+.app-btn--circle.app-btn--md   { width: var(--btn-height-md); }
+.app-btn--circle.app-btn--lg   { width: var(--btn-height-lg); }
+
+/* ============================================================
+ * Danger 变体 hover/active 精确控制
+ * 复合选择器 .app-btn--danger.ant-btn-primary:not(:disabled):hover
+ * 优先级足够覆盖 Antd 默认 hover 色
+ * ============================================================ */
+.app-btn--danger.ant-btn-primary:not(:disabled):hover {
+  background: var(--btn-danger-bg-hover);
+}
+.app-btn--danger.ant-btn-primary:not(:disabled):active {
+  background: var(--color-error-7);
+}
+
+/* Danger-outlined 危险线框 */
+.app-btn--danger-outlined.ant-btn-default {
+  border-color: var(--color-error-6);
+  color: var(--color-error-6);
+  background: transparent;
+}
+.app-btn--danger-outlined.ant-btn-default:hover {
+  background: var(--color-error-1);
+}
+.app-btn--danger-outlined.ant-btn-default:active {
+  background: var(--color-error-2);
+}
+
+/* Danger-text 危险文字 */
+.app-btn--danger-text.ant-btn-text {
+  color: var(--color-error-6);
+}
+.app-btn--danger-text.ant-btn-text:hover {
+  background: var(--color-g1);
+  color: var(--color-error-5);
+}
+.app-btn--danger-text.ant-btn-text:active {
+  background: var(--color-g3);
+  color: var(--color-error-7);
+}

@@ -2085,9 +2085,9 @@
     .ds-upload-batch-card {
       width: 640px;
       max-width: 100%;
-      background: #FFFFFF;
+      background: var(--neutral-white);
       border-radius: 8px;
-      box-shadow: 0px 8px 20px 0px rgba(31, 39, 51, 0.1);
+      box-shadow: var(--shadow-medium);
       overflow: hidden;
       display: flex;
       flex-direction: column;
@@ -2098,24 +2098,24 @@
       align-items: center;
       padding: 12px 20px;
       gap: 8px;
-      border-bottom: 1px solid #EBEDF0;
+      border-bottom: 1px solid var(--ant-color-border-secondary);
       flex-shrink: 0;
     }
     .ds-upload-batch-title {
       flex: 1;
       font-size: 16px;
       font-weight: 500;;
-      color: #262626;
+      color: var(--neutral-dark);
       line-height: 22px;
     }
     .ds-upload-batch-close {
       width: 16px;
       height: 16px;
       cursor: pointer;
-      color: #929AA6;
+      color: var(--neutral-light);
       flex-shrink: 0;
     }
-    .ds-upload-batch-close:hover { color: #262626; }
+    .ds-upload-batch-close:hover { color: var(--neutral-dark); }
     .ds-upload-batch-body {
       display: flex;
       flex-direction: column;
@@ -2130,19 +2130,19 @@
     }
     .ds-upload-batch-helper {
       font-size: 12px;
-      color: #929AA6;
+      color: var(--neutral-light);
       line-height: 17px;
     }
     .ds-upload-batch-dropzone {
       width: 100%;
       min-height: 160px;
       max-height: 240px;
-      border: 1px dashed #DFE2E8;
+      border: 1px dashed var(--ant-color-border);
       border-radius: 6px;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #929AA6;
+      color: var(--neutral-light);
       font-size: 14px;
       line-height: 20px;
       cursor: pointer;
@@ -2150,8 +2150,8 @@
     }
     .ds-upload-batch-dropzone:hover,
     .ds-upload-batch-dropzone.is-dragover {
-      border-color: #d68e10;
-      background: #F0F7FF;
+      border-color: var(--color-primary-6);
+      background: var(--ant-color-primary-bg);
     }
     .ds-upload-batch-footer {
       height: 52px;
@@ -2170,34 +2170,34 @@
       line-height: 30px;
       font-weight: 500;
       cursor: pointer;
-      border: 1px solid #DFE2E8;
+      border: 1px solid var(--ant-color-border);
     }
     .ds-upload-batch-footer-btn.is-secondary {
-      background: #FFFFFF;
-      color: #262626;
+      background: var(--neutral-white);
+      color: var(--neutral-dark);
     }
     .ds-upload-batch-footer-btn.is-secondary:hover {
-      border-color: #d68e10;
-      color: #d68e10;
+      border-color: var(--color-primary-6);
+      color: var(--color-primary-6);
     }
     .ds-upload-batch-footer-btn.is-primary.is-disabled,
     .ds-upload-batch-footer-btn.is-primary:disabled {
-      background: #F2F4F7;
-      color: #C9CED6;
+      background: var(--neutral-bg-light);
+      color: var(--neutral-light);
       cursor: not-allowed;
-      border-color: #DFE2E8;
+      border-color: var(--ant-color-border);
     }
     .ds-upload-batch-footer-btn.is-primary:not(:disabled) {
-      background: #d68e10;
-      color: #FFFFFF;
-      border-color: #d68e10;
+      background: var(--color-primary-6);
+      color: var(--neutral-white);
+      border-color: var(--color-primary-6);
     }
     .ds-upload-batch-footer-btn.is-primary:not(:disabled):hover {
-      background: #1567E8;
+      background: var(--color-primary-7);
     }
     /* 列表表格样式（匹配设计稿单列表格） */
     .ds-upload-batch-table {
-      border: 1px solid #EBEDF0;
+      border: 1px solid var(--ant-color-border-secondary);
       border-radius: 6px;
       overflow: hidden;
       min-height: 280px;
@@ -2208,11 +2208,11 @@
       grid-template-columns: minmax(0, 1fr) 90px 120px 100px;
       align-items: center;
       padding: 0 16px;
-      background: rgba(31, 39, 51, 0.06);
-      border-bottom: 1px solid #EBEDF0;
+      background: var(--neutral-bg-light);
+      border-bottom: 1px solid var(--ant-color-border-secondary);
       font-size: 14px;
       font-weight: 500;;
-      color: #262626;
+      color: var(--neutral-dark);
     }
     .ds-upload-batch-table-head span:first-child {
       border-radius: 6px 0 0 0;
@@ -2223,10 +2223,10 @@
       grid-template-columns: minmax(0, 1fr) 90px 120px 100px;
       align-items: center;
       padding: 0 16px;
-      background: #FFFFFF;
-      border-bottom: 1px solid #EBEDF0;
+      background: var(--neutral-white);
+      border-bottom: 1px solid var(--ant-color-border-secondary);
       font-size: 14px;
-      color: #262626;
+      color: var(--neutral-dark);
     }
     .ds-upload-batch-table-row:last-child {
       border-bottom: none;
@@ -2236,14 +2236,14 @@
       left: 0;
       bottom: 0;
       height: 2px;
-      background: #d68e10;
+      background: var(--color-primary-6);
       pointer-events: none;
     }
     .ds-upload-batch-table-row.is-uploading {
       position: relative;
     }
     .ds-upload-batch-table-row.is-error {
-      color: #F53F3F;
+      color: var(--ant-color-error);
     }
     .ds-upload-batch-row-name {
       display: flex;
@@ -2263,7 +2263,7 @@
       white-space: nowrap;
     }
     .ds-upload-batch-row-size {
-      color: #5F6A7A;
+      color: var(--neutral-mid);
     }
     .ds-upload-batch-row-actions {
       display: flex;
@@ -2277,7 +2277,7 @@
       gap: 4px;
       font-size: 13px;
       line-height: 20px;
-      color: #5F6A7A;
+      color: var(--neutral-mid);
     }
     .ds-upload-batch-row-status img.ds-upload-status-icon {
       width: 14px;
@@ -2303,13 +2303,13 @@
       .ds-upload-batch-spinner { animation: none; }
     }
     .ds-upload-batch-row-status.is-status-uploading {
-      color: #d68e10;
+      color: var(--color-primary-6);
     }
     .ds-upload-batch-row-status.is-status-success {
-      color: #00A870;
+      color: var(--ant-color-success);
     }
     .ds-upload-batch-row-status.is-status-error {
-      color: #F53F3F;
+      color: var(--ant-color-error);
     }
     .ds-upload-batch-row-actions .ds-upload-text-action {
       background: none;
@@ -2318,26 +2318,26 @@
       font-size: 13px;
       line-height: 20px;
       cursor: pointer;
-      color: #d68e10;
+      color: var(--color-primary-6);
     }
     .ds-upload-batch-row-actions .ds-upload-text-action:hover {
-      color: #1567E8;
+      color: var(--color-primary-7);
       text-decoration: underline;
     }
     .ds-upload-batch-row-actions .ds-upload-text-action.is-danger {
-      color: #F53F3F;
+      color: var(--ant-color-error);
     }
     .ds-upload-batch-row-actions .ds-upload-text-action.is-danger:hover {
-      color: #D92E2E;
+      color: var(--ant-color-error-active);
       text-decoration: underline;
     }
     .ds-upload-batch-mode {
       height: 28px;
       padding: 0 10px;
-      border: 1px solid #DFE2E8;
+      border: 1px solid var(--ant-color-border);
       border-radius: 4px;
-      background: #fff;
-      color: #5F6A7A;
+      background: var(--neutral-white);
+      color: var(--neutral-mid);
       font-size: 12px;
       line-height: 26px;
       font-weight: 500;;
@@ -2346,8 +2346,8 @@
     .ds-upload-batch-mode:hover,
     .ds-upload-batch-mode:focus-visible,
     .ds-upload-batch-mode.is-active {
-      border-color: #d68e10;
-      color: #d68e10;
+      border-color: var(--color-primary-6);
+      color: var(--color-primary-6);
       outline: none;
     }
     .ds-upload-batch-flow-head {
@@ -2362,7 +2362,7 @@
       margin: 0 -20px;
       min-height: 200px;
       max-height: 320px;
-      border: 1px dashed #DFE2E8;
+      border: 1px dashed var(--ant-color-border);
       border-radius: 6px;
       display: flex;
       flex-wrap: wrap;
@@ -2386,7 +2386,7 @@
       align-items: center;
       justify-content: center;
       font-size: 13px;
-      color: #929AA6;
+      color: var(--neutral-light);
       line-height: 20px;
       user-select: none;
     }
@@ -2400,9 +2400,9 @@
     .ds-upload-batch-photo-frame {
       width: 116px;
       height: 116px;
-      border: 1px solid #DFE2E8;
+      border: 1px solid var(--ant-color-border);
       border-radius: 4px;
-      background: #F2F4F7;
+      background: var(--neutral-bg-light);
       overflow: hidden;
       position: relative;
       display: flex;
@@ -2420,10 +2420,10 @@
     .ds-upload-batch-photo-frame.is-empty svg {
       width: 48px;
       height: 32px;
-      color: #C9CED6;
+      color: var(--neutral-light);
     }
     .ds-upload-batch-photo-frame.is-uploading {
-      background: #FFFFFF;
+      background: var(--neutral-white);
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -2433,16 +2433,16 @@
     .ds-upload-batch-photo-frame.is-uploading svg {
       width: 20px;
       height: 20px;
-      color: #d68e10;
+      color: var(--color-primary-6);
     }
     .ds-upload-batch-photo-frame.is-uploading .ds-photo-state-text {
       font-size: 14px;
       line-height: 20px;
-      color: #929AA6;
+      color: var(--neutral-light);
     }
     .ds-upload-batch-photo-frame.is-error {
-      border-color: #DFE2E8;
-      background: #FFFFFF;
+      border-color: var(--ant-color-border);
+      background: var(--neutral-white);
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -2452,25 +2452,25 @@
     .ds-upload-batch-photo-frame.is-error svg {
       width: 20px;
       height: 20px;
-      color: #5F6A7A;
+      color: var(--neutral-mid);
     }
     .ds-upload-batch-photo-frame.is-error .ds-photo-state-text {
       font-size: 14px;
       line-height: 20px;
-      color: #929AA6;
+      color: var(--neutral-light);
     }
     .ds-upload-batch-photo-tile .ds-upload-batch-photo-name {
       width: 100%;
       text-align: center;
       font-size: 14px;
       line-height: 20px;
-      color: #5F6A7A;
+      color: var(--neutral-mid);
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
     }
     .ds-upload-batch-photo-tile.is-error .ds-upload-batch-photo-name {
-      color: #F53F3F;
+      color: var(--ant-color-error);
     }
     /* ── 照片悬浮交互：预览 + 删除（与照片墙一致） ── */
     .ds-photo-hover-overlay {
@@ -2736,6 +2736,39 @@
       background: #FFF7F5;
       border-color: #FFECE8;
     }
+    [data-upload-list] > .ds-upload-row {
+      background: var(--neutral-bg-light, #F5F5F5);
+      border: 0;
+    }
+    [data-upload-list] > .ds-upload-row.is-uploading::after {
+      background: var(--neutral-border-light, #E5E5E5);
+    }
+    .ds-upload-file-icon.is-word {
+      color: var(--ant-color-info, #296CD1);
+    }
+    .ds-upload-file-icon.is-pdf,
+    .ds-upload-list .ds-upload-state-icon.is-error,
+    .ds-upload-list .ds-upload-action.is-danger {
+      color: var(--ant-color-error, #F54940);
+    }
+    .ds-upload-file-icon.is-zip {
+      color: var(--color-primary-6, #D68E10);
+    }
+    .ds-upload-list .ds-upload-state-icon.is-success {
+      color: var(--ant-color-success, #00B99A);
+    }
+    .ds-upload-list .ds-upload-action.is-muted {
+      color: var(--neutral-mid, #595959);
+    }
+    .ds-upload-list .ds-upload-action.is-muted:hover {
+      color: var(--color-primary-6, #D68E10);
+      background: var(--ant-color-primary-bg, #FFFAE6);
+    }
+    .ds-upload-list .ds-upload-action.is-danger:hover {
+      color: var(--ant-color-error, #F54940);
+      border-color: var(--ant-color-error, #F54940);
+      background: var(--ant-color-error-bg, #FFF3F0);
+    }
     .ds-upload-row.is-uploading::after {
       content: "";
       position: absolute;
@@ -2782,6 +2815,11 @@
       align-items: center;
       justify-content: center;
       overflow: hidden;
+    }
+    [data-upload-list="photo"] .ds-upload-photo-mini {
+      border: 0;
+      background-color: var(--neutral-bg-light, #F5F5F5);
+      color: var(--color-primary-6, #D68E10);
     }
     .ds-upload-photo-mini svg {
       width: 20px;
@@ -3983,7 +4021,7 @@
     .ds-upload-wall-title,
     .ds-upload-batch-title {
       margin-bottom: 16px;
-      color: #929AA6;
+      color: var(--neutral-light);
       font-size: 14px;
       line-height: 20px;
       font-weight: 500;;
@@ -4504,7 +4542,7 @@
     .ds-upload-batch-matrix {
       width: 1200px;
       max-width: 100%;
-      background: #F2F4F7;
+      background: var(--neutral-bg-light);
       padding: 20px;
       display: grid;
       grid-template-columns: repeat(2, minmax(480px, 1fr));
@@ -4513,16 +4551,16 @@
     }
     .ds-upload-batch-card {
       min-height: 420px;
-      background: #fff;
+      background: var(--neutral-white);
       padding: 20px;
     }
     .ds-upload-batch-file {
       width: 640px;
       max-width: 100%;
       height: 420px;
-      border: 1px solid #DFE2E8;
+      border: 1px solid var(--ant-color-border);
       border-radius: 4px;
-      background: #fff;
+      background: var(--neutral-white);
       overflow: hidden;
       display: flex;
       flex-direction: column;
@@ -4535,14 +4573,14 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 1px solid #EBEDF0;
-      color: #262626;
+      border-bottom: 1px solid var(--ant-color-border-secondary);
+      color: var(--neutral-dark);
       font-size: 14px;
       font-weight: 500;;
     }
     .ds-upload-batch-file-foot {
       height: 52px;
-      border-top: 1px solid #EBEDF0;
+      border-top: 1px solid var(--ant-color-border-secondary);
       border-bottom: 0;
       justify-content: flex-end;
       gap: 8px;
@@ -4555,21 +4593,21 @@
     }
     .ds-upload-batch-table {
       margin: 0;
-      border: 1px solid #EBEDF0;
+      border: 1px solid var(--ant-color-border-secondary);
       font-size: 12px;
       line-height: 17px;
-      color: #262626;
+      color: var(--neutral-dark);
     }
     .ds-upload-batch-tr {
       min-height: 40px;
       display: grid;
       grid-template-columns: minmax(220px, 1fr) 110px 132px;
-      border-bottom: 1px solid #EBEDF0;
+      border-bottom: 1px solid var(--ant-color-border-secondary);
       align-items: center;
     }
     .ds-upload-batch-th {
-      background: #F5F7FA;
-      color: #5F6A7A;
+      background: var(--neutral-bg-light);
+      color: var(--neutral-mid);
       font-weight: 500;;
     }
     .ds-upload-batch-td {
@@ -4580,21 +4618,21 @@
       white-space: nowrap;
     }
     .ds-upload-batch-status {
-      color: #00A870;
+      color: var(--ant-color-success);
     }
     .ds-upload-batch-status.is-uploading {
-      color: #d68e10;
+      color: var(--color-primary-6);
     }
     .ds-upload-batch-status.is-error {
-      color: #F53F3F;
+      color: var(--ant-color-error);
     }
     .ds-upload-batch-photo {
       width: 560px;
       max-width: 100%;
       height: 500px;
-      border: 1px solid #DFE2E8;
+      border: 1px solid var(--ant-color-border);
       border-radius: 4px;
-      background: #fff;
+      background: var(--neutral-white);
       padding: 20px;
     }
     .ds-upload-batch-photo-head {
@@ -4608,20 +4646,20 @@
       width: 520px;
       max-width: 100%;
       min-height: 320px;
-      border: 1px dashed #DFE2E8;
+      border: 1px dashed var(--ant-color-border);
       border-radius: 4px;
-      background: #F5F7FA;
+      background: var(--neutral-bg-light);
       padding: 16px;
-      color: #929AA6;
+      color: var(--neutral-light);
       transition: border-color var(--motion-duration-fast) linear, background var(--motion-duration-fast) linear;
     }
     .ds-upload-batch-photo-area.is-dragover {
-      border-color: #d68e10;
-      background: #fffae6;
+      border-color: var(--color-primary-6);
+      background: var(--ant-color-primary-bg);
     }
     .ds-upload-batch-photo-tip {
       margin-bottom: 12px;
-      color: #929AA6;
+      color: var(--neutral-light);
       font-size: 12px;
       line-height: 17px;
     }
@@ -4633,7 +4671,7 @@
     .ds-upload-batch-photo-item {
       width: 116px;
       height: 138px;
-      color: #262626;
+      color: var(--neutral-dark);
       font-size: 12px;
       line-height: 17px;
     }
@@ -4642,10 +4680,10 @@
       width: 116px;
       height: 116px;
       margin-bottom: 5px;
-      border: 1px solid #DFE2E8;
+      border: 1px solid var(--ant-color-border);
       border-radius: 4px;
-      background: linear-gradient(135deg, #EEF6FF 0%, #DDEBFF 54%, #F5F7FA 100%);
-      color: #d68e10;
+      background: linear-gradient(135deg, var(--ant-color-info-bg) 0%, var(--ant-color-info-border) 54%, var(--neutral-bg-light) 100%);
+      color: var(--color-primary-6);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -4656,9 +4694,9 @@
       height: 34px;
     }
     .ds-upload-batch-photo-thumb.is-error {
-      border-color: #F53F3F;
-      background: #FFF1F0;
-      color: #F53F3F;
+      border-color: var(--ant-color-error);
+      background: var(--ant-color-error-bg);
+      color: var(--ant-color-error);
     }
     .ds-upload-batch-photo-thumb.is-uploading::after {
       content: "";
@@ -4669,7 +4707,7 @@
     .ds-upload-batch-photo-percent {
       position: absolute;
       z-index: 1;
-      color: #fff;
+      color: var(--neutral-white);
       font-size: 12px;
     }
     .ds-upload-batch-photo-name {
@@ -4685,7 +4723,7 @@
 	      width: 1200px;
 	      max-width: 100%;
 	      padding: 20px;
-	      background: #F2F4F7;
+	      background: var(--neutral-bg-light);
 	      overflow: hidden;
 	    }
     .ds-upload-batch-flow.is-active {
@@ -4710,7 +4748,7 @@
 	      width: 100%;
 	      min-height: 44px;
 	      padding: 8px 16px 10px 20px;
-      background: #F5F7FA;
+      background: var(--neutral-bg-light);
 	      border-radius: 4px;
 	      overflow: visible;
 	    }
@@ -4718,8 +4756,8 @@
       min-height: 56px;
     }
     .ds-upload-batch-flow .ds-upload-row.is-error {
-      background: #FFF7F5;
-      border-color: #FFECE8;
+      background: var(--ant-color-error-bg);
+      border-color: var(--ant-color-error-border);
     }
     .ds-upload-batch-flow .ds-upload-file-icon,
     .ds-upload-batch-flow .ds-upload-state-icon,
@@ -4740,14 +4778,14 @@
       height: 16px;
     }
 	    .ds-upload-batch-flow .ds-upload-action.is-muted {
-	      color: #d68e10;
+	      color: var(--color-primary-6);
 	    }
 	    .ds-upload-batch-flow .ds-upload-action.is-danger {
-	      color: #F53F3F;
+	      color: var(--ant-color-error);
 	    }
 	    .ds-upload-batch-flow .ds-upload-action.is-retry,
 	    .ds-upload-batch-flow .ds-upload-row.is-error .ds-upload-action.is-retry {
-	      color: #d68e10;
+	      color: var(--color-primary-6);
       min-width: 28px;
       padding: 0;
 	      border: 0;
@@ -4787,7 +4825,7 @@
 	      padding: 4px 8px;
 	      border-radius: 4px;
 	      background: rgba(31, 39, 51, .92);
-	      color: #fff;
+	      color: var(--neutral-white);
 	      font-size: 12px;
 	      line-height: 18px;
 	      font-weight: 500;;
@@ -4818,7 +4856,7 @@
 	    }
     .ds-upload-batch-flow .ds-upload-action.is-retry:hover,
     .ds-upload-batch-flow .ds-upload-row.is-error .ds-upload-action.is-retry:hover {
-      color: #0F6BFF;
+      color: var(--color-primary-7);
       border: 0;
       background: transparent;
     }
@@ -4837,7 +4875,7 @@
       padding: 6px 8px;
       border-radius: 4px;
       background: #1F2733;
-      color: #fff;
+      color: var(--neutral-white);
       font-size: 12px;
       line-height: 16px;
       white-space: nowrap;
@@ -4870,7 +4908,7 @@
       border: 0;
       border-radius: 4px;
       background: rgba(31, 39, 51, .92);
-      color: #fff;
+      color: var(--neutral-white);
       font-size: 12px;
       line-height: 18px;
       font-weight: 500;;
@@ -5288,8 +5326,8 @@
     .ds-metric-helper { display:flex; align-items:center; gap:4px; margin-top:8px; font-size:11px; font-weight:500; color:#929AA6; }
     .ds-trend-label { color:#86909C; font-size:11px; font-weight:500; line-height:18px; }
     .ds-trend-badge { display:inline-flex!important; align-items:center!important; gap:3px!important; height:18px!important; padding:0!important; border-radius:0!important; background:transparent!important; box-shadow:none!important; font-size:12px!important; font-weight:500!important; line-height:18px!important; white-space:nowrap; }
-    .ds-trend-badge.is-up { color:#F53F3F!important; background:transparent!important; box-shadow:none!important; }
-    .ds-trend-badge.is-down { color:#00B42A!important; background:transparent!important; box-shadow:none!important; }
+    .ds-trend-badge.is-up { color:var(--color-rise)!important; background:transparent!important; box-shadow:none!important; }
+    .ds-trend-badge.is-down { color:var(--color-fall)!important; background:transparent!important; box-shadow:none!important; }
     .ds-trend-badge svg { width:11px!important; height:11px!important; flex:none; filter:none!important; }
     .ds-trend-badge.is-down svg { transform:rotate(180deg); }
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
@@ -5761,7 +5799,7 @@
 <link rel="stylesheet" href="vendor/theme-global.css">
 <link rel="stylesheet" href="vendor/theme-page-styles.css">
 <link rel="stylesheet" href="vendor/oula-patterns.css">
-<link rel="stylesheet" href="oula-showcase.css">
+<link rel="stylesheet" href="oula-showcase.css?v=transparent-alert-actions">
 <style>
 .oula-palette-row {
   display: grid;
@@ -5958,29 +5996,7 @@
   #icon .icon-panel-groups, #icon .icon-panel-group { display: contents; }
 </style>
 <style>
-  .main .showcase-subgroup {
-    margin-block: 0 12px;
-    padding: 12px 16px;
-    border: 1px solid var(--color-border-soft, #E5E5E5);
-    border-radius: 8px;
-    background: #fff;
-  }
-  .main .showcase-subgroup > :is(.sub-title, h4) {
-    margin: 0 0 12px !important;
-    padding: 0;
-    border: 0;
-  }
-  .main .chart-palette > .showcase-subgroup { margin-block: 0; }
-  .main .section :is(.btn-grid, .showcase-subgroup-body) {
-    margin: 0 !important;
-    padding: 0 !important;
-  }
-  .main .showcase-subgroup > .showcase-subgroup-body:is(.icon-grid-card, .btn-grid, [style*="box-shadow:var(--shadow-hover)"], [style*="box-shadow: var(--shadow-hover)"]) {
-    border: 0 !important;
-    box-shadow: none !important;
-  }
-  #radio [data-radio-demo],
-  .main .showcase-subgroup > .ds-live-checkbox-demo {
+  #radio [data-radio-demo] {
     border: 0 !important;
     box-shadow: none !important;
   }
@@ -8284,9 +8300,7 @@
     </div>
 
     <!-- ── 操作类按钮（面性 + 线性 + AI） ── -->
-    <div class="showcase-subgroup">
       <div class="sub-title">操作类按钮（面性 · 线性 · AI）</div>
-      <div class="showcase-subgroup-body">
         <div style="font-size:14px;color:#262626;line-height:1.8;margin-bottom:20px">
           用于业务流程中的操作入口，分为面性按钮（渐变填充）、线性按钮（现框描边）和 AI 按钮（特殊渐变）三种形态，仅提供 32px 与 40px 两种尺寸。图标与文字上下对齐，中间间隔 4px。
         </div>
@@ -8388,8 +8402,6 @@
           </button>
           </div>
         </div>
-      </div>
-    </div>
   </section>
   <section class="section" id="link">
     <h2 class="section-title"><svg class="hiui"><use href="#hiui-common-link"/></svg>链接 Link</h2>
@@ -11463,13 +11475,6 @@
                   <label class="ds-upload-trigger" for="ds-upload-basic-photo-input" role="button" tabindex="0" data-upload-pick="photo">
                     <svg class="hiui"><use href="#hiui-common-cloud-upload"/></svg>上传图片
                   </label>
-                  <div class="ds-upload-status-switch" role="tablist" aria-label="上传图片状态分类">
-                    <button class="ds-upload-status-mode is-active" type="button" role="tab" aria-selected="true" data-upload-basic-status="all">全部</button>
-                    <button class="ds-upload-status-mode" type="button" role="tab" aria-selected="false" data-upload-basic-status="idle">未上传</button>
-                    <button class="ds-upload-status-mode" type="button" role="tab" aria-selected="false" data-upload-basic-status="uploading">上传中</button>
-                    <button class="ds-upload-status-mode" type="button" role="tab" aria-selected="false" data-upload-basic-status="success">上传成功</button>
-                    <button class="ds-upload-status-mode" type="button" role="tab" aria-selected="false" data-upload-basic-status="error">上传失败</button>
-                  </div>
                 </div>
                 <div class="ds-upload-list" data-upload-list="photo"></div>
               </div>
@@ -11609,7 +11614,7 @@
                           <span>会议纪要_0724.doc</span>
                         </div>
                         <span class="ds-upload-batch-row-size">3.8 MB</span>
-                        <span class="ds-upload-batch-row-status is-status-success"><img class="ds-upload-status-icon" src="assets/components/src/assets/icons/check-circle-filled-green.svg" alt="">上传成功</span>
+                        <span class="ds-upload-batch-row-status is-status-success"><svg class="hiui ds-upload-status-icon" aria-hidden="true"><use href="#hiui-alert-check-circle"/></svg>上传成功</span>
                         <div class="ds-upload-batch-row-actions">
                           <button class="ds-upload-text-action" type="button">编辑</button>
                           <button class="ds-upload-text-action is-danger" type="button">删除</button>
@@ -11620,7 +11625,7 @@
                           <span>素材资源包.zip</span>
                         </div>
                         <span class="ds-upload-batch-row-size">28.1 MB</span>
-                        <span class="ds-upload-batch-row-status is-status-error"><img class="ds-upload-status-icon" src="assets/components/src/assets/icons/close-circle-filled-red.svg" alt="">上传失败</span>
+                        <span class="ds-upload-batch-row-status is-status-error"><svg class="hiui ds-upload-status-icon" aria-hidden="true"><use href="#hiui-alert-close-circle"/></svg>上传失败</span>
                         <div class="ds-upload-batch-row-actions">
                           <button class="ds-upload-text-action" type="button">重试</button>
                           <button class="ds-upload-text-action is-danger" type="button">删除</button>
@@ -11631,7 +11636,7 @@
                           <span>财务报表明细.xlsx</span>
                         </div>
                         <span class="ds-upload-batch-row-size">5.2 MB</span>
-                        <span class="ds-upload-batch-row-status is-status-success"><img class="ds-upload-status-icon" src="assets/components/src/assets/icons/check-circle-filled-green.svg" alt="">上传成功</span>
+                        <span class="ds-upload-batch-row-status is-status-success"><svg class="hiui ds-upload-status-icon" aria-hidden="true"><use href="#hiui-alert-check-circle"/></svg>上传成功</span>
                         <div class="ds-upload-batch-row-actions">
                           <button class="ds-upload-text-action" type="button">编辑</button>
                           <button class="ds-upload-text-action is-danger" type="button">删除</button>
@@ -11642,7 +11647,7 @@
                           <span>季度汇报_最终版.pptx</span>
                         </div>
                         <span class="ds-upload-batch-row-size">18.7 MB</span>
-                        <span class="ds-upload-batch-row-status is-status-success"><img class="ds-upload-status-icon" src="assets/components/src/assets/icons/check-circle-filled-green.svg" alt="">上传成功</span>
+                        <span class="ds-upload-batch-row-status is-status-success"><svg class="hiui ds-upload-status-icon" aria-hidden="true"><use href="#hiui-alert-check-circle"/></svg>上传成功</span>
                         <div class="ds-upload-batch-row-actions">
                           <button class="ds-upload-text-action" type="button">编辑</button>
                           <button class="ds-upload-text-action is-danger" type="button">删除</button>
@@ -12736,25 +12741,25 @@
             </div>
             <div data-drag-sort-list style="display:flex;flex-direction:column;gap:8px" aria-label="工作台快捷入口排序列表">
               <div data-drag-sort-item draggable="true" style="display:grid;grid-template-columns:32px minmax(0,1fr) 72px 72px;align-items:center;gap:12px;min-height:56px;padding:0 14px;background:#F5F5F5;border:1px solid #EBEDF0;border-radius:8px;cursor:grab">
-                <span data-drag-sort-handle style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;color:#929AA6"><svg class="hiui"><use href="#hiui-edit-drag"/></svg></span>
+                <span data-drag-sort-handle style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;color:#929AA6"><svg class="hiui" aria-hidden="true"><use href="#hiui-common-drag-dot"/></svg></span>
                 <span style="min-width:0"><b style="display:block;font-size:14px;color:#262626;line-height:22px">待办审批</b><em style="display:block;font-style:normal;font-size:12px;color:#929AA6;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">聚合合同、费用、采购等待办事项</em></span>
                 <span data-drag-sort-rank style="font-size:14px;color:#262626;text-align:right">第 1 位</span>
                 <span style="display:flex;justify-content:flex-end;gap:6px"><button type="button" data-drag-sort-up aria-label="上移" style="width:28px;height:28px;border:1px solid #DFE2E8;border-radius:6px;background:#fff;color:#5F6A7A;cursor:pointer">↑</button><button type="button" data-drag-sort-down aria-label="下移" style="width:28px;height:28px;border:1px solid #DFE2E8;border-radius:6px;background:#fff;color:#5F6A7A;cursor:pointer">↓</button></span>
               </div>
               <div data-drag-sort-item draggable="true" style="display:grid;grid-template-columns:32px minmax(0,1fr) 72px 72px;align-items:center;gap:12px;min-height:56px;padding:0 14px;background:#F5F5F5;border:1px solid #EBEDF0;border-radius:8px;cursor:grab">
-                <span data-drag-sort-handle style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;color:#929AA6"><svg class="hiui"><use href="#hiui-edit-drag"/></svg></span>
+                <span data-drag-sort-handle style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;color:#929AA6"><svg class="hiui" aria-hidden="true"><use href="#hiui-common-drag-dot"/></svg></span>
                 <span style="min-width:0"><b style="display:block;font-size:14px;color:#262626;line-height:22px">人才画像</b><em style="display:block;font-style:normal;font-size:12px;color:#929AA6;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">快速查看人才库、九宫格与能力画像</em></span>
                 <span data-drag-sort-rank style="font-size:14px;color:#262626;text-align:right">第 2 位</span>
                 <span style="display:flex;justify-content:flex-end;gap:6px"><button type="button" data-drag-sort-up aria-label="上移" style="width:28px;height:28px;border:1px solid #DFE2E8;border-radius:6px;background:#fff;color:#5F6A7A;cursor:pointer">↑</button><button type="button" data-drag-sort-down aria-label="下移" style="width:28px;height:28px;border:1px solid #DFE2E8;border-radius:6px;background:#fff;color:#5F6A7A;cursor:pointer">↓</button></span>
               </div>
               <div data-drag-sort-item draggable="true" style="display:grid;grid-template-columns:32px minmax(0,1fr) 72px 72px;align-items:center;gap:12px;min-height:56px;padding:0 14px;background:#F5F5F5;border:1px solid #EBEDF0;border-radius:8px;cursor:grab">
-                <span data-drag-sort-handle style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;color:#929AA6"><svg class="hiui"><use href="#hiui-edit-drag"/></svg></span>
+                <span data-drag-sort-handle style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;color:#929AA6"><svg class="hiui" aria-hidden="true"><use href="#hiui-common-drag-dot"/></svg></span>
                 <span style="min-width:0"><b style="display:block;font-size:14px;color:#262626;line-height:22px">零售费用预算</b><em style="display:block;font-style:normal;font-size:12px;color:#929AA6;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">查看预算执行、费用趋势和审批进度</em></span>
                 <span data-drag-sort-rank style="font-size:14px;color:#262626;text-align:right">第 3 位</span>
                 <span style="display:flex;justify-content:flex-end;gap:6px"><button type="button" data-drag-sort-up aria-label="上移" style="width:28px;height:28px;border:1px solid #DFE2E8;border-radius:6px;background:#fff;color:#5F6A7A;cursor:pointer">↑</button><button type="button" data-drag-sort-down aria-label="下移" style="width:28px;height:28px;border:1px solid #DFE2E8;border-radius:6px;background:#fff;color:#5F6A7A;cursor:pointer">↓</button></span>
               </div>
               <div data-drag-sort-item draggable="true" style="display:grid;grid-template-columns:32px minmax(0,1fr) 72px 72px;align-items:center;gap:12px;min-height:56px;padding:0 14px;background:#F5F5F5;border:1px solid #EBEDF0;border-radius:8px;cursor:grab">
-                <span data-drag-sort-handle style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;color:#929AA6"><svg class="hiui"><use href="#hiui-edit-drag"/></svg></span>
+                <span data-drag-sort-handle style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;color:#929AA6"><svg class="hiui" aria-hidden="true"><use href="#hiui-common-drag-dot"/></svg></span>
                 <span style="min-width:0"><b style="display:block;font-size:14px;color:#262626;line-height:22px">数据看板</b><em style="display:block;font-style:normal;font-size:12px;color:#929AA6;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">核心指标、部门排行与异常提醒</em></span>
                 <span data-drag-sort-rank style="font-size:14px;color:#262626;text-align:right">第 4 位</span>
                 <span style="display:flex;justify-content:flex-end;gap:6px"><button type="button" data-drag-sort-up aria-label="上移" style="width:28px;height:28px;border:1px solid #DFE2E8;border-radius:6px;background:#fff;color:#5F6A7A;cursor:pointer">↑</button><button type="button" data-drag-sort-down aria-label="下移" style="width:28px;height:28px;border:1px solid #DFE2E8;border-radius:6px;background:#fff;color:#5F6A7A;cursor:pointer">↓</button></span>
@@ -13164,25 +13169,25 @@
                 <tr>
                   <td>王五</td>
                   <td>使用公车</td>
-                  <td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td>
+                  <td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td>
                   <td class="num">1,000.00</td>
                   <td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td>
                 </tr>
                 <tr>
                   <td>张三</td><td>使用公车</td>
-                  <td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td>
+                  <td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td>
                   <td class="num">1,000.00</td>
                   <td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td>
                 </tr>
                 <tr>
                   <td>李大海</td><td>使用公车</td>
-                  <td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td>
+                  <td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td>
                   <td class="num">1,000.00</td>
                   <td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td>
                 </tr>
                 <tr>
                   <td>谢丽梅</td><td>使用公车</td>
-                  <td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td>
+                  <td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td>
                   <td class="num">1,000.00</td>
                   <td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td>
                 </tr>
@@ -13219,11 +13224,11 @@
               <table class="stb-tb">
                 <thead><tr><th>序号</th><th>部门</th><th>姓名</th><th>审批状态</th><th class="num">费用(元)</th><th>操作</th></tr></thead>
                 <tbody>
-                  <tr><td>1</td><td>智慧办公</td><td>张三</td><td><span class="stb-tag" style="color:#00B42A;background:#E8FFEA">审批通过</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
-                  <tr><td>2</td><td>智慧办公</td><td>王五</td><td><span class="stb-tag" style="color:#F53F3F;background:#FFECE8">已驳回</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
-                  <tr><td>3</td><td>智慧办公</td><td>李四</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
-                  <tr><td>4</td><td>智慧办公</td><td>谢大力</td><td><span class="stb-tag" style="color:#86909C;background:#F2F3F5">审批失效</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
-                  <tr><td>5</td><td>智慧办公</td><td>许惠</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
+                  <tr><td>1</td><td>智慧办公</td><td>张三</td><td><span class="stb-tag" style="color:var(--tag-success-text);background:var(--tag-success-bg)">审批通过</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
+                  <tr><td>2</td><td>智慧办公</td><td>王五</td><td><span class="stb-tag" style="color:var(--tag-error-text);background:var(--tag-error-bg)">已驳回</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
+                  <tr><td>3</td><td>智慧办公</td><td>李四</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
+                  <tr><td>4</td><td>智慧办公</td><td>谢大力</td><td><span class="stb-tag" style="color:var(--tag-default-text);background:var(--tag-default-bg)">审批失效</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
+                  <tr><td>5</td><td>智慧办公</td><td>许惠</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
                 </tbody>
               </table>
             </div>
@@ -13233,11 +13238,11 @@
               <table class="stb-tb" data-radio-table>
                 <thead><tr><th style="width:44px"></th><th>序号</th><th>部门</th><th>姓名</th><th>审批状态</th><th class="num">费用(元)</th></tr></thead>
                 <tbody>
-                  <tr style="cursor:pointer"><td><input type="radio" name="stb-radio-demo" style="accent-color:#d68e10;cursor:pointer"></td><td>1</td><td>智慧办公</td><td>张三</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td></tr>
-                  <tr style="cursor:pointer"><td><input type="radio" name="stb-radio-demo" style="accent-color:#d68e10;cursor:pointer"></td><td>2</td><td>智慧办公</td><td>王五</td><td><span class="stb-tag" style="color:#00B42A;background:#E8FFEA">审批通过</span></td><td class="num">1,000.00</td></tr>
-                  <tr style="cursor:pointer"><td><input type="radio" name="stb-radio-demo" style="accent-color:#d68e10;cursor:pointer"></td><td>3</td><td>智慧办公</td><td>李四</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td></tr>
-                  <tr style="cursor:not-allowed;opacity:.5" data-row-disabled="true"><td><input type="radio" name="stb-radio-demo" disabled style="cursor:not-allowed"></td><td>4</td><td>智慧办公</td><td>谢大力</td><td><span class="stb-tag" style="color:#86909C;background:#F2F3F5">审批失效</span></td><td class="num">1,000.00</td></tr>
-                  <tr style="cursor:pointer"><td><input type="radio" name="stb-radio-demo" style="accent-color:#d68e10;cursor:pointer"></td><td>5</td><td>智慧办公</td><td>许惠</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td></tr>
+                  <tr style="cursor:pointer"><td><input type="radio" name="stb-radio-demo" style="accent-color:#d68e10;cursor:pointer"></td><td>1</td><td>智慧办公</td><td>张三</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td></tr>
+                  <tr style="cursor:pointer"><td><input type="radio" name="stb-radio-demo" style="accent-color:#d68e10;cursor:pointer"></td><td>2</td><td>智慧办公</td><td>王五</td><td><span class="stb-tag" style="color:var(--tag-success-text);background:var(--tag-success-bg)">审批通过</span></td><td class="num">1,000.00</td></tr>
+                  <tr style="cursor:pointer"><td><input type="radio" name="stb-radio-demo" style="accent-color:#d68e10;cursor:pointer"></td><td>3</td><td>智慧办公</td><td>李四</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td></tr>
+                  <tr style="cursor:not-allowed;opacity:.5" data-row-disabled="true"><td><input type="radio" name="stb-radio-demo" disabled style="cursor:not-allowed"></td><td>4</td><td>智慧办公</td><td>谢大力</td><td><span class="stb-tag" style="color:var(--tag-default-text);background:var(--tag-default-bg)">审批失效</span></td><td class="num">1,000.00</td></tr>
+                  <tr style="cursor:pointer"><td><input type="radio" name="stb-radio-demo" style="accent-color:#d68e10;cursor:pointer"></td><td>5</td><td>智慧办公</td><td>许惠</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td></tr>
                 </tbody>
               </table>
               <div style="font-size:14px;color:#262626;margin-top:10px">点击行即可选中，选中行背景为浅蓝色；禁用行不可选中</div>
@@ -13248,11 +13253,11 @@
               <table class="stb-tb" data-check-table>
                 <thead><tr><th style="width:44px"><input type="checkbox" data-check-all style="accent-color:#d68e10;cursor:pointer"></th><th>序号</th><th>部门</th><th>姓名</th><th>审批状态</th><th class="num">费用(元)</th></tr></thead>
                 <tbody>
-                  <tr style="cursor:pointer"><td><input type="checkbox" data-check-row style="accent-color:#d68e10;cursor:pointer"></td><td>1</td><td>智慧办公</td><td>张三</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td></tr>
-                  <tr style="cursor:pointer"><td><input type="checkbox" data-check-row style="accent-color:#d68e10;cursor:pointer"></td><td>2</td><td>智慧办公</td><td>王五</td><td><span class="stb-tag" style="color:#00B42A;background:#E8FFEA">审批通过</span></td><td class="num">1,000.00</td></tr>
-                  <tr style="cursor:pointer"><td><input type="checkbox" data-check-row style="accent-color:#d68e10;cursor:pointer"></td><td>3</td><td>智慧办公</td><td>李四</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td></tr>
-                  <tr style="cursor:pointer"><td><input type="checkbox" data-check-row style="accent-color:#d68e10;cursor:pointer"></td><td>4</td><td>智慧办公</td><td>谢大力</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td></tr>
-                  <tr style="cursor:pointer"><td><input type="checkbox" data-check-row style="accent-color:#d68e10;cursor:pointer"></td><td>5</td><td>智慧办公</td><td>许惠</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td></tr>
+                  <tr style="cursor:pointer"><td><input type="checkbox" data-check-row style="accent-color:#d68e10;cursor:pointer"></td><td>1</td><td>智慧办公</td><td>张三</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td></tr>
+                  <tr style="cursor:pointer"><td><input type="checkbox" data-check-row style="accent-color:#d68e10;cursor:pointer"></td><td>2</td><td>智慧办公</td><td>王五</td><td><span class="stb-tag" style="color:var(--tag-success-text);background:var(--tag-success-bg)">审批通过</span></td><td class="num">1,000.00</td></tr>
+                  <tr style="cursor:pointer"><td><input type="checkbox" data-check-row style="accent-color:#d68e10;cursor:pointer"></td><td>3</td><td>智慧办公</td><td>李四</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td></tr>
+                  <tr style="cursor:pointer"><td><input type="checkbox" data-check-row style="accent-color:#d68e10;cursor:pointer"></td><td>4</td><td>智慧办公</td><td>谢大力</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td></tr>
+                  <tr style="cursor:pointer"><td><input type="checkbox" data-check-row style="accent-color:#d68e10;cursor:pointer"></td><td>5</td><td>智慧办公</td><td>许惠</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td></tr>
                 </tbody>
               </table>
               <div data-check-count style="font-size:14px;color:#262626;margin-top:10px">表头复选框支持全选 / 半选态；已选 0 项</div>
@@ -13324,10 +13329,10 @@
               <table class="stb-tb">
                 <thead><tr><th>序号</th><th>部门</th><th>姓名</th><th>请假类型</th><th class="num">天数</th><th>审批状态</th><th>操作</th></tr></thead>
                 <tbody>
-                  <tr><td>1</td><td>智慧办公</td><td>张三</td><td>年假</td><td class="num">5</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
-                  <tr><td>2</td><td>智慧办公</td><td>李四</td><td>事假</td><td class="num">2</td><td><span class="stb-tag" style="color:#00B42A;background:#E8FFEA">已审批</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
-                  <tr><td>3</td><td>智慧办公</td><td>张丽丽</td><td>事假</td><td class="num">4</td><td><span class="stb-tag" style="color:#F53F3F;background:#FFECE8">驳回</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
-                  <tr><td>4</td><td>智慧办公</td><td>张军</td><td>年假</td><td class="num">3</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
+                  <tr><td>1</td><td>智慧办公</td><td>张三</td><td>年假</td><td class="num">5</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
+                  <tr><td>2</td><td>智慧办公</td><td>李四</td><td>事假</td><td class="num">2</td><td><span class="stb-tag" style="color:var(--tag-success-text);background:var(--tag-success-bg)">已审批</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
+                  <tr><td>3</td><td>智慧办公</td><td>张丽丽</td><td>事假</td><td class="num">4</td><td><span class="stb-tag" style="color:var(--tag-error-text);background:var(--tag-error-bg)">驳回</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
+                  <tr><td>4</td><td>智慧办公</td><td>张军</td><td>年假</td><td class="num">3</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
                 </tbody>
               </table>
             </div>
@@ -13350,11 +13355,11 @@
               <table class="stb-tb">
                 <thead><tr><th>序号</th><th>部门</th><th>姓名</th><th>审批状态</th><th class="num">费用(元)</th><th>操作</th></tr></thead>
                 <tbody>
-                  <tr><td>1</td><td>智慧办公</td><td>张三</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span></td></tr>
-                  <tr><td>2</td><td>智慧办公</td><td>王五</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span></td></tr>
-                  <tr><td>3</td><td>智慧办公</td><td>李四</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span></td></tr>
-                  <tr><td>4</td><td>智慧办公</td><td>谢大力</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span></td></tr>
-                  <tr><td>5</td><td>智慧办公</td><td>许惠</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span></td></tr>
+                  <tr><td>1</td><td>智慧办公</td><td>张三</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span></td></tr>
+                  <tr><td>2</td><td>智慧办公</td><td>王五</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span></td></tr>
+                  <tr><td>3</td><td>智慧办公</td><td>李四</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span></td></tr>
+                  <tr><td>4</td><td>智慧办公</td><td>谢大力</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span></td></tr>
+                  <tr><td>5</td><td>智慧办公</td><td>许惠</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span></td></tr>
                 </tbody>
               </table>
             </div>
@@ -13464,11 +13469,11 @@
                 </tr>
               </thead>
               <tbody data-thop-body>
-                <tr data-dept="智慧办公" data-name="张三" data-fee="1000"><td>1</td><td>智慧办公</td><td>张三</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span></td></tr>
-                <tr data-dept="金融部" data-name="王五" data-fee="4000"><td>2</td><td>金融部</td><td>王五</td><td><span class="stb-tag" style="color:#00B42A;background:#E8FFEA">已审批</span></td><td class="num">4,000.00</td><td><span class="stb-link">查看</span></td></tr>
-                <tr data-dept="设计部" data-name="李四" data-fee="2000"><td>3</td><td>设计部</td><td>李四</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">2,000.00</td><td><span class="stb-link">查看</span></td></tr>
-                <tr data-dept="智慧办公" data-name="谢大力" data-fee="5000"><td>4</td><td>智慧办公</td><td>谢大力</td><td><span class="stb-tag" style="color:#F53F3F;background:#FFECE8">驳回</span></td><td class="num">5,000.00</td><td><span class="stb-link">查看</span></td></tr>
-                <tr data-dept="金融部" data-name="许惠" data-fee="9000"><td>5</td><td>金融部</td><td>许惠</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">9,000.00</td><td><span class="stb-link">查看</span></td></tr>
+                <tr data-dept="智慧办公" data-name="张三" data-fee="1000"><td>1</td><td>智慧办公</td><td>张三</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td><td><span class="stb-link">查看</span></td></tr>
+                <tr data-dept="金融部" data-name="王五" data-fee="4000"><td>2</td><td>金融部</td><td>王五</td><td><span class="stb-tag" style="color:var(--tag-success-text);background:var(--tag-success-bg)">已审批</span></td><td class="num">4,000.00</td><td><span class="stb-link">查看</span></td></tr>
+                <tr data-dept="设计部" data-name="李四" data-fee="2000"><td>3</td><td>设计部</td><td>李四</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">2,000.00</td><td><span class="stb-link">查看</span></td></tr>
+                <tr data-dept="智慧办公" data-name="谢大力" data-fee="5000"><td>4</td><td>智慧办公</td><td>谢大力</td><td><span class="stb-tag" style="color:var(--tag-error-text);background:var(--tag-error-bg)">驳回</span></td><td class="num">5,000.00</td><td><span class="stb-link">查看</span></td></tr>
+                <tr data-dept="金融部" data-name="许惠" data-fee="9000"><td>5</td><td>金融部</td><td>许惠</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">9,000.00</td><td><span class="stb-link">查看</span></td></tr>
               </tbody>
             </table>
           </div>
@@ -13507,10 +13512,10 @@
             <table class="stb-tb" data-field-table>
               <thead><tr><th>姓名</th><th>部门</th><th>请假类型</th><th class="num">天数</th><th>说明</th><th>状态</th><th>操作</th></tr></thead>
               <tbody>
-                <tr><td>张三</td><td>智慧办公</td><td>年假</td><td class="num">5</td><td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">这是一段很长很长的说明，超出部分用...</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
-                <tr><td>李四</td><td>智慧办公</td><td>事假</td><td class="num">2</td><td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">这是一段很长很长的说明文字</td><td><span class="stb-tag" style="color:#00B42A;background:#E8FFEA">已审批</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
-                <tr><td>张丽丽</td><td>智慧办公</td><td>事假</td><td class="num">4</td><td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">文字说明</td><td><span class="stb-tag" style="color:#F53F3F;background:#FFECE8">驳回</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
-                <tr><td>张军</td><td>智慧办公</td><td>年假</td><td class="num">3</td><td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">这是一段很长很长的说明文字</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
+                <tr><td>张三</td><td>智慧办公</td><td>年假</td><td class="num">5</td><td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">这是一段很长很长的说明，超出部分用...</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
+                <tr><td>李四</td><td>智慧办公</td><td>事假</td><td class="num">2</td><td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">这是一段很长很长的说明文字</td><td><span class="stb-tag" style="color:var(--tag-success-text);background:var(--tag-success-bg)">已审批</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
+                <tr><td>张丽丽</td><td>智慧办公</td><td>事假</td><td class="num">4</td><td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">文字说明</td><td><span class="stb-tag" style="color:var(--tag-error-text);background:var(--tag-error-bg)">驳回</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
+                <tr><td>张军</td><td>智慧办公</td><td>年假</td><td class="num">3</td><td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">这是一段很长很长的说明文字</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td><span class="stb-link">查看</span><span class="stb-link">编辑</span></td></tr>
               </tbody>
             </table>
           </div>
@@ -13528,10 +13533,10 @@
                 </tr>
               </thead>
               <tbody>
-                <tr data-drag-row><td><span class="stb-drag-handle"><svg class="hiui" style="font-size:14px"><use href="#hiui-edit-drag"/></svg></span></td><td>1</td><td>智慧办公</td><td>张三</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">1,000.00</td></tr>
-                <tr data-drag-row><td><span class="stb-drag-handle"><svg class="hiui" style="font-size:14px"><use href="#hiui-edit-drag"/></svg></span></td><td>2</td><td>智慧办公</td><td>王五</td><td><span class="stb-tag" style="color:#00B42A;background:#E8FFEA">已审批</span></td><td class="num">2,000.00</td></tr>
-                <tr data-drag-row><td><span class="stb-drag-handle"><svg class="hiui" style="font-size:14px"><use href="#hiui-edit-drag"/></svg></span></td><td>3</td><td>智慧办公</td><td>李四</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">3,000.00</td></tr>
-                <tr data-drag-row><td><span class="stb-drag-handle"><svg class="hiui" style="font-size:14px"><use href="#hiui-edit-drag"/></svg></span></td><td>4</td><td>智慧办公</td><td>张艳霞</td><td><span class="stb-tag" style="color:#FF7D00;background:#FFF7E8">待审批</span></td><td class="num">4,000.00</td></tr>
+                <tr data-drag-row><td><span class="stb-drag-handle"><svg class="hiui" style="font-size:14px"><use href="#hiui-edit-drag"/></svg></span></td><td>1</td><td>智慧办公</td><td>张三</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">1,000.00</td></tr>
+                <tr data-drag-row><td><span class="stb-drag-handle"><svg class="hiui" style="font-size:14px"><use href="#hiui-edit-drag"/></svg></span></td><td>2</td><td>智慧办公</td><td>王五</td><td><span class="stb-tag" style="color:var(--tag-success-text);background:var(--tag-success-bg)">已审批</span></td><td class="num">2,000.00</td></tr>
+                <tr data-drag-row><td><span class="stb-drag-handle"><svg class="hiui" style="font-size:14px"><use href="#hiui-edit-drag"/></svg></span></td><td>3</td><td>智慧办公</td><td>李四</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">3,000.00</td></tr>
+                <tr data-drag-row><td><span class="stb-drag-handle"><svg class="hiui" style="font-size:14px"><use href="#hiui-edit-drag"/></svg></span></td><td>4</td><td>智慧办公</td><td>张艳霞</td><td><span class="stb-tag" style="color:var(--tag-warning-text);background:var(--tag-warning-bg)">待审批</span></td><td class="num">4,000.00</td></tr>
               </tbody>
             </table>
           </div>
@@ -14108,11 +14113,11 @@
               <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px 24px;font-size:12px">
                 <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:56px">机构类型</span><span style="color:#262626">第三方网点</span></div>
                 <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:40px">主子站</span><span style="color:#262626">主站</span></div>
-                <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:56px">机构状态</span><span style="color:#00B42A">有效</span></div>
+                <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:56px">机构状态</span><span style="color:var(--ant-color-success-text)">有效</span></div>
                 <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:56px">名称</span><span style="color:#262626">北京星聚电器有限公司</span></div>
                 <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:40px">机构银联</span><span style="color:#262626">北京星聚电器主站</span></div>
                 <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:56px">是否自动</span><span style="color:#262626">是</span></div>
-                <div style="display:flex;gap:8px;align-items:center"><span style="color:#929AA6;white-space:nowrap;min-width:56px">营业执照</span><span style="color:#d68e10;cursor:pointer"><svg class="hiui"  style="margin-right:3px;color:#F53F3F"><use href="#hiui-file-file-pdf"/></svg>北京星聚电器有限公司.pdf</span></div>
+                <div style="display:flex;gap:8px;align-items:center"><span style="color:#929AA6;white-space:nowrap;min-width:56px">营业执照</span><span style="color:#d68e10;cursor:pointer"><svg class="hiui"  style="margin-right:3px;color:var(--color-primary-6)"><use href="#hiui-file-file-pdf"/></svg>北京星聚电器有限公司.pdf</span></div>
                 <div style="display:flex;gap:8px;align-items:center"><span style="color:#929AA6;white-space:nowrap;min-width:40px">门店招牌</span><span style="color:#d68e10;cursor:pointer"><svg class="hiui"  style="margin-right:3px;color:#d68e10"><use href="#hiui-common-picture"/></svg>京星聚电器主站.jpg</span></div>
               </div>
             </div>
@@ -14123,11 +14128,11 @@
               <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px 24px;font-size:12px">
                 <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:56px;text-align:right">机构类型</span><span style="color:#262626">第三方网点</span></div>
                 <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:40px;text-align:right">主子站</span><span style="color:#262626">主站</span></div>
-                <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:56px;text-align:right">机构状态</span><span style="color:#00B42A">有效</span></div>
+                <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:56px;text-align:right">机构状态</span><span style="color:var(--ant-color-success-text)">有效</span></div>
                 <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:56px;text-align:right">名称</span><span style="color:#262626">北京星聚电器有限公司</span></div>
                 <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:40px;text-align:right">机构银联</span><span style="color:#262626">北京星聚电器主站</span></div>
                 <div style="display:flex;gap:8px"><span style="color:#929AA6;white-space:nowrap;min-width:56px;text-align:right">是否自动</span><span style="color:#262626">是</span></div>
-                <div style="display:flex;gap:8px;align-items:center"><span style="color:#929AA6;white-space:nowrap;min-width:56px;text-align:right">营业执照</span><span style="color:#d68e10;cursor:pointer"><svg class="hiui"  style="margin-right:3px;color:#F53F3F"><use href="#hiui-file-file-pdf"/></svg>北京星聚电器有限公司.pdf</span></div>
+                <div style="display:flex;gap:8px;align-items:center"><span style="color:#929AA6;white-space:nowrap;min-width:56px;text-align:right">营业执照</span><span style="color:#d68e10;cursor:pointer"><svg class="hiui"  style="margin-right:3px;color:var(--color-primary-6)"><use href="#hiui-file-file-pdf"/></svg>北京星聚电器有限公司.pdf</span></div>
                 <div style="display:flex;gap:8px;align-items:center"><span style="color:#929AA6;white-space:nowrap;min-width:40px;text-align:right">门店招牌</span><span style="color:#d68e10;cursor:pointer"><svg class="hiui"  style="margin-right:3px;color:#d68e10"><use href="#hiui-common-picture"/></svg>京星聚电器主站.jpg</span></div>
               </div>
             </div>
@@ -14163,7 +14168,7 @@
                 <div style="display:flex;gap:6px"><span style="color:#929AA6;min-width:48px">机构有效状态</span><span style="color:#262626">有效</span></div>
                 <div style="display:flex;gap:6px"><span style="color:#929AA6;min-width:48px">机构名称</span><span style="color:#262626">北京星聚电器有限公司</span></div>
                 <div style="display:flex;gap:6px"><span style="color:#929AA6;min-width:48px">机构银联</span><span style="color:#262626">北京星聚电器主站</span></div>
-                <div style="display:flex;gap:6px;align-items:center"><span style="color:#929AA6;min-width:48px">营业执照</span><span style="color:#d68e10"><svg class="hiui"  style="color:#F53F3F;margin-right:2px"><use href="#hiui-file-file-pdf"/></svg>北京...有限公司.pdf</span></div>
+                <div style="display:flex;gap:6px;align-items:center"><span style="color:#929AA6;min-width:48px">营业执照</span><span style="color:#d68e10"><svg class="hiui"  style="color:var(--color-primary-6);margin-right:2px"><use href="#hiui-file-file-pdf"/></svg>北京...有限公司.pdf</span></div>
                 <div style="display:flex;gap:6px;align-items:center"><span style="color:#929AA6;min-width:48px">门店招牌</span><span style="color:#d68e10"><svg class="hiui"  style="color:#d68e10;margin-right:2px"><use href="#hiui-common-picture"/></svg>京星聚...主站.jpg</span></div>
                 <div style="display:flex;gap:6px;align-items:flex-start"><span style="color:#929AA6;min-width:48px;flex-shrink:0">备注信息</span><span style="color:#262626;line-height:1.5">此处展示备注信息相关文字内容，属于一段正文本，在删档式需要注意</span></div>
               </div>
@@ -14178,7 +14183,7 @@
                 <div style="display:flex;gap:8px"><span style="color:#929AA6;min-width:64px">机构有效状态</span><span style="color:#262626">有效</span></div>
                 <div style="display:flex;gap:8px"><span style="color:#929AA6;min-width:64px">机构名称</span><span style="color:#262626">北京星聚电器有限公司</span></div>
                 <div style="display:flex;gap:8px"><span style="color:#929AA6;min-width:64px">机构银联</span><span style="color:#262626">北京星聚电器主站</span></div>
-                <div style="display:flex;gap:8px;align-items:center"><span style="color:#929AA6;min-width:64px">营业执照</span><span style="color:#d68e10"><svg class="hiui"  style="color:#F53F3F;margin-right:2px"><use href="#hiui-file-file-pdf"/></svg>北京...有限公司.pdf</span></div>
+                <div style="display:flex;gap:8px;align-items:center"><span style="color:#929AA6;min-width:64px">营业执照</span><span style="color:#d68e10"><svg class="hiui"  style="color:var(--color-primary-6);margin-right:2px"><use href="#hiui-file-file-pdf"/></svg>北京...有限公司.pdf</span></div>
                 <div style="display:flex;gap:8px;align-items:center"><span style="color:#929AA6;min-width:64px">门店招牌</span><span style="color:#d68e10"><svg class="hiui"  style="color:#d68e10;margin-right:2px"><use href="#hiui-common-picture"/></svg>京星聚...主站.jpg</span></div>
                 <div style="display:flex;gap:8px;align-items:flex-start"><span style="color:#929AA6;min-width:64px;flex-shrink:0">备注信息</span><span style="color:#262626;line-height:1.5">此处展示备注信息相关文字内容，属于一段正文本，在删档式需要注意</span></div>
               </div>
@@ -14193,7 +14198,7 @@
                 <div style="display:flex;gap:12px"><span style="color:#929AA6;min-width:80px">机构有效状态</span><span style="color:#262626">有效</span></div>
                 <div style="display:flex;gap:12px"><span style="color:#929AA6;min-width:80px">机构名称</span><span style="color:#262626">北京星聚电器有限公司</span></div>
                 <div style="display:flex;gap:12px"><span style="color:#929AA6;min-width:80px">机构银联</span><span style="color:#262626">北京星聚电器主站</span></div>
-                <div style="display:flex;gap:12px;align-items:center"><span style="color:#929AA6;min-width:80px">营业执照</span><span style="color:#d68e10"><svg class="hiui"  style="color:#F53F3F;margin-right:2px"><use href="#hiui-file-file-pdf"/></svg>北京...有限公司.pdf</span></div>
+                <div style="display:flex;gap:12px;align-items:center"><span style="color:#929AA6;min-width:80px">营业执照</span><span style="color:#d68e10"><svg class="hiui"  style="color:var(--color-primary-6);margin-right:2px"><use href="#hiui-file-file-pdf"/></svg>北京...有限公司.pdf</span></div>
                 <div style="display:flex;gap:12px;align-items:center"><span style="color:#929AA6;min-width:80px">门店招牌</span><span style="color:#d68e10"><svg class="hiui"  style="color:#d68e10;margin-right:2px"><use href="#hiui-common-picture"/></svg>京星聚...主站.jpg</span></div>
                 <div style="display:flex;gap:12px;align-items:flex-start"><span style="color:#929AA6;min-width:80px;flex-shrink:0">备注信息</span><span style="color:#262626;line-height:1.5">此处展示备注信息相关文字内容，属于一段正文本，在删档式需要注意</span></div>
               </div>
@@ -14219,7 +14224,7 @@
                   </div>
                   <div style="display:flex">
                     <div style="min-width:72px;padding:10px 12px;background:#F5F7FA;color:#929AA6;text-align:right;font-weight:500;border-right:1px solid #EBEDF0">机构类型</div>
-                    <div style="padding:10px 12px;color:#00B42A">有效</div>
+                    <div style="padding:10px 12px;color:var(--ant-color-success-text)">有效</div>
                   </div>
                 </div>
                 <div style="display:grid;grid-template-columns:repeat(2,1fr);border-bottom:1px solid #EBEDF0">
@@ -14235,7 +14240,7 @@
                 <div style="display:grid;grid-template-columns:repeat(2,1fr);border-bottom:1px solid #EBEDF0">
                   <div style="display:flex;border-right:1px solid #EBEDF0">
                     <div style="min-width:72px;padding:10px 12px;background:#F5F7FA;color:#929AA6;text-align:right;font-weight:500;border-right:1px solid #EBEDF0">营业执照</div>
-                    <div style="padding:10px 12px;color:#d68e10"><svg class="hiui"  style="color:#F53F3F;margin-right:3px"><use href="#hiui-file-file-pdf"/></svg>北京星聚电器有限公司.pdf</div>
+                    <div style="padding:10px 12px;color:#d68e10"><svg class="hiui"  style="color:var(--color-primary-6);margin-right:3px"><use href="#hiui-file-file-pdf"/></svg>北京星聚电器有限公司.pdf</div>
                   </div>
                   <div style="display:flex">
                     <div style="min-width:72px;padding:10px 12px;background:#F5F7FA;color:#929AA6;text-align:right;font-weight:500;border-right:1px solid #EBEDF0">门店招牌</div>
@@ -14264,7 +14269,7 @@
                   </div>
                   <div style="display:flex">
                     <div style="min-width:72px;padding:10px 12px;background:#F5F7FA;color:#929AA6;font-weight:500;border-right:1px solid #EBEDF0">机构类型</div>
-                    <div style="padding:10px 12px;color:#00B42A">有效</div>
+                    <div style="padding:10px 12px;color:var(--ant-color-success-text)">有效</div>
                   </div>
                 </div>
                 <div style="display:grid;grid-template-columns:repeat(2,1fr);border-bottom:1px solid #EBEDF0">
@@ -14280,7 +14285,7 @@
                 <div style="display:grid;grid-template-columns:repeat(2,1fr);border-bottom:1px solid #EBEDF0">
                   <div style="display:flex;border-right:1px solid #EBEDF0">
                     <div style="min-width:72px;padding:10px 12px;background:#F5F7FA;color:#929AA6;font-weight:500;border-right:1px solid #EBEDF0">营业执照</div>
-                    <div style="padding:10px 12px;color:#d68e10"><svg class="hiui"  style="color:#F53F3F;margin-right:3px"><use href="#hiui-file-file-pdf"/></svg>北京星聚电器有限公司.pdf</div>
+                    <div style="padding:10px 12px;color:#d68e10"><svg class="hiui"  style="color:var(--color-primary-6);margin-right:3px"><use href="#hiui-file-file-pdf"/></svg>北京星聚电器有限公司.pdf</div>
                   </div>
                   <div style="display:flex">
                     <div style="min-width:72px;padding:10px 12px;background:#F5F7FA;color:#929AA6;font-weight:500;border-right:1px solid #EBEDF0">门店招牌</div>
@@ -14309,7 +14314,7 @@
                   </div>
                   <div style="padding:10px 12px">
                     <div style="color:#929AA6;font-weight:500;margin-bottom:4px">机构类型</div>
-                    <div style="color:#00B42A">有效</div>
+                    <div style="color:var(--ant-color-success-text)">有效</div>
                   </div>
                 </div>
                 <div style="display:grid;grid-template-columns:repeat(2,1fr);border-bottom:1px solid #EBEDF0">
@@ -14325,7 +14330,7 @@
                 <div style="display:grid;grid-template-columns:repeat(2,1fr);border-bottom:1px solid #EBEDF0">
                   <div style="padding:10px 12px;border-right:1px solid #EBEDF0">
                     <div style="color:#929AA6;font-weight:500;margin-bottom:4px">营业执照</div>
-                    <div style="color:#d68e10"><svg class="hiui"  style="color:#F53F3F;margin-right:3px"><use href="#hiui-file-file-pdf"/></svg>北京星聚电器有限公司.pdf</div>
+                    <div style="color:#d68e10"><svg class="hiui"  style="color:var(--color-primary-6);margin-right:3px"><use href="#hiui-file-file-pdf"/></svg>北京星聚电器有限公司.pdf</div>
                   </div>
                   <div style="padding:10px 12px">
                     <div style="color:#929AA6;font-weight:500;margin-bottom:4px">门店招牌</div>
@@ -14709,21 +14714,9 @@
             </div>
           </div>
 
-          <div class="sub-title">卡片类型</div>
-          <div style="display:flex;gap:16px;flex-wrap:wrap">
-            <div style="width:252px;background:#fff;border-radius:6px;box-shadow:var(--shadow-hover);overflow:hidden">
-              <div style="padding:16px 20px 8px;font-size:14px;font-weight:600;color:#262626;border-bottom:1px solid #EBEDF0">带标题卡片</div>
-              <div style="padding:16px 20px;font-size:14px;color:#262626;line-height:1.6">卡片内容区域，可放置任意内容。</div>
-              <div style="padding:8px 20px 16px;display:flex;justify-content:flex-end;gap:8px"><span style="font-size:13px;color:#d68e10;cursor:pointer">操作一</span><span style="font-size:14px;color:#262626;cursor:pointer">操作二</span></div>
-            </div>
-            <div style="width:252px;background:#fff;border-radius:6px;box-shadow:var(--shadow-hover)">
-              <div style="padding:16px 20px;font-size:14px;color:#262626;line-height:1.6">无标题纯内容卡片，适用于信息展示。</div>
-            </div>
-          </div>
-
           <!-- 示例区 -->
           <div class="sub-title" style="margin-top:24px">示例</div>
-          <div style="font-size:14px;color:#262626;line-height:1.8;margin-bottom:16px">指标、列表、头像列表、图标功能入口、时间轴等典型卡片示例。</div>
+          <div style="font-size:14px;color:#262626;line-height:1.8;margin-bottom:16px">指标卡片示例。</div>
 
           <!-- 示例行1：指标卡片 -->
           <div class="ds-metric-grid">
@@ -14741,215 +14734,6 @@
               <div class="ds-metric-title">待审批</div>
               <div class="ds-metric-value">32</div>
               <div class="ds-metric-helper">同比 <span class="ds-trend-badge is-up">+8.0%<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.4 10.8 6H7.7v4.4H4.3V6H1.2L6 1.4Z" fill="currentColor"/></svg></span></div>
-            </div>
-            <div class="ds-metric-card">
-              <div class="ds-metric-title">赎回金额</div>
-              <div class="ds-metric-value">¥ 12,846</div>
-              <div class="ds-metric-helper">较昨日 <span class="ds-trend-badge is-down">-12.4%<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.4 10.8 6H7.7v4.4H4.3V6H1.2L6 1.4Z" fill="currentColor"/></svg></span></div>
-            </div>
-            <div class="ds-metric-card">
-              <div class="ds-metric-title">流程耗时</div>
-              <div class="ds-metric-value">4.6h</div>
-              <div class="ds-metric-helper">环比 <span class="ds-trend-badge is-down">-9.1%<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.4 10.8 6H7.7v4.4H4.3V6H1.2L6 1.4Z" fill="currentColor"/></svg></span></div>
-            </div>
-            <div class="ds-metric-card">
-              <div class="ds-metric-title">到账成功率</div>
-              <div class="ds-metric-value">98.6%</div>
-              <div class="ds-metric-helper">较上周 <span class="ds-trend-badge is-up">+1.6%<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.4 10.8 6H7.7v4.4H4.3V6H1.2L6 1.4Z" fill="currentColor"/></svg></span></div>
-            </div>
-          </div>
-
-          <!-- 示例行2：列表卡片 -->
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px">
-            <div style="background:#fff;border-radius:8px;box-shadow:var(--shadow-hover);overflow:hidden">
-              <div style="padding:14px 20px;border-bottom:1px solid #EBEDF0;font-size:14px;font-weight:600;color:#262626">列表卡片</div>
-              <div style="padding:0 20px">
-                <div style="display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid #F5F7FA;font-size:13px;color:#5F6A7A">
-                  <a href="javascript:void(0)" style="color:#d68e10;text-decoration:none;cursor:pointer;transition:color .2s,text-decoration .2s" onmouseover="this.style.textDecoration='underline';this.style.color='#1A5FCC'" onmouseout="this.style.textDecoration='none';this.style.color='#d68e10'">南方成长基金 A</a><span>1.2345</span><span style="color:#00B42A">+1.2%</span>
-                </div>
-                <div style="display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid #F5F7FA;font-size:13px;color:#5F6A7A">
-                  <a href="javascript:void(0)" style="color:#d68e10;text-decoration:none;cursor:pointer;transition:color .2s,text-decoration .2s" onmouseover="this.style.textDecoration='underline';this.style.color='#1A5FCC'" onmouseout="this.style.textDecoration='none';this.style.color='#d68e10'">南方价值精选 C</a><span>0.9876</span><span style="color:#F53F3F">-0.5%</span>
-                </div>
-                <div style="display:flex;align-items:center;justify-content:space-between;padding:10px 0;font-size:13px;color:#5F6A7A">
-                  <a href="javascript:void(0)" style="color:#d68e10;text-decoration:none;cursor:pointer;transition:color .2s,text-decoration .2s" onmouseover="this.style.textDecoration='underline';this.style.color='#1A5FCC'" onmouseout="this.style.textDecoration='none';this.style.color='#d68e10'">南方消费升级 E</a><span>1.5678</span><span style="color:#00B42A">+2.8%</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- 头像列表卡片 -->
-            <div style="background:#fff;border-radius:8px;box-shadow:var(--shadow-hover);overflow:hidden">
-              <div style="padding:14px 20px;border-bottom:1px solid #EBEDF0;font-size:14px;font-weight:600;color:#262626">头像列表卡片</div>
-              <div style="padding:0 20px">
-                <div style="display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #F5F7FA">
-                  <div style="width:32px;height:32px;border-radius:50%;background:#fffae6;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#d68e10;flex-shrink:0">张</div>
-                  <div style="flex:1"><div style="font-size:14px;color:#262626">张三</div><div style="font-size:14px;color:#262626">投资经理</div></div>
-                  <span style="font-size:12px;color:#d68e10;cursor:pointer">查看</span>
-                </div>
-                <div style="display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #F5F7FA">
-                  <div style="width:32px;height:32px;border-radius:50%;background:#FFF3E0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#FF7D00;flex-shrink:0">李</div>
-                  <div style="flex:1"><div style="font-size:14px;color:#262626">李四</div><div style="font-size:14px;color:#262626">风控专员</div></div>
-                  <span style="font-size:12px;color:#d68e10;cursor:pointer">查看</span>
-                </div>
-                <div style="display:flex;align-items:center;gap:10px;padding:10px 0">
-                  <div style="width:32px;height:32px;border-radius:50%;background:#E8F8F0;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#00B42A;flex-shrink:0">王</div>
-                  <div style="flex:1"><div style="font-size:14px;color:#262626">王五</div><div style="font-size:14px;color:#262626">合规顾问</div></div>
-                  <span style="font-size:12px;color:#d68e10;cursor:pointer">查看</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 示例行3：图标功能入口卡片 -->
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px">
-            <div style="background:#fff;border-radius:8px;box-shadow:var(--shadow-hover);padding:20px">
-              <div style="font-size:14px;font-weight:600;color:#262626;margin-bottom:16px">常用功能</div>
-              <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
-                <div style="display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer">
-                  <div style="width:40px;height:40px;border-radius:9999px;background:#fffae6;display:flex;align-items:center;justify-content:center">
-                    <!-- 装饰性彩色面性图标 -->
-                    <img src="assets/icons/color/other/account.svg" alt="账户管理" style="width:20px;height:20px">
-                  </div>
-                  <span style="font-size:14px;color:#262626">账户管理</span>
-                </div>
-                <div style="display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer">
-                  <div style="width:40px;height:40px;border-radius:9999px;background:#fffae6;display:flex;align-items:center;justify-content:center">
-                    <!-- 装饰性彩色面性图标 -->
-                    <img src="assets/icons/color/other/balance.svg" alt="余额查询" style="width:20px;height:20px">
-                  </div>
-                  <span style="font-size:14px;color:#262626">余额查询</span>
-                </div>
-                <div style="display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer">
-                  <div style="width:40px;height:40px;border-radius:9999px;background:#fffae6;display:flex;align-items:center;justify-content:center">
-                    <!-- 装饰性彩色面性图标 -->
-                    <img src="assets/icons/color/other/todo.svg" alt="待办事项" style="width:20px;height:20px">
-                  </div>
-                  <span style="font-size:14px;color:#262626">待办事项</span>
-                </div>
-                <div style="display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer">
-                  <div style="width:40px;height:40px;border-radius:9999px;background:#fffae6;display:flex;align-items:center;justify-content:center">
-                    <!-- 装饰性彩色面性图标 -->
-                    <img src="assets/icons/color/other/entry.svg" alt="功能入口" style="width:20px;height:20px">
-                  </div>
-                  <span style="font-size:14px;color:#262626">功能入口</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- 快捷入口（彩色面性图标 + 磨砂玻璃质感背景） -->
-            <div style="background:#fff;border-radius:8px;box-shadow:var(--shadow-hover);padding:20px">
-              <div style="font-size:14px;font-weight:600;color:#262626;margin-bottom:16px">快捷入口</div>
-              <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
-                <!-- 我的文档 -->
-                <div style="display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer">
-                  <div style="
-                    width:52px;height:52px;border-radius:14px;
-                    background:linear-gradient(135deg,rgba(35,127,250,0.12) 0%,rgba(35,127,250,0.04) 100%);
-                    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-                    border:1px solid rgba(35,127,250,0.18);
-                    box-shadow:0 2px 8px rgba(35,127,250,0.10),inset 0 1px 0 rgba(255,255,255,0.7);
-                    display:flex;align-items:center;justify-content:center;
-                    transition:box-shadow .15s,transform .15s;
-                  " onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 6px 16px rgba(35,127,250,0.18),inset 0 1px 0 rgba(255,255,255,0.7)'" onmouseout="this.style.transform='';this.style.boxShadow='0 2px 8px rgba(35,127,250,0.10),inset 0 1px 0 rgba(255,255,255,0.7)'">
-                    <img src="assets/components/src/assets/icons/Hiui-Common-Document.svg" style="width:34px;height:34px;object-fit:contain" />
-                  </div>
-                  <span style="font-size:14px;color:#262626">我的文档</span>
-                </div>
-                <!-- 审批中心 -->
-                <div style="display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer">
-                  <div style="
-                    width:52px;height:52px;border-radius:14px;
-                    background:linear-gradient(135deg,rgba(59,109,250,0.14) 0%,rgba(59,109,250,0.05) 100%);
-                    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-                    border:1px solid rgba(59,109,250,0.20);
-                    box-shadow:0 2px 8px rgba(59,109,250,0.12),inset 0 1px 0 rgba(255,255,255,0.7);
-                    display:flex;align-items:center;justify-content:center;
-                    transition:box-shadow .15s,transform .15s;
-                  " onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 6px 16px rgba(59,109,250,0.20),inset 0 1px 0 rgba(255,255,255,0.7)'" onmouseout="this.style.transform='';this.style.boxShadow='0 2px 8px rgba(59,109,250,0.12),inset 0 1px 0 rgba(255,255,255,0.7)'">
-                    <img src="assets/components/src/assets/icons/Hiui-Common-Approve.svg" style="width:34px;height:34px;object-fit:contain" />
-                  </div>
-                  <span style="font-size:14px;color:#262626">审批中心</span>
-                </div>
-                <!-- 投资分析 -->
-                <div style="display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer">
-                  <div style="
-                    width:52px;height:52px;border-radius:14px;
-                    background:linear-gradient(135deg,rgba(96,165,250,0.14) 0%,rgba(96,165,250,0.05) 100%);
-                    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-                    border:1px solid rgba(96,165,250,0.20);
-                    box-shadow:0 2px 8px rgba(96,165,250,0.12),inset 0 1px 0 rgba(255,255,255,0.7);
-                    display:flex;align-items:center;justify-content:center;
-                    transition:box-shadow .15s,transform .15s;
-                  " onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 6px 16px rgba(96,165,250,0.20),inset 0 1px 0 rgba(255,255,255,0.7)'" onmouseout="this.style.transform='';this.style.boxShadow='0 2px 8px rgba(96,165,250,0.12),inset 0 1px 0 rgba(255,255,255,0.7)'">
-                    <img src="assets/components/src/assets/icons/Stock.svg" style="width:34px;height:34px;object-fit:contain" />
-                  </div>
-                  <span style="font-size:14px;color:#262626">投资分析</span>
-                </div>
-                <!-- 日程管理 -->
-                <div style="display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer">
-                  <div style="
-                    width:52px;height:52px;border-radius:14px;
-                    background:linear-gradient(135deg,rgba(35,127,250,0.14) 0%,rgba(176,208,255,0.10) 100%);
-                    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-                    border:1px solid rgba(35,127,250,0.22);
-                    box-shadow:0 2px 8px rgba(35,127,250,0.12),inset 0 1px 0 rgba(255,255,255,0.7);
-                    display:flex;align-items:center;justify-content:center;
-                    transition:box-shadow .15s,transform .15s;
-                  " onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 6px 16px rgba(35,127,250,0.22),inset 0 1px 0 rgba(255,255,255,0.7)'" onmouseout="this.style.transform='';this.style.boxShadow='0 2px 8px rgba(35,127,250,0.12),inset 0 1px 0 rgba(255,255,255,0.7)'">
-                    <img src="assets/components/src/assets/icons/Hiui-Common-Calendar.svg" style="width:34px;height:34px;object-fit:contain" />
-                  </div>
-                  <span style="font-size:14px;color:#262626">日程管理</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 示例行4：时间轴卡片 -->
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
-            <div style="background:#fff;border-radius:8px;box-shadow:var(--shadow-hover);padding:20px">
-              <div style="font-size:14px;font-weight:600;color:#262626;margin-bottom:16px">时间轴卡片</div>
-              <div style="display:flex;flex-direction:column;gap:0">
-                <div style="display:flex;gap:12px">
-                  <div style="display:flex;flex-direction:column;align-items:center">
-                    <div style="width:8px;height:8px;border-radius:50%;background:#d68e10;margin-top:4px;flex-shrink:0"></div>
-                    <div style="width:1.5px;flex:1;background:#EBEDF0;margin:4px 0"></div>
-                  </div>
-                  <div style="padding-bottom:16px">
-                    <div style="font-size:14px;color:#262626;margin-bottom:2px">2024-05-10 09:30</div>
-                    <div style="font-size:14px;color:#262626">申购南方成长基金 ¥10,000</div>
-                  </div>
-                </div>
-                <div style="display:flex;gap:12px">
-                  <div style="display:flex;flex-direction:column;align-items:center">
-                    <div style="width:8px;height:8px;border-radius:50%;background:#00B42A;margin-top:4px;flex-shrink:0"></div>
-                    <div style="width:1.5px;flex:1;background:#EBEDF0;margin:4px 0"></div>
-                  </div>
-                  <div style="padding-bottom:16px">
-                    <div style="font-size:14px;color:#262626;margin-bottom:2px">2024-05-12 14:15</div>
-                    <div style="font-size:14px;color:#262626">确认份额到账 1,245.63 份</div>
-                  </div>
-                </div>
-                <div style="display:flex;gap:12px">
-                  <div style="display:flex;flex-direction:column;align-items:center">
-                    <div style="width:8px;height:8px;border-radius:50%;background:#FF7D00;margin-top:4px;flex-shrink:0"></div>
-                  </div>
-                  <div>
-                    <div style="font-size:14px;color:#262626;margin-bottom:2px">2024-05-14 10:00</div>
-                    <div style="font-size:14px;color:#262626">赎回申请已提交</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- 纯文本卡片 -->
-            <div style="background:#fff;border-radius:8px;box-shadow:var(--shadow-hover);padding:20px">
-              <div style="font-size:14px;font-weight:600;color:#262626;margin-bottom:12px">纯文本卡片</div>
-              <div style="font-size:14px;color:#262626;line-height:1.8">
-                卡片内容为纯文字，适用于公告、说明、简介等场景。内容可多行展示，保持行高 1.8，字色 #5F6A7A。
-              </div>
-              <div style="margin-top:12px;display:flex;justify-content:flex-end;gap:12px">
-                <span style="font-size:14px;color:#262626;cursor:pointer">忽略</span>
-                <span style="font-size:13px;color:#d68e10;cursor:pointer">查看详情</span>
-              </div>
             </div>
           </div>
 
@@ -14971,34 +14755,6 @@
               <div style="font-size:14px;color:#262626;text-align:center">圆点指示器（底部）</div>
               <div style="font-size:14px;color:#262626;text-align:center">竖线指示器（左侧）</div>
               <div style="font-size:14px;color:#262626;text-align:center">竖线指示器（右侧）</div>
-            </div>
-
-            <!-- 行1：指示器在内容区底部/侧边，无切换箭头 -->
-            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:10px">
-              <!-- 圆点底部居中 -->
-              <div style="position:relative;background:#5A6FBD;border-radius:6px;height:72px;overflow:hidden">
-                <div style="position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:center;gap:5px;padding:6px 0">
-                  <div style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.9)"></div>
-                  <div style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.4)"></div>
-                  <div style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.4)"></div>
-                </div>
-              </div>
-              <!-- 竖线指示器左侧 -->
-              <div style="position:relative;background:#5A6FBD;border-radius:6px;height:72px;overflow:hidden">
-                <div style="position:absolute;left:8px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:4px">
-                  <div style="width:3px;height:14px;border-radius:4px;background:rgba(255,255,255,0.9)"></div>
-                  <div style="width:3px;height:8px;border-radius:4px;background:rgba(255,255,255,0.4)"></div>
-                  <div style="width:3px;height:8px;border-radius:4px;background:rgba(255,255,255,0.4)"></div>
-                </div>
-              </div>
-              <!-- 竖线指示器右侧 -->
-              <div style="position:relative;background:#5A6FBD;border-radius:6px;height:72px;overflow:hidden">
-                <div style="position:absolute;right:8px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:4px">
-                  <div style="width:3px;height:14px;border-radius:4px;background:rgba(255,255,255,0.9)"></div>
-                  <div style="width:3px;height:8px;border-radius:4px;background:rgba(255,255,255,0.4)"></div>
-                  <div style="width:3px;height:8px;border-radius:4px;background:rgba(255,255,255,0.4)"></div>
-                </div>
-              </div>
             </div>
 
             <!-- 行2：指示器在内容区底部/侧边，含圆形切换箭头 -->
@@ -15046,104 +14802,8 @@
                 </div>
               </div>
             </div>
-
-            <!-- 行3：仅左右箭头，无指示器 -->
-            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:4px">
-              <div style="font-size:14px;color:#262626;text-align:center">仅左右箭头</div>
-              <div style="font-size:14px;color:#262626;text-align:center">无指示器</div>
-              <div style="font-size:14px;color:#262626;text-align:center">无指示器无箭头</div>
-            </div>
-            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:10px">
-              <!-- 仅左右箭头 -->
-              <div style="position:relative;background:#5A6FBD;border-radius:6px;height:72px;overflow:hidden">
-                <div style="position:absolute;left:6px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;background:rgba(0,0,0,0.3);display:flex;align-items:center;justify-content:center">
-                  <svg class="hiui" style="color:#fff;font-size:10px"><use href="#hiui-direction-left-short"/></svg>
-                </div>
-                <div style="position:absolute;right:6px;top:50%;transform:translateY(-50%);width:20px;height:20px;border-radius:50%;background:rgba(0,0,0,0.3);display:flex;align-items:center;justify-content:center">
-                  <svg class="hiui" style="color:#fff;font-size:10px"><use href="#hiui-direction-right-short"/></svg>
-                </div>
-              </div>
-              <!-- 无指示器 -->
-              <div style="background:#5A6FBD;border-radius:6px;height:72px;overflow:hidden"></div>
-              <!-- 无指示器无箭头 -->
-              <div style="background:#5A6FBD;border-radius:6px;height:72px;overflow:hidden"></div>
-            </div>
           </div>
 
-          <!-- 完整轮播展示 -->
-          <div class="sub-title" style="margin-top:20px">轮播场景示例</div>
-          <div style="background:#fff;border-radius:8px;padding:20px;box-shadow:var(--shadow-hover);display:flex;flex-direction:column;gap:20px">
-
-            <!-- 场景1：标准居中轮播（带左右 oval 侧边内容） -->
-            <div>
-              <div style="font-size:14px;color:#262626;margin-bottom:8px">标准居中轮播</div>
-              <div style="display:flex;align-items:center;gap:8px">
-                <!-- 左侧残影（oval） -->
-                <div style="display:flex;flex-direction:column;gap:6px;flex-shrink:0">
-                  <div style="width:48px;height:28px;border-radius:8px;background:#E8ECFA;opacity:0.7"></div>
-                  <div style="width:48px;height:28px;border-radius:8px;background:#E0F4EB;opacity:0.6"></div>
-                </div>
-                <!-- 主轮播区 -->
-                <div style="flex:1;position:relative;background:#5A6FBD;border-radius:8px;height:120px;overflow:hidden">
-                  <div style="position:absolute;left:10px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;background:rgba(0,0,0,0.25);display:flex;align-items:center;justify-content:center">
-                    <svg class="hiui" style="color:#fff;font-size:12px"><use href="#hiui-direction-left-short"/></svg>
-                  </div>
-                  <div style="position:absolute;right:10px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;background:rgba(0,0,0,0.25);display:flex;align-items:center;justify-content:center">
-                    <svg class="hiui" style="color:#fff;font-size:12px"><use href="#hiui-direction-right-short"/></svg>
-                  </div>
-                  <div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);display:flex;gap:5px">
-                    <div style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.95)"></div>
-                    <div style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.4)"></div>
-                    <div style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.4)"></div>
-                  </div>
-                </div>
-                <!-- 右侧残影（oval） -->
-                <div style="display:flex;flex-direction:column;gap:6px;flex-shrink:0">
-                  <div style="width:48px;height:28px;border-radius:8px;background:#E8ECFA;opacity:0.7"></div>
-                  <div style="width:48px;height:28px;border-radius:8px;background:#D4EEE2;opacity:0.6"></div>
-                </div>
-              </div>
-            </div>
-
-            <!-- 场景2：竖线指示器居右 -->
-            <div>
-              <div style="font-size:14px;color:#262626;margin-bottom:8px">竖线指示器（右侧）</div>
-              <div style="display:flex;align-items:center;gap:8px">
-                <div style="display:flex;flex-direction:column;gap:6px;flex-shrink:0">
-                  <div style="width:48px;height:28px;border-radius:8px;background:#E8ECFA;opacity:0.7"></div>
-                  <div style="width:48px;height:28px;border-radius:8px;background:#E0F4EB;opacity:0.6"></div>
-                </div>
-                <div style="flex:1;position:relative;background:#5A6FBD;border-radius:8px;height:120px;overflow:hidden">
-                  <div style="position:absolute;right:10px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:5px">
-                    <div style="width:3px;height:16px;border-radius:4px;background:rgba(255,255,255,0.9)"></div>
-                    <div style="width:3px;height:10px;border-radius:4px;background:rgba(255,255,255,0.4)"></div>
-                    <div style="width:3px;height:10px;border-radius:4px;background:rgba(255,255,255,0.4)"></div>
-                  </div>
-                </div>
-                <div style="display:flex;flex-direction:column;gap:6px;flex-shrink:0">
-                  <div style="width:48px;height:28px;border-radius:8px;background:#E8ECFA;opacity:0.7"></div>
-                  <div style="width:48px;height:28px;border-radius:8px;background:#D4EEE2;opacity:0.6"></div>
-                </div>
-              </div>
-            </div>
-
-            <!-- 场景3：无指示器，仅轮播区 -->
-            <div>
-              <div style="font-size:14px;color:#262626;margin-bottom:8px">无指示器（纯轮播）</div>
-              <div style="display:flex;align-items:center;gap:8px">
-                <div style="display:flex;flex-direction:column;gap:6px;flex-shrink:0">
-                  <div style="width:48px;height:28px;border-radius:8px;background:#E8ECFA;opacity:0.7"></div>
-                  <div style="width:48px;height:28px;border-radius:8px;background:#E0F4EB;opacity:0.6"></div>
-                </div>
-                <div style="flex:1;background:#5A6FBD;border-radius:8px;height:120px"></div>
-                <div style="display:flex;flex-direction:column;gap:6px;flex-shrink:0">
-                  <div style="width:48px;height:28px;border-radius:8px;background:#E8ECFA;opacity:0.7"></div>
-                  <div style="width:48px;height:28px;border-radius:8px;background:#D4EEE2;opacity:0.6"></div>
-                </div>
-              </div>
-            </div>
-
-          </div>
         </section>
 
         <!-- ── 数值显示 Statistic ── -->
@@ -15152,8 +14812,8 @@
 #statistic .tp-source{--blue:#d68e10;--ink:#1f2733;--muted:#5f6a7a;--weak:#929aa6;--line:#e8edf3;--white:#fff;--orange:#ff7d00;--cyan:#14c9c9}
 #statistic{--statistic-module-gap:40px;--statistic-title-gap:14px}
 #statistic>.section-title{margin-bottom:32px}
-#statistic>div:not([class]):has(+ .tp-imported-pies),#statistic>div:not([class]):has(+ .tp-imported-trends),#statistic>div:not([class]):has(+ .tp-imported-talent-performance){margin:0 0 var(--statistic-title-gap);font-size:13px;font-weight:600;color:#5F6A7A;line-height:20px}
-#statistic .tp-imported-pies,#statistic .tp-imported-bars,#statistic .tp-imported-trends,#statistic .ds-six-force-card,#statistic .tp-talent-performance{margin-bottom:var(--statistic-module-gap)!important}
+#statistic>div:not([class]):has(+ .tp-imported-trends),#statistic>div:not([class]):has(+ .tp-imported-talent-performance){margin:0 0 var(--statistic-title-gap);font-size:13px;font-weight:600;color:#5F6A7A;line-height:20px}
+#statistic .tp-imported-bars,#statistic .tp-imported-trends,#statistic .ds-six-force-card,#statistic .tp-talent-performance{margin-bottom:var(--statistic-module-gap)!important}
 #statistic .tp-source.insights{width:828px;display:grid;grid-template-columns:406px 406px;grid-template-rows:233px 233px;gap:16px;margin-bottom:var(--statistic-module-gap)}
 #statistic .tp-source.tp-trends{width:1440px;height:383px;padding:20px;box-sizing:border-box;display:grid;grid-template-columns:repeat(3,456px);gap:16px;border-radius:12px;background:#fff}
 #statistic .tp-source.tp-profiles{width:1440px;height:369px;padding:20px;box-sizing:border-box;display:grid;grid-template-columns:repeat(3,456px);gap:16px;border-radius:12px;background:#fff}
@@ -15268,54 +14928,17 @@
 #statistic .tp-source .trend-dot circle.indicator-active{r:8;filter:drop-shadow(0 2px 4px rgba(31,39,51,.28))}</style>
           <h2 class="section-title"><svg class="hiui"><use href="#hiui-data-line-chart"/></svg>数值显示 Statistic</h2>
           <!-- 饼状图 -->
-          <div>饼状图</div>
-          <div class="tp-imported-pies" aria-label="人才画像饼状图">
-<article class="pie-card"><div class="pie-head"><h3>年龄</h3><select aria-label="选择年龄段"><option>20-30岁</option><option>31-40岁</option><option>41-50岁</option><option>50岁以上</option></select></div><div class="pie-content"><div class="donut-chart"><div class="donut-center"><b>32岁</b><span>平均年龄</span></div></div><div class="pie-legend"><div class="legend-row" style="--dot:#d68e10"><i></i>20-30岁<b>493 | 42.8%</b></div><div class="legend-row" style="--dot:#ff7d00"><i></i>31-40岁<b>363 | 31.6%</b></div><div class="legend-row" style="--dot:#f7ba1e"><i></i>41-50岁<b>212 | 18.4%</b></div><div class="legend-row" style="--dot:#14c9c9"><i></i>50岁以上<b>83 | 7.2%</b></div></div></div></article>
-<article class="pie-card"><div class="pie-head"><h3>司龄</h3><select aria-label="选择司龄段"><option>5年以下</option><option>6-10年</option><option>11-15年</option><option>16年以上</option></select></div><div class="pie-content"><div class="donut-chart"><div class="donut-center"><b>12年</b><span>平均司龄</span></div></div><div class="pie-legend"><div class="legend-row" style="--dot:#d68e10"><i></i>5年以下<b>420 | 36.5%</b></div><div class="legend-row" style="--dot:#ff7d00"><i></i>6-10年<b>336 | 29.2%</b></div><div class="legend-row" style="--dot:#f7ba1e"><i></i>11-15年<b>250 | 21.7%</b></div><div class="legend-row" style="--dot:#14c9c9"><i></i>16年以上<b>145 | 12.6%</b></div></div></div></article>
-<article class="pie-card education-card"><div class="pie-head"><div class="education-title"><h3>学历</h3><label class="overseas-only"><input type="checkbox"><span>仅展示海外经历</span></label></div><select aria-label="选择学历"><option>博士</option><option>研究生</option><option>本科</option><option>其他</option></select></div><div class="pie-content"><div class="donut-chart"><div class="donut-center"><b>本科</b><span>占多数</span></div></div><div class="pie-legend"><div class="legend-row" style="--dot:#d68e10"><i></i>博士<b>147 | 12.8%</b></div><div class="legend-row" style="--dot:#ff7d00"><i></i>研究生<b>444 | 38.6%</b></div><div class="legend-row" style="--dot:#f7ba1e"><i></i>本科<b>496 | 43.1%</b></div><div class="legend-row" style="--dot:#14c9c9"><i></i>其他<b>64 | 5.5%</b></div></div></div></article>
-<article class="pie-card"><div class="pie-head"><h3>性别</h3><select aria-label="选择性别"><option>男生</option><option>女生</option></select></div><div class="pie-content"><div class="donut-chart"><div class="donut-center"><b>男生居多</b><span>性别</span></div></div><div class="pie-legend"><div class="legend-row" style="--dot:#d68e10"><i></i>男生<b>661 | 57.4%</b></div><div class="legend-row" style="--dot:#ff7d00"><i></i>女生<b>490 | 42.6%</b></div></div></div></article>
-          </div>
-          <style id="tp-imported-pie-styles">
-            #statistic .tp-imported-pies{width:828px;display:grid;grid-template-columns:406px 406px;grid-template-rows:233px 233px;gap:16px;margin-bottom:32px;color:#262626;font-size:14px;font-weight:400}
-            #statistic .tp-imported-pies .pie-card{box-sizing:border-box;width:406px;height:233px;padding:14px 16px;border:0;border-radius:8px;background:linear-gradient(162deg,#f3fbff 5%,#fff 46%);overflow:visible}
-            #statistic .tp-imported-pies .pie-head{height:28px;display:flex;align-items:center;justify-content:space-between}
-            #statistic .tp-imported-pies .pie-head h3{margin:0;font-size:18px;font-weight:500;line-height:25px}
-            #statistic .tp-imported-pies .pie-head select{width:140px;height:32px;padding:0 36px 0 12px;border:1px solid #dfe2e8;border-radius:6px;background:#fff;color:#262626;font-size:14px;font-weight:400}
-            #statistic .tp-imported-pies .pie-content{height:160px;margin-top:15px;display:flex;align-items:center}
-            #statistic .tp-imported-pies .donut-chart{position:relative;width:160px;height:160px;flex:none;border-radius:50%;background:transparent;overflow:visible}
-            #statistic .tp-imported-pies .donut-svg{position:absolute;inset:0;width:160px;height:160px;overflow:visible;transform:rotate(-90deg)}
-            #statistic .tp-imported-pies .donut-segment{fill:none;stroke-width:28.6;pointer-events:stroke;cursor:pointer;transform:translate(0,0);transform-box:fill-box;transform-origin:center;transition:stroke-width .18s ease,transform .18s ease,filter .18s ease}
-            #statistic .tp-imported-pies .donut-segment:hover,#statistic .tp-imported-pies .donut-segment:focus,#statistic .tp-imported-pies .donut-segment.active{stroke-width:33;transform:translate(var(--explode-x,0),var(--explode-y,0));filter:drop-shadow(0 3px 5px rgba(31,39,51,.20));outline:none}
-            #statistic .tp-imported-pies .donut-chart:after{content:"";position:absolute;inset:27px;z-index:1;border-radius:50%;background:#fff}
-            #statistic .tp-imported-pies .donut-center{position:absolute;inset:0;z-index:2;display:grid;place-content:center;text-align:center;pointer-events:none}
-            #statistic .tp-imported-pies .donut-center b{font-size:16px;font-weight:600;line-height:22px}#statistic .tp-imported-pies .donut-center span{color:rgba(0,0,0,.65);font-size:14px}
-            #statistic .tp-imported-pies .pie-legend{width:176px;margin-left:38px;display:grid;gap:12px}
-            #statistic .tp-imported-pies .legend-row{display:flex;align-items:center;color:#5f6a7a;font-size:14px;cursor:pointer}#statistic .tp-imported-pies .legend-row i{width:8px;height:8px;flex:none;margin-right:5px;border-radius:1px;background:var(--dot)}#statistic .tp-imported-pies .legend-row b{margin-left:auto;color:#262626;font:700 16px "DIN Alternate",Arial,sans-serif;white-space:nowrap}#statistic .tp-imported-pies .legend-row.is-hover{color:#d68e10}
-            #statistic .tp-imported-pies .education-title{display:flex;align-items:center;gap:16px}#statistic .tp-imported-pies .overseas-only{display:inline-flex;align-items:center;gap:8px;font-size:12px;white-space:nowrap;cursor:pointer}#statistic .tp-imported-pies .overseas-only input{width:14px;height:14px;margin:0;accent-color:#d68e10}
-            #statistic .tp-imported-pies .pie-tooltip{position:absolute;left:47px;top:-43px;z-index:5;width:max-content;min-width:96px;max-width:none;padding:8px;border-radius:8px;background:#1f2733;color:#fff;font-size:12px;font-weight:400;line-height:18px;white-space:nowrap;opacity:0;transform:translateY(4px);pointer-events:none;box-shadow:0 8px 20px rgba(31,39,51,.20);transition:opacity .18s ease,transform .18s ease}
-            #statistic .tp-imported-pies .pie-tooltip.show{top:-43px;opacity:1;transform:translateY(0)}
-            #statistic .tp-imported-pies .pie-tooltip:after{display:none}
-            #statistic .tp-imported-pies .pie-tooltip-line{display:flex;align-items:center;gap:6px;width:max-content;white-space:nowrap}
-            #statistic .tp-imported-pies .pie-tooltip-line b,#statistic .tp-imported-pies .pie-tooltip-line em,#statistic .tp-imported-pies .pie-tooltip-line strong{display:inline;margin:0;color:#fff;font-size:12px;line-height:18px;white-space:nowrap}
-            #statistic .tp-imported-pies .pie-tooltip-line b{font-weight:600}
-            #statistic .tp-imported-pies .pie-tooltip-line em,#statistic .tp-imported-pies .pie-tooltip-line strong{font-style:normal;font-weight:400}
-            #statistic .tp-imported-pies .pie-tooltip-line i{width:8px;height:8px;flex:none;border-radius:1px;background:var(--tip-color)}
-            #statistic .tp-imported-pies .legend-row.is-hover,#statistic .tp-imported-pies .legend-row.is-hover b{color:#d68e10;font-weight:600}
-            @media(max-width:980px){#statistic .tp-imported-pies{width:100%;grid-template-columns:406px 406px;gap:12px;overflow-x:auto;padding-bottom:4px}}
-          </style>
           <script>
-          (function(){
-            var root=document.querySelector('#statistic .tp-imported-pies');if(!root)return;var ns='http://www.w3.org/2000/svg';
-            root.querySelectorAll('.pie-card').forEach(function(card){
-              var donut=card.querySelector('.donut-chart'),title=(card.querySelector('.pie-head h3')||card.querySelector('h3')).textContent.trim(),rows=Array.from(card.querySelectorAll('.legend-row')),items=rows.map(function(row,index){var color=getComputedStyle(document.documentElement).getPropertyValue('--color-chart-surface-'+(index+1)).trim();row.style.setProperty('--dot',color);var value=row.querySelector('b').textContent.trim(),parts=value.split('|').map(function(part){return part.trim()}),label=Array.from(row.childNodes).find(function(node){return node.nodeType===3&&node.textContent.trim()});return{row:row,label:label?label.textContent.trim():'',count:parts[0],percent:parseFloat(parts[1])||0,color:color}}),sum=items.reduce(function(total,item){return total+item.percent},0)||100,rawShares=items.map(function(item){return item.percent/sum*100}),minVisible=3.3,smallIndexes=rawShares.map(function(share,index){return share<minVisible?index:-1}).filter(function(index){return index>=0}),fixedTotal=smallIndexes.length*minVisible,flexTotal=rawShares.reduce(function(total,share,index){return total+(smallIndexes.includes(index)?0:share)},0),shares=rawShares.map(function(share,index){return smallIndexes.includes(index)?minVisible:share/flexTotal*(100-fixedTotal)}),gap=100/(2*Math.PI*58),svg=document.createElementNS(ns,'svg'),tip=document.createElement('div'),offset=0;
-              svg.setAttribute('viewBox','0 0 160 160');svg.classList.add('donut-svg');tip.className='pie-tooltip';
-              items.forEach(function(item,index){var circle=document.createElementNS(ns,'circle'),share=shares[index],visible=Math.max(0,share-gap);circle.setAttribute('cx','80');circle.setAttribute('cy','80');circle.setAttribute('r','58');circle.setAttribute('pathLength','100');circle.setAttribute('stroke',item.color);circle.setAttribute('stroke-dasharray',visible+' '+(100-visible));circle.setAttribute('stroke-dashoffset',-offset);circle.setAttribute('tabindex','0');circle.classList.add('donut-segment');function show(){circle.classList.add('active');item.row.classList.add('is-hover');tip.innerHTML='<span class="pie-tooltip-line"><b>'+title+'</b><i style="--tip-color:'+item.color+'"></i><em>'+item.label+'</em><strong>'+item.count+' | '+item.percent+'%</strong></span>';tip.classList.add('show')}function hide(){circle.classList.remove('active');item.row.classList.remove('is-hover');tip.classList.remove('show')}circle.addEventListener('mouseenter',show);circle.addEventListener('mouseleave',hide);circle.addEventListener('focus',show);circle.addEventListener('blur',hide);item.row.addEventListener('mouseenter',show);item.row.addEventListener('mouseleave',hide);svg.appendChild(circle);offset+=share});donut.append(svg,tip);
-              Array.from(svg.querySelectorAll('.donut-segment')).forEach(function(segment){var share=parseFloat(segment.getAttribute('stroke-dasharray'))||0,segmentOffset=Math.abs(parseFloat(segment.getAttribute('stroke-dashoffset'))||0),angle=(segmentOffset+share/2)*3.6,radius=8;segment.style.setProperty('--explode-x',(Math.cos(angle*Math.PI/180)*radius).toFixed(2)+'px');segment.style.setProperty('--explode-y',(Math.sin(angle*Math.PI/180)*radius).toFixed(2)+'px')});
+            window.addEventListener('message', function (event) {
+              const frame = document.getElementById('oula-echarts-demo');
+              if (!frame || event.source !== frame.contentWindow || event.data?.type !== 'oula-echarts-demo-height') return;
+              const height = event.data.height;
+              if (Number.isInteger(height) && height > 0 && height <= 10000) frame.style.height = height + 'px';
             });
-            root.querySelectorAll('select').forEach(function(select){select.addEventListener('change',function(){var card=select.closest('.pie-card'),center=card.querySelector('.donut-center b');if(card.classList.contains('education-card'))center.textContent=select.value;else if(card.querySelector('h3').textContent==='性别')center.textContent=select.value+'居多'})});
-          })();
           </script>
-          <!-- ── 卡片宫格（银行账户统计） ── -->
+          <iframe id="oula-echarts-demo" src="echarts-demo/echarts-demo.html?v=palette-title" title="欧拉 ECharts 图表示例"
+            sandbox="allow-scripts" style="display:block;width:100%;height:1050px;border:0;margin-bottom:var(--statistic-module-gap)"></iframe>
+
           <div class="sub-title">卡片宫格 — 账户统计</div>
           <div style="font-size:14px;color:#262626;line-height:1.8;margin-bottom:16px">
             渐变背景 + 图标 + 大字数值 + 语义标签。适用于首页工作台、账户管理等场景的概览统计入口。
@@ -18508,24 +18131,25 @@
 
   <!-- ══════════ 07-3. 返回顶部 ══════════ -->
   <section class="section" id="back-top">
-    <h2 class="section-title"><svg class="hiui"><use href="#hiui-direction-to-top"/></svg>返回顶部 BackTop</h2>
+    <h2 class="section-title"><svg class="hiui"><use href="#hiui-direction-arrow-up"/></svg>返回顶部 BackTop</h2>
 
     <!-- 返回顶部：通用交互样式 -->
     <style>
+      .ds-bt-arrow { display:inline-flex; align-items:center; justify-content:center; width:40px; height:40px; border-radius:6px; background:var(--neutral-white); color:var(--neutral-mid); }
+      .ds-bt-arrow.is-dark { background:var(--neutral-dark); color:var(--neutral-white); }
+      .ds-bt-arrow.is-primary { background:var(--color-primary-6); color:var(--neutral-white); }
+      .ds-bt-arrow > svg.hiui { width:20px; height:20px; }
+      .ds-bt-morph .ds-bt-arrow { background:transparent; }
       .ds-bt-card { transition: transform var(--motion-duration-mid) var(--motion-ease-out), box-shadow var(--motion-duration-mid) var(--motion-ease-out); }
       .ds-bt-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(31,39,51,.1); }
       .ds-bt-morph { width:40px; height:40px; border-radius:50%; background:#fff; box-shadow:0 2px 8px rgba(31,39,51,.14); display:flex; align-items:center; justify-content:center; overflow:hidden; transition: border-radius .35s cubic-bezier(.4,0,.2,1), box-shadow .3s, transform .3s; cursor:pointer; }
-            .ds-bt-morph img { border-radius:50%; }
       .ds-bt-morph:hover { box-shadow:0 4px 14px rgba(31,39,51,.2); }
       .ds-bt-morph.is-rect { border-radius: 8px; }
-            .ds-bt-morph.is-rect img { border-radius: 8px; }
       .ds-bt-cell { position:relative; border:1px solid #EBEDF0; border-radius:6px; overflow:visible; height:120px; background:#EBEDF0; transition: border-color var(--motion-duration-fast) linear; }
       .ds-bt-cell:hover { border-color: #C9CDD4; }
-      .ds-bt-cell img { display:block; transition: transform var(--motion-duration-mid) var(--motion-ease-out), opacity var(--motion-duration-fast) linear; position:absolute; }
+      .ds-bt-cell .bt-default { transition: transform var(--motion-duration-mid) var(--motion-ease-out), opacity var(--motion-duration-fast) linear; position:absolute; }
       .ds-bt-cell .bt-default { opacity:1; transform: scale(1); }
-      .ds-bt-cell .bt-hover { opacity:0; transform: scale(.7); }
       .ds-bt-cell:hover .bt-default { opacity:1; transform: scale(1); }
-      .ds-bt-cell:hover .bt-hover { opacity:0; transform: scale(.7); }
       .ds-bt-label { position:absolute; right:10px; bottom:calc(10px + 40px + 6px); transform: translateY(4px); opacity:0; white-space:nowrap; background:#3D4757; color:#fff; font-size:11px; padding:4px 8px; border-radius:4px; pointer-events:none; text-align:center; line-height:1.6; transition: opacity var(--motion-duration-mid) var(--motion-ease-out), transform var(--motion-duration-mid) var(--motion-ease-out); }
       .ds-bt-label::before { content:''; position:absolute; top:100%; left:50%; transform:translateX(-50%); border-left:4px solid transparent; border-right:4px solid transparent; border-top:4px solid #3D4757; }
       .ds-bt-cell:hover .ds-bt-label { opacity:1; transform: translateY(0); }
@@ -18535,9 +18159,6 @@
       .ds-bt-demo::before { content:''; position:absolute; inset:0; background-image: linear-gradient(rgba(35,127,250,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(35,127,250,.08) 1px, transparent 1px); background-size: 20px 20px; }
       @keyframes ds-bt-fadeup { from { opacity:0; transform: translateY(16px); } to { opacity:1; transform: translateY(0); } }
       .ds-bt-enter { animation: ds-bt-fadeup .5s var(--motion-ease-out) both; }
-      .ds-bt-combo-item:hover { background: var(--color-g1) !important; }
-      [data-bt-pos]:hover { border-color: var(--color-brand-6) !important; background: var(--color-brand-1) !important; }
-      [data-bt-pos-btn] > div:hover { transform: scale(1.08) !important; box-shadow: 0 4px 14px rgba(31,39,51,.2) !important; }
       /* 形状切换卡：悬浮文字气泡 */
       .ds-bt-shape-wrap { position: relative; }
       .ds-bt-shape-tip {
@@ -18673,7 +18294,7 @@
         <div style="position:relative;height:200px;background:#EBEDF0">
           <!-- 虚线橙框：top主体 -->
           <div data-bt-part="top" style="position:absolute;bottom:16px;right:16px;width:72px;height:72px;border:1.5px dashed #FF7D00;background:rgba(255,125,0,.08);border-radius:8px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s">
-            <img src="assets/components/src/assets/backtop/默认,白色,否.svg" width="40" height="40" style="display:block">
+            <span class="ds-bt-arrow"><svg class="hiui" width="20" height="20" aria-hidden="true"><use href="#hiui-direction-arrow-up"/></svg></span>
           </div>
           <!-- 虚线橙条：首屏区域 -->
           <div data-bt-part="first" style="position:absolute;bottom:0;left:0;right:0;height:40px;border-top:1.5px dashed #FF7D00;background:rgba(255,125,0,.05);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s">
@@ -18700,7 +18321,7 @@
           <div style="font-size:14px;color:#262626;margin-bottom:14px">圆形 · 悬停 → 圆角矩形</div>
           <div style="display:flex;justify-content:center;align-items:center;height:140px;background:linear-gradient(180deg,#F7FAFF,#EBF3FF);border-radius:6px">
             <div class="ds-bt-morph" data-morph="to-rect">
-              <img src="assets/components/src/assets/backtop/默认,白色,否.svg" width="40" height="40">
+              <span class="ds-bt-arrow"><svg class="hiui" width="20" height="20" aria-hidden="true"><use href="#hiui-direction-arrow-up"/></svg></span>
             </div>
           </div>
         </div>
@@ -18711,7 +18332,7 @@
             <div class="ds-bt-shape-wrap">
               <div class="ds-bt-shape-tip">回到<br>顶部</div>
               <div class="ds-bt-morph" data-morph="to-circle">
-                <img src="assets/components/src/assets/backtop/默认,白色,否.svg" width="40" height="40">
+                <span class="ds-bt-arrow"><svg class="hiui" width="20" height="20" aria-hidden="true"><use href="#hiui-direction-arrow-up"/></svg></span>
               </div>
             </div>
           </div>
@@ -18745,17 +18366,17 @@
         <div style="font-size:14px;color:#262626">页面滚动</div>
         <div class="ds-bt-cell">
           <div style="position:absolute;top:4px;left:6px;display:flex;gap:4px"><span style="width:7px;height:7px;border-radius:50%;background:#F53F3F"></span><span style="width:7px;height:7px;border-radius:50%;background:#FF7D00"></span><span style="width:7px;height:7px;border-radius:50%;background:#00B42A"></span></div>
-          <img class="bt-default" src="assets/components/src/assets/backtop/默认,白色,否.svg" width="40" height="40" style="bottom:10px;right:10px">
+          <span class="ds-bt-arrow bt-default" style="bottom:10px;right:10px"><svg class="hiui" width="20" height="20" aria-hidden="true"><use href="#hiui-direction-arrow-up"/></svg></span>
           <div class="ds-bt-label">返回<br>顶部</div>
         </div>
         <div class="ds-bt-cell">
           <div style="position:absolute;top:4px;left:6px;display:flex;gap:4px"><span style="width:7px;height:7px;border-radius:50%;background:#F53F3F"></span><span style="width:7px;height:7px;border-radius:50%;background:#FF7D00"></span><span style="width:7px;height:7px;border-radius:50%;background:#00B42A"></span></div>
-          <img class="bt-default" src="assets/components/src/assets/backtop/默认,黑色,否.svg" width="40" height="40" style="bottom:10px;right:10px">
+          <span class="ds-bt-arrow is-dark bt-default" style="bottom:10px;right:10px"><svg class="hiui" width="20" height="20" aria-hidden="true"><use href="#hiui-direction-arrow-up"/></svg></span>
           <div class="ds-bt-label">返回<br>顶部</div>
         </div>
         <div class="ds-bt-cell">
           <div style="position:absolute;top:4px;left:6px;display:flex;gap:4px"><span style="width:7px;height:7px;border-radius:50%;background:#F53F3F"></span><span style="width:7px;height:7px;border-radius:50%;background:#FF7D00"></span><span style="width:7px;height:7px;border-radius:50%;background:#00B42A"></span></div>
-          <img class="bt-default" src="assets/components/src/assets/backtop/默认,主色,否.svg" width="40" height="40" style="bottom:10px;right:10px">
+          <span class="ds-bt-arrow is-primary bt-default" style="bottom:10px;right:10px"><svg class="hiui" width="20" height="20" aria-hidden="true"><use href="#hiui-direction-arrow-up"/></svg></span>
           <div class="ds-bt-label">返回<br>顶部</div>
         </div>
       </div>
@@ -18764,226 +18385,21 @@
         <div style="font-size:14px;color:#262626">Hover 状态</div>
         <div class="ds-bt-cell" data-bt-hover="白色">
           <div style="position:absolute;top:4px;left:6px;display:flex;gap:4px"><span style="width:7px;height:7px;border-radius:50%;background:#F53F3F"></span><span style="width:7px;height:7px;border-radius:50%;background:#FF7D00"></span><span style="width:7px;height:7px;border-radius:50%;background:#00B42A"></span></div>
-          <img class="bt-default" src="assets/components/src/assets/backtop/默认,白色,否.svg" width="40" height="40" style="bottom:10px;right:10px">
-          <img class="bt-hover" src="assets/components/src/assets/backtop/悬停,白色,是.svg" width="132" height="76" style="top:20px;right:14px">
+          <span class="ds-bt-arrow bt-default" style="bottom:10px;right:10px"><svg class="hiui" width="20" height="20" aria-hidden="true"><use href="#hiui-direction-arrow-up"/></svg></span>
           <div class="ds-bt-label">返回<br>顶部</div>
         </div>
         <div class="ds-bt-cell" data-bt-hover="黑色">
           <div style="position:absolute;top:4px;left:6px;display:flex;gap:4px"><span style="width:7px;height:7px;border-radius:50%;background:#F53F3F"></span><span style="width:7px;height:7px;border-radius:50%;background:#FF7D00"></span><span style="width:7px;height:7px;border-radius:50%;background:#00B42A"></span></div>
-          <img class="bt-default" src="assets/components/src/assets/backtop/默认,黑色,否.svg" width="40" height="40" style="bottom:10px;right:10px">
-          <img class="bt-hover" src="assets/components/src/assets/backtop/悬停,黑色,是.svg" width="132" height="76" style="top:20px;right:14px">
+          <span class="ds-bt-arrow is-dark bt-default" style="bottom:10px;right:10px"><svg class="hiui" width="20" height="20" aria-hidden="true"><use href="#hiui-direction-arrow-up"/></svg></span>
           <div class="ds-bt-label">返回<br>顶部</div>
         </div>
         <div class="ds-bt-cell" data-bt-hover="主题色">
           <div style="position:absolute;top:4px;left:6px;display:flex;gap:4px"><span style="width:7px;height:7px;border-radius:50%;background:#F53F3F"></span><span style="width:7px;height:7px;border-radius:50%;background:#FF7D00"></span><span style="width:7px;height:7px;border-radius:50%;background:#00B42A"></span></div>
-          <img class="bt-default" src="assets/components/src/assets/backtop/默认,主色,否.svg" width="40" height="40" style="bottom:10px;right:10px">
-          <img class="bt-hover" src="assets/components/src/assets/backtop/悬停,主色,是.svg" width="132" height="76" style="top:20px;right:14px">
+          <span class="ds-bt-arrow is-primary bt-default" style="bottom:10px;right:10px"><svg class="hiui" width="20" height="20" aria-hidden="true"><use href="#hiui-direction-arrow-up"/></svg></span>
           <div class="ds-bt-label">返回<br>顶部</div>
         </div>
       </div>
     </div>
-
-    <!-- ── 组合用法 ── -->
-    <div class="sub-title" style="margin-top:20px">组合用法</div>
-    <div style="background:#fff;border-radius:8px;padding:24px;box-shadow:var(--shadow-hover)">
-      <div style="font-size:14px;color:#262626;line-height:1.8;margin-bottom:16px">
-        BackTop 可以与页面其他操作一起组合使用，例如：设置、消息、返回顶部等。
-      </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
-        <!-- 组合用法演示卡 -->
-        <div class="ds-bt-card" style="border:1px solid #EBEDF0;border-radius:8px;overflow:hidden">
-          <div style="background:#F5F7FA;padding:8px 12px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #EBEDF0">
-            <span style="width:10px;height:10px;border-radius:50%;background:#F53F3F;display:inline-block"></span>
-            <span style="width:10px;height:10px;border-radius:50%;background:#FF7D00;display:inline-block"></span>
-            <span style="width:10px;height:10px;border-radius:50%;background:#00B42A;display:inline-block"></span>
-          </div>
-          <div style="position:relative;height:280px;background:linear-gradient(180deg,#F7FAFF 0%,#EBF3FF 100%)">
-            <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(35,127,250,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(35,127,250,.06) 1px,transparent 1px);background-size:20px 20px"></div>
-            <!-- 浮动按钮组 -->
-            <div data-bt-combo style="position:absolute;bottom:24px;right:20px;display:flex;flex-direction:column;align-items:center;gap:0;opacity:0;transform:translateY(16px);transition:opacity .4s var(--motion-ease-out),transform .4s var(--motion-ease-out)">
-              <div class="ds-bt-combo-item" data-bt-combo-item style="width:40px;height:40px;border-radius:50% 50% 0 0;background:#fff;box-shadow:0 -2px 8px rgba(31,39,51,.08);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background var(--motion-duration-mid) var(--motion-ease-out)">
-                <img src="assets/components/src/assets/backtop/设置,是.svg" width="20" height="20" style="pointer-events:none">
-              </div>
-              <div class="ds-bt-combo-item" data-bt-combo-item style="width:40px;height:40px;background:#fff;box-shadow:0 0 8px rgba(31,39,51,.08);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background var(--motion-duration-mid) var(--motion-ease-out)">
-                <img src="assets/components/src/assets/backtop/消息,是.svg" width="20" height="20" style="pointer-events:none">
-              </div>
-              <div class="ds-bt-combo-item" data-bt-combo-item style="width:40px;height:40px;border-radius:0 0 50% 50%;background:#fff;box-shadow:0 2px 8px rgba(31,39,51,.14);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background var(--motion-duration-mid) var(--motion-ease-out)">
-                <img src="assets/components/src/assets/backtop/返回顶部,是.svg" width="20" height="20" style="pointer-events:none">
-              </div>
-            </div>
-            <div style="position:absolute;bottom:8px;left:12px;font-size:14px;color:#262626">↓ 悬浮查看组合效果</div>
-          </div>
-        </div>
-        <!-- 组合说明 -->
-        <div style="display:flex;flex-direction:column;gap:12px;justify-content:center">
-          <div style="padding:12px 16px;background:#F5F7FA;border-radius:6px;border-left:3px solid #d68e10">
-            <div style="font-size:14px;font-weight:600;color:#262626;margin-bottom:4px">组合排列</div>
-            <div style="font-size:14px;color:#262626;line-height:1.6">多个功能按钮纵向排列，共享容器阴影。顶部和底部按钮使用半圆角，中间按钮直角衔接。</div>
-          </div>
-          <div style="padding:12px 16px;background:#F5F7FA;border-radius:6px;border-left:3px solid #FF7D00">
-            <div style="font-size:14px;font-weight:600;color:#262626;margin-bottom:4px">出现逻辑</div>
-            <div style="font-size:12px;color:#5F6A7A;line-height:1.6">整组按钮随页面滚动统一出现/消失，使用 <code style="background:#EBEDF0;padding:1px 6px;border-radius:4px">ease-out</code> 曲线淡入。</div>
-          </div>
-          <div style="padding:12px 16px;background:#F5F7FA;border-radius:6px;border-left:3px solid #00B42A">
-            <div style="font-size:14px;font-weight:600;color:#262626;margin-bottom:4px">Hover 反馈</div>
-            <div style="font-size:12px;color:#5F6A7A;line-height:1.6">单个按钮 hover 时背景变为 <code style="background:#EBEDF0;padding:1px 6px;border-radius:4px">G1 #F5F7FA</code>，其余保持不变。</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ── 自定义位置 ── -->
-    <div class="sub-title" style="margin-top:20px">自定义位置</div>
-    <div style="background:#fff;border-radius:8px;padding:24px;box-shadow:var(--shadow-hover)">
-      <div style="font-size:13px;color:#5F6A7A;line-height:1.8;margin-bottom:16px">
-        BackTop 可以定义组件在页面中的显示位置。通过 <code style="background:#EBEDF0;padding:1px 6px;border-radius:4px">position</code> 属性自由控制按钮出现在页面的任意角落。
-      </div>
-      <!-- 位置选择器 + 演示区 -->
-      <div style="display:flex;gap:16px;align-items:stretch">
-        <!-- 左侧：位置控制面板 -->
-        <div style="flex:0 0 200px;padding:16px;background:#F5F7FA;border-radius:8px;display:flex;flex-direction:column;gap:12px">
-          <div style="font-size:14px;font-weight:600;color:#262626">选择位置</div>
-          <div data-bt-pos-grid style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px">
-            <button data-bt-pos="top-left" style="height:36px;border:1px solid #DFE2E8;border-radius:4px;background:#fff;cursor:pointer;font-size:10px;color:#5F6A7A;transition:all var(--motion-duration-fast) linear">左上</button>
-            <button data-bt-pos="top-center" style="height:36px;border:1px solid #DFE2E8;border-radius:4px;background:#fff;cursor:pointer;font-size:10px;color:#5F6A7A;transition:all var(--motion-duration-fast) linear">中上</button>
-            <button data-bt-pos="top-right" style="height:36px;border:1px solid #DFE2E8;border-radius:4px;background:#fff;cursor:pointer;font-size:10px;color:#5F6A7A;transition:all var(--motion-duration-fast) linear">右上</button>
-            <button data-bt-pos="center-left" style="height:36px;border:1px solid #DFE2E8;border-radius:4px;background:#fff;cursor:pointer;font-size:10px;color:#5F6A7A;transition:all var(--motion-duration-fast) linear">左中</button>
-            <button data-bt-pos="center-center" style="height:36px;border:1px solid #DFE2E8;border-radius:4px;background:#fff;cursor:pointer;font-size:10px;color:#5F6A7A;transition:all var(--motion-duration-fast) linear">居中</button>
-            <button data-bt-pos="center-right" style="height:36px;border:1px solid #DFE2E8;border-radius:4px;background:#fff;cursor:pointer;font-size:10px;color:#5F6A7A;transition:all var(--motion-duration-fast) linear">右中</button>
-            <button data-bt-pos="bottom-left" style="height:36px;border:1px solid #DFE2E8;border-radius:4px;background:#fff;cursor:pointer;font-size:10px;color:#5F6A7A;transition:all var(--motion-duration-fast) linear">左下</button>
-            <button data-bt-pos="bottom-center" style="height:36px;border:1px solid #DFE2E8;border-radius:4px;background:#fff;cursor:pointer;font-size:10px;color:#5F6A7A;transition:all var(--motion-duration-fast) linear">中下</button>
-            <button data-bt-pos="bottom-right" class="is-active" style="height:36px;border:1.5px solid #d68e10;border-radius:4px;background:#EFF6FF;cursor:pointer;font-size:10px;color:#d68e10;font-weight:600;transition:all var(--motion-duration-fast) linear">右下</button>
-          </div>
-          <div style="font-size:11px;color:#929AA6;line-height:1.5;margin-top:auto">
-            推荐放置在<strong style="color:#d68e10">右下角</strong>，符合用户操作习惯。
-          </div>
-        </div>
-        <!-- 右侧：实时预览区 -->
-        <div data-bt-pos-demo style="flex:1;position:relative;min-height:280px;background:linear-gradient(180deg,#F7FAFF 0%,#EBF3FF 100%);border-radius:8px;overflow:hidden">
-          <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(35,127,250,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(35,127,250,.06) 1px,transparent 1px);background-size:20px 20px"></div>
-          <!-- 模拟页面内容 -->
-          <div style="position:relative;z-index:1;padding:20px">
-            <div style="width:60%;height:12px;background:#DFE2E8;border-radius:4px;margin-bottom:10px"></div>
-            <div style="width:80%;height:10px;background:#EBEDF0;border-radius:4px;margin-bottom:8px"></div>
-            <div style="width:70%;height:10px;background:#EBEDF0;border-radius:4px;margin-bottom:8px"></div>
-            <div style="width:50%;height:10px;background:#EBEDF0;border-radius:4px;margin-bottom:16px"></div>
-            <div style="width:75%;height:10px;background:#EBEDF0;border-radius:4px;margin-bottom:8px"></div>
-            <div style="width:65%;height:10px;background:#EBEDF0;border-radius:4px"></div>
-          </div>
-          <!-- 可定位的 BackTop -->
-          <div data-bt-pos-btn style="position:absolute;z-index:2;display:flex;align-items:center;justify-content:center;transition:all .4s var(--motion-ease-out-back);bottom:16px;right:16px">
-            <div style="width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(31,39,51,.14);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform var(--motion-duration-mid) var(--motion-ease-out),box-shadow var(--motion-duration-mid) var(--motion-ease-out)">
-              <img src="assets/components/src/assets/backtop/返回顶部,是.svg" width="20" height="20" style="pointer-events:none">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ── 不同功能 ── -->
-    <div class="sub-title" style="margin-top:20px">不同功能</div>
-    <div style="background:#fff;border-radius:8px;padding:24px;box-shadow:var(--shadow-hover)">
-
-      <!-- 圆形一行 -->
-      <div style="display:flex;gap:12px;margin-bottom:12px;flex-wrap:wrap">
-        <!-- 返回顶部 -->
-        <img src="assets/components/src/assets/backtop/返回顶部,是.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="返回顶部">
-        <!-- 分享 -->
-        <img src="assets/components/src/assets/backtop/分享,是.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="分享">
-        <!-- 扫一扫 -->
-        <img src="assets/components/src/assets/backtop/扫一扫,是.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="扫一扫">
-        <!-- 上传 -->
-        <img src="assets/components/src/assets/backtop/上传,是.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="上传">
-        <!-- 设置 -->
-        <img src="assets/components/src/assets/backtop/设置,是.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="设置">
-        <!-- 收藏 -->
-        <img src="assets/components/src/assets/backtop/收藏,是.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="收藏">
-        <!-- 消息 -->
-        <img src="assets/components/src/assets/backtop/消息,是.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="消息">
-      </div>
-
-      <!-- 圆角矩形一行 -->
-      <div style="display:flex;gap:12px;flex-wrap:wrap">
-        <!-- 返回顶部 -->
-        <img src="assets/components/src/assets/backtop/返回顶部,否.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="返回顶部">
-        <!-- 分享 -->
-        <img src="assets/components/src/assets/backtop/分享,否.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="分享">
-        <!-- 扫一扫 -->
-        <img src="assets/components/src/assets/backtop/扫一扫,否.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="扫一扫">
-        <!-- 上传 -->
-        <img src="assets/components/src/assets/backtop/上传,否.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="上传">
-        <!-- 设置 -->
-        <img src="assets/components/src/assets/backtop/设置,否.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="设置">
-        <!-- 收藏 -->
-        <img src="assets/components/src/assets/backtop/收藏,否.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="收藏">
-        <!-- 消息 -->
-        <img src="assets/components/src/assets/backtop/消息,否.svg" width="40" height="40" style="box-shadow:0 2px 8px rgba(31,39,51,0.14)" title="消息">
-      </div>
-
-    </div>
-    <!-- 组合用法 + 自定义位置 交互脚本 -->
-    <script id="bt-combo-pos-interactions">
-    (function() {
-      /* ── 组合用法：hover 卡片时按钮组淡入 ── */
-      var comboCards = document.querySelectorAll('[data-bt-combo]');
-      comboCards.forEach(function(combo) {
-        var card = combo.closest('.ds-bt-card');
-        if (!card) return;
-        card.addEventListener('mouseenter', function() {
-          combo.style.opacity = '1';
-          combo.style.transform = 'translateY(0)';
-        });
-        card.addEventListener('mouseleave', function() {
-          combo.style.opacity = '0';
-          combo.style.transform = 'translateY(16px)';
-        });
-      });
-      /* 组合按钮单项 hover */
-      document.querySelectorAll('[data-bt-combo-item]').forEach(function(item) {
-        item.addEventListener('mouseenter', function() { this.style.background = '#F5F7FA'; });
-        item.addEventListener('mouseleave', function() { this.style.background = '#fff'; });
-      });
-
-      /* ── 自定义位置：点击 9 宫格移动 BackTop ── */
-      var posMap = {
-        'top-left':      { top: '16px', left: '16px', bottom: 'auto', right: 'auto' },
-        'top-center':    { top: '16px', left: '50%', bottom: 'auto', right: 'auto', transform: 'translateX(-50%)' },
-        'top-right':     { top: '16px', right: '16px', bottom: 'auto', left: 'auto' },
-        'center-left':   { top: '50%', left: '16px', bottom: 'auto', right: 'auto', transform: 'translateY(-50%)' },
-        'center-center': { top: '50%', left: '50%', bottom: 'auto', right: 'auto', transform: 'translate(-50%,-50%)' },
-        'center-right':  { top: '50%', right: '16px', bottom: 'auto', left: 'auto', transform: 'translateY(-50%)' },
-        'bottom-left':   { bottom: '16px', left: '16px', top: 'auto', right: 'auto' },
-        'bottom-center': { bottom: '16px', left: '50%', top: 'auto', right: 'auto', transform: 'translateX(-50%)' },
-        'bottom-right':  { bottom: '16px', right: '16px', top: 'auto', left: 'auto' }
-      };
-      document.querySelectorAll('[data-bt-pos]').forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          var pos = btn.dataset.btPos;
-          var posBtn = document.querySelector('[data-bt-pos-btn]');
-          if (!posBtn) return;
-          /* 更新按钮高亮 */
-          document.querySelectorAll('[data-bt-pos]').forEach(function(b) {
-            b.style.border = '1px solid #DFE2E8';
-            b.style.background = '#fff';
-            b.style.color = '#5F6A7A';
-            b.style.fontWeight = '400';
-          });
-          btn.style.border = '1.5px solid #d68e10';
-          btn.style.background = '#EFF6FF';
-          btn.style.color = '#d68e10';
-          btn.style.fontWeight = '600';
-          /* 移动 BackTop */
-          var p = posMap[pos];
-          if (!p) return;
-          posBtn.style.top = p.top || 'auto';
-          posBtn.style.left = p.left || 'auto';
-          posBtn.style.bottom = p.bottom || 'auto';
-          posBtn.style.right = p.right || 'auto';
-          posBtn.style.transform = p.transform || 'none';
-        });
-      });
-    })();
-    </script>
   </section>
 
 
@@ -19414,7 +18830,7 @@ var DS_SPEC_CURRENT_TARGET = null;
 
 function isStaticShowcaseContainer(el) {
   if (!el || !el.matches) return false;
-  if (el.matches('.font-scale,.btn-grid,.icon-grid-card,.showcase-subgroup,.oula-live-demo,.oula-live-demo .ant-card')) return true;
+  if (el.matches('.font-scale,.btn-grid,.icon-grid-card,.oula-live-demo,.oula-live-demo .ant-card')) return true;
   if (!el.matches('.section div[style*="border-radius"][style*="padding"]')) return false;
   if (el.matches('[role]:not([role="button"]),[tabindex="-1"],[draggable="true"],.clickable-card,.ds-live-trigger,.ds-collapse-header,.ds-tree-row,.tf-row,[data-nav-mutual-item],[data-segment-item]')) return false;
   const style = el.getAttribute('style');
@@ -27738,7 +27154,6 @@ function showMotionToast() {
 #statistic .tp-smart-select.is-open .tp-smart-select-trigger{border-color:#d68e10;box-shadow:0 0 0 2px rgba(35,127,250,.08)}
 #statistic .tp-smart-select.is-open .tp-smart-select-trigger:after{top:14px;transform:rotate(225deg)}
 #statistic .tp-smart-select-menu{position:absolute;z-index:1000;left:0;right:0;top:36px;padding:4px;border:1px solid #E5E8ED;border-radius:6px;background:#FFF;box-shadow:0 8px 24px rgba(31,39,51,.14);opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .14s,transform .14s,visibility .14s}
-#statistic .tp-imported-pies .tp-smart-select-menu{max-height:260px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
 #statistic .tp-smart-select.is-open .tp-smart-select-menu{opacity:1;visibility:visible;transform:translateY(0)}
 #statistic .tp-smart-select-option{display:flex;align-items:center;width:100%;height:32px;padding:0 8px;border:0;border-radius:4px;background:#FFF;color:#262626;font-size:14px;text-align:left;cursor:pointer}
 #statistic .tp-smart-select-option:hover{background:#F0F7FF;color:#d68e10}
@@ -28206,7 +27621,7 @@ function showMotionToast() {
 }());
 </script>
 
-<script src="assets/components/south-cascader-interactive.js?v=23"></script>
+<script src="assets/components/south-cascader-interactive.js?v=24"></script>
 <script>
 /* 修复级联选择器 trigger 子元素被外部脚本清除的问题 */
 (function(){
@@ -29298,7 +28713,7 @@ function showMotionToast() {
     section.dataset.oa2Mounted = "true";
     var choices = ["智慧办公", "账户管理", "流程审批", "数据报表", "消息中心"];
     section.innerHTML =
-      '<h2 class="ds-section-title">⌄ 选择器 Select</h2>' +
+      '<h2 class="ds-section-title"><svg class="hiui" aria-hidden="true"><use href="#hiui-direction-down"/></svg>选择器 Select</h2>' +
       '<div class="oa2-demo">' +
         '<div class="oa2-toolbar">' +
           '<span class="oa2-toolbar-label">尺寸</span>' +
@@ -30419,10 +29834,8 @@ function showMotionToast() {
       }
 
       function fileIcon(item) {
-        var src = /\.pdf$/i.test(item.name)
-          ? 'assets/components/src/assets/icons/color/办公/pdf.svg'
-          : (/\.zip$/i.test(item.name) ? 'assets/components/src/assets/icons/color/办公/zip.svg' : 'assets/components/src/assets/icons/color/办公/word.svg');
-        return '<img class="ds-upload-file-icon" src="' + src + '" alt="">';
+        var type = /\.pdf$/i.test(item.name) ? 'pdf' : /\.zip$/i.test(item.name) ? 'zip' : 'word';
+        return '<svg class="hiui ds-upload-file-icon is-' + type + '" aria-hidden="true"><use href="#hiui-file-file-' + type + '"/></svg>';
       }
 
       function photoIcon(item) {
@@ -30457,9 +29870,9 @@ function showMotionToast() {
           return '<span>' + item.progress + '%</span><button class="ds-upload-action is-muted is-icon" type="button" data-upload-remove data-tip="取消" aria-label="取消上传">' + actionIcon('cancel') + '</button>';
         }
         if (item.status === 'error') {
-          return '<button class="ds-upload-action is-retry" type="button" data-upload-retry>重试</button><button class="ds-upload-action is-danger is-icon" type="button" data-upload-remove data-tip="删除" aria-label="删除">' + actionIcon('trash') + '</button><span class="ds-upload-state-icon is-error" data-tip="上传失败" tabindex="0"><img src="assets/components/src/assets/icons/close-circle-filled-red.svg" alt=""></span>';
+          return '<button class="ds-upload-action is-retry" type="button" data-upload-retry>重试</button><button class="ds-upload-action is-danger is-icon" type="button" data-upload-remove data-tip="删除" aria-label="删除">' + actionIcon('trash') + '</button><span class="ds-upload-state-icon is-error" data-tip="上传失败" tabindex="0"><svg class="hiui" aria-hidden="true"><use href="#hiui-alert-close-circle"/></svg></span>';
         }
-        return '<button class="ds-upload-action is-danger is-icon" type="button" data-upload-remove data-tip="删除" aria-label="删除">' + actionIcon('trash') + '</button><span class="ds-upload-state-icon is-success" data-tip="上传成功" tabindex="0"><img src="assets/components/src/assets/icons/check-circle-filled-green.svg" alt=""></span>';
+        return '<button class="ds-upload-action is-danger is-icon" type="button" data-upload-remove data-tip="删除" aria-label="删除">' + actionIcon('trash') + '</button><span class="ds-upload-state-icon is-success" data-tip="上传成功" tabindex="0"><svg class="hiui" aria-hidden="true"><use href="#hiui-alert-check-circle"/></svg></span>';
       }
 
       function renderType(type) {
@@ -32041,9 +31454,9 @@ function showMotionToast() {
           return '<span class="ds-upload-batch-row-status is-status-uploading"><span class="ds-upload-batch-spinner" aria-hidden="true"></span>上传中 ' + item.progress + '%</span>';
         }
         if (item.status === 'error') {
-          return '<span class="ds-upload-batch-row-status is-status-error"><img class="ds-upload-status-icon" src="assets/components/src/assets/icons/close-circle-filled-red.svg" alt="">上传失败</span>';
+          return '<span class="ds-upload-batch-row-status is-status-error"><svg class="hiui ds-upload-status-icon" aria-hidden="true"><use href="#hiui-alert-close-circle"/></svg>上传失败</span>';
         }
-        return '<span class="ds-upload-batch-row-status is-status-success"><img class="ds-upload-status-icon" src="assets/components/src/assets/icons/check-circle-filled-green.svg" alt="">上传成功</span>';
+        return '<span class="ds-upload-batch-row-status is-status-success"><svg class="hiui ds-upload-status-icon" aria-hidden="true"><use href="#hiui-alert-check-circle"/></svg>上传成功</span>';
       }
 
       function rowActions(item) {
@@ -32071,7 +31484,7 @@ function showMotionToast() {
       var emptyPhotoSvg = '<svg viewBox="0 0 48 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="4" width="32" height="24" rx="2" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 2"/><circle cx="17" cy="13" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M8 22l9-7 7 5 6-4 10 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
       var loadingIconSvg = '<svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 12.25A5.25 5.25 0 1 0 7 1.75a.875.875 0 0 1 0-1.75A7 7 0 1 1 0 7a.875.875 0 0 1 1.75 0A5.25 5.25 0 0 0 7 12.25Z" fill="currentColor"/><path d="M14 7a7 7 0 0 0-7-7 .875.875 0 0 1 0-1.75 8.75 8.75 0 0 1 8.75 8.75.875.875 0 0 1-1.75 0Z" fill="currentColor" opacity=".3"/></svg>';
-      var errorIconSvg = '<svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="8" cy="8" r="7" fill="#F53F3F"/><path d="M8 4.5v4" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="11" r=".75" fill="#fff"/></svg>';
+      var errorIconSvg = '<svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="8" cy="8" r="7" fill="var(--ant-color-error)"/><path d="M8 4.5v4" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="11" r=".75" fill="#fff"/></svg>';
 
       var eyeIconSvg = '<svg class="hiui"><use href="#hiui-common-picture"/></svg>';
       var trashIconSvg = '<svg class="hiui"><use href="#hiui-edit-delete-20"/></svg>';
@@ -33034,18 +32447,6 @@ function showMotionToast() {
 <script id="tp-exact-source-chart-interactions">
 (function(){
   var root=document.querySelector('#statistic'); if(!root) return;
-  var pieFilterLabels=['选择年龄统计时间','选择司龄统计时间','选择学历统计时间','选择性别统计时间'];
-  var pieFilterPeriods=['全部时间'].concat(Array.from({length:29},function(_,index){return (2026-index)+'/05'}));
-  Array.prototype.slice.call(root.querySelectorAll('.tp-imported-pies .pie-card')).forEach(function(card,index){
-    var nativeSelect=card.querySelector('.pie-head select');if(!nativeSelect)return;
-    var wrap=document.createElement('div'),trigger=document.createElement('button'),menu=document.createElement('div');
-    wrap.className='tp-smart-select';trigger.type='button';trigger.className='tp-smart-select-trigger';
-    trigger.textContent=pieFilterPeriods[0];trigger.setAttribute('aria-label',pieFilterLabels[index]||'选择统计时间');trigger.setAttribute('aria-haspopup','listbox');trigger.setAttribute('aria-expanded','false');
-    menu.className='tp-smart-select-menu';menu.setAttribute('role','listbox');menu.setAttribute('aria-label',pieFilterLabels[index]||'选择统计时间');
-    pieFilterPeriods.forEach(function(label,optionIndex){var option=document.createElement('button');option.type='button';option.className='tp-smart-select-option'+(optionIndex===0?' is-selected':'');option.textContent=label;option.setAttribute('role','option');option.setAttribute('aria-selected',optionIndex===0?'true':'false');option.addEventListener('click',function(e){e.stopPropagation();trigger.textContent=label;card.dataset.filterPeriod=label;Array.prototype.slice.call(menu.children).forEach(function(x){var selected=x===option;x.classList.toggle('is-selected',selected);x.setAttribute('aria-selected',selected?'true':'false')});wrap.classList.remove('is-open');trigger.setAttribute('aria-expanded','false')});menu.appendChild(option)});
-    trigger.addEventListener('click',function(e){e.stopPropagation();var opening=!wrap.classList.contains('is-open');Array.prototype.slice.call(root.querySelectorAll('.tp-smart-select.is-open')).forEach(function(x){x.classList.remove('is-open');var b=x.querySelector('.tp-smart-select-trigger');if(b)b.setAttribute('aria-expanded','false')});wrap.classList.toggle('is-open',opening);trigger.setAttribute('aria-expanded',opening?'true':'false')});
-    wrap.append(trigger,menu);nativeSelect.replaceWith(wrap);
-  });
   var gradeNativeSelect=root.querySelector('.tp-source .grade-date');
   if(gradeNativeSelect){
     var selectedDate=new Date(2024,11,12),viewDate=new Date(2024,11,1),minDate=new Date(1998,2,6),maxDate=new Date();
@@ -33162,29 +32563,6 @@ function showMotionToast() {
 <script src="vendor/antd.min.js"></script>
 <script src="vendor/antd-zh-cn.js"></script>
 <script src="vendor/icons.min.js"></script>
-<script src="oula-showcase.js"></script>
-<script>
-  function groupShowcaseSpecimens(root) {
-    const headingSelector = '.main .section .sub-title, .main .chart-palette h4';
-    const headings = root.querySelectorAll(headingSelector);
-    for (const heading of headings) {
-      if (heading.hidden || heading.style.display === 'none' || heading.parentElement.classList.contains('showcase-subgroup')) continue;
-      const content = heading.nextElementSibling;
-      if (!content || content.style.display === 'none' || content.matches('h1,h2,h3,h4,h5,h6,.sub-title,script,style,hr,.section,[hidden]')) continue;
-      const panel = root.createElement('div');
-      panel.className = 'showcase-subgroup';
-      heading.before(panel);
-      panel.append(heading);
-      if (content.matches('div.ds-live-panel')) {
-        panel.append(...content.childNodes);
-        content.remove();
-      } else {
-        content.classList.add('showcase-subgroup-body');
-        panel.append(content);
-      }
-    }
-  }
-  window.addEventListener('load', () => requestAnimationFrame(() => groupShowcaseSpecimens(document)), { once: true });
-</script>
+<script src="oula-showcase.js?v=message-modal"></script>
 </body>
 </html>

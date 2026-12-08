@@ -421,30 +421,67 @@
     ['error', '操作失败', '保存失败，请稍后重试。']
   ];
 
-  function ModalDemo({ messages = false }) {
+  const messageModalTypes = [
+    ['info', '信息', 'InfoCircleFilled', '概括描述需要用户做的事情', '提示类消息弹窗，常用于消息提示、确认信息和提交内容。'],
+    ['success', '成功', 'CheckCircleFilled', '操作成功', '操作已完成。'],
+    ['warning', '提醒', 'ExclamationCircleFilled', '概括描述需要用户做的事情', '一般用于二次确认，或者重要信息告知，只需要用户做是否操作的时候，标题要概括一下核心内容。'],
+    ['error', '错误', 'CloseCircleFilled', '确认删除吗？', '一般用于危险操作的二次确认，按钮使用危险按钮。']
+  ];
+
+  function MessageModalDemo() {
     const [current, setCurrent] = useState(null);
+    const [open, setOpen] = useState(false);
     const [withBody, setWithBody] = useState(true);
-    const close = () => setCurrent(null);
-    const types = messages
-      ? [['info', '信息提示'], ['warning', '确认操作'], ['danger', '删除确认']]
-      : [['input', '操作配置'], ['tabs', '标签页弹窗'], ['workflow', '流程处理']];
-    const title = types.find(([key]) => key === current)?.[1];
+    const close = () => setOpen(false);
+    const [type, , glyph, title, description] = current || messageModalTypes[0];
+    const danger = type === 'error';
+    const titleIcon = danger ? 'ExclamationCircleFilled' : glyph;
+    const titleTone = danger ? 'warning' : type;
+
     return stack(
-      line(...types.map(([key, label]) => h(Button, { key, onClick: () => setCurrent(key) }, label)),
-        messages && h(Checkbox, { checked: withBody, onChange: e => setWithBody(e.target.checked) }, '显示说明')),
+      line(...messageModalTypes.map(item => h(Button, {
+        key: item[0],
+        type: 'text',
+        className: 'oula-message-modal-trigger',
+        onClick: () => {
+          setCurrent(item);
+          setOpen(true);
+        }
+      }, h('span', { style: { color: 'var(--ant-color-' + item[0] + ')' }, 'aria-hidden': true }, icon(item[2])), item[1])),
+      h(Checkbox, { checked: withBody, onChange: e => setWithBody(e.target.checked) }, '显示说明')),
       h(Modal, {
-        open: current !== null, title, onCancel: close, onOk: close,
-        okText: current === 'danger' ? '删除' : '确定', cancelText: '取消'
+        open, onCancel: close, onOk: close, closable: false, width: 444,
+        className: 'oula-message-modal',
+        title: h('span', { className: 'oula-message-modal-title' },
+          h('span', { style: { color: 'var(--ant-color-' + titleTone + ')' }, 'aria-hidden': true }, icon(titleIcon)),
+          title),
+        okText: danger ? '删除' : '确定', cancelText: '取消',
+        okButtonProps: danger ? { danger: true, className: 'oula-message-modal-danger' } : undefined
+      }, withBody && h('p', { className: 'oula-message-modal-copy' }, description))
+    );
+  }
+
+  function ModalDemo() {
+    const [current, setCurrent] = useState(null);
+    const close = () => setCurrent(null);
+    const types = [['input', '操作配置'], ['tabs', '标签页弹窗'], ['workflow', '流程处理']];
+    const title = types.find(([key]) => key === current)?.[1];
+    const tabbed = current === 'tabs';
+    return stack(
+      line(...types.map(([key, label]) => h(Button, { key, onClick: () => setCurrent(key) }, label))),
+      h(Modal, {
+        open: current !== null, title: tabbed ? undefined : title, onCancel: close, onOk: close,
+        className: tabbed ? 'oula-tabbed-modal' : undefined,
+        width: tabbed ? 560 : undefined,
+        cancelButtonProps: tabbed ? { type: 'default' } : undefined,
+        okText: '确定', cancelText: '取消'
       },
-      messages && (withBody
-        ? h(Alert, { type: current === 'danger' ? 'error' : current, showIcon: true,
-            title: current === 'danger' ? '确认删除这条示例记录？' : '请确认是否继续操作。',
-            description: current === 'danger' ? '删除后将无法恢复。' : '请核对信息后点击确定。' })
-        : h('span', null, current === 'danger' ? '确认删除这条示例记录？' : '是否继续操作？')),
       current === 'input' && field('名称', h(Input, { placeholder: '请输入名称', allowClear: true })),
-      current === 'tabs' && h(Tabs, { items: [
-        { key: 'basic', label: '基本信息', children: field('名称', h(Input, { placeholder: '请输入名称' })) },
-        { key: 'settings', label: '配置说明', children: '设置申请所需信息。' }
+      tabbed && h(Tabs, { 'aria-label': '标签页弹窗', items: [
+        { key: 'first', label: '标题一', children: h('p', { className: 'oula-tabbed-modal-copy' },
+          '内容区域距离上下左右边距16px，根据内容自适应，最大不能超过屏幕高度的80%，最小高度不小于两行内容') },
+        { key: 'second', label: '标题二', children: h('p', { className: 'oula-tabbed-modal-copy' },
+          '设置申请所需信息。') }
       ] }),
       current === 'workflow' && stack(
         field('处理方式', h(Radio.Group, { options: ['驳回', '转办', '分发'], defaultValue: '转办' })),
@@ -476,7 +513,16 @@
       ))),
       field('带说明卡片', stack(...feedback.map(([type, title, description]) =>
         h(Alert, { key: type, type, title, description, showIcon: true, closable: true,
-          action: h(Button, { type: 'link', onClick: () => setDetails([title, description]) }, '查看详情') })
+          className: 'oula-alert-card',
+          action: h(Button, {
+            type: 'default',
+            className: 'oula-alert-details',
+            style: {
+              '--alert-action-color': 'var(--ant-color-' + type + ')',
+              '--alert-action-active': 'var(--ant-color-' + type + '-active)'
+            },
+            onClick: () => setDetails([title, description])
+          }, '查看详情') })
       ))),
       h(Modal, { open: !!details, title: details?.[0], onCancel: () => setDetails(null),
         onOk: () => setDetails(null), cancelButtonProps: { style: { display: 'none' } } }, details?.[1])
@@ -615,7 +661,7 @@
     list: ListDemo,
     table: TableDemo,
     modal: ModalDemo,
-    'modal-msg': () => h(ModalDemo, { messages: true }),
+    'modal-msg': MessageModalDemo,
     notification: () => h(FeedbackDemo, { notice: true }),
     message: FeedbackDemo,
     alert: AlertDemo,

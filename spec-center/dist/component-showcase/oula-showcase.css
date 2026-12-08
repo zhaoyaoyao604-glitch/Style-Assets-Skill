@@ -481,3 +481,124 @@ body { background: var(--color-bg-page); color: var(--color-text-strong); }
 
 #statistic .oula-stat-select { margin: 0; }
 #statistic .oula-stat-select .ant-select { width: 100%; }
+
+#alert .oula-alert-card :is(.ant-alert-title, .ant-alert-message) {
+  font-weight: 700;
+}
+
+#alert .oula-alert-card .oula-alert-details.ant-btn {
+  background: transparent !important;
+  border-color: var(--alert-action-color) !important;
+  color: var(--alert-action-color) !important;
+  box-shadow: none;
+}
+
+#alert .oula-alert-card .oula-alert-details.ant-btn:is(:hover, :focus-visible, :active) {
+  background: transparent !important;
+  border-color: var(--alert-action-active) !important;
+  color: var(--alert-action-active) !important;
+}
+
+.oula-tabbed-modal :is(.ant-modal-container, .ant-modal-content) {
+  display: flex;
+  flex-direction: column;
+  max-height: 80vh;
+  padding: 0;
+}
+
+.oula-tabbed-modal .ant-modal-body {
+  min-height: 0;
+  overflow: auto;
+  padding: 0 var(--space-base);
+}
+
+.oula-tabbed-modal .ant-tabs-nav {
+  margin: 0;
+  padding-inline-end: var(--space-3xl);
+}
+
+.oula-tabbed-modal .ant-tabs-nav::before {
+  border: 0;
+}
+
+.oula-tabbed-modal .ant-tabs-tab {
+  color: var(--neutral-mid);
+  font-size: 16px;
+}
+
+.oula-tabbed-modal .ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: var(--neutral-dark);
+  font-weight: 600;
+}
+
+.oula-tabbed-modal .ant-tabs-ink-bar {
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: var(--color-primary-6);
+}
+
+.oula-tabbed-modal-copy {
+  box-sizing: border-box;
+  min-height: calc(2lh + 2 * var(--space-base));
+  margin: 0;
+  padding-block: var(--space-base);
+  color: var(--neutral-mid);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.oula-tabbed-modal .ant-modal-footer {
+  margin: 0;
+  padding: 12px var(--space-base);
+}
+
+.oula-tabbed-modal .ant-modal-footer .ant-btn {
+  min-width: 76px;
+  height: 36px;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+#modal-msg .oula-message-modal-trigger.ant-btn {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  height: auto;
+  min-width: 48px;
+  padding: 6px 8px;
+  color: var(--neutral-dark);
+}
+
+.oula-message-modal-trigger .anticon,
+.oula-message-modal-title .anticon {
+  font-size: 20px;
+}
+
+.oula-message-modal-title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-weight: 500;
+}
+
+.oula-message-modal-copy {
+  margin: 0;
+  padding-inline-start: 36px;
+  color: var(--neutral-mid);
+  line-height: 1.6;
+}
+
+.ant-modal.oula-message-modal .ant-modal-footer .oula-message-modal-danger.ant-btn-primary {
+  background: var(--ant-color-error) !important;
+  color: var(--neutral-white) !important;
+  box-shadow: none;
+}
+
+.ant-modal.oula-message-modal .ant-modal-footer .oula-message-modal-danger.ant-btn-primary:hover {
+  background: var(--ant-color-error-hover) !important;
+}
+
+.ant-modal.oula-message-modal .ant-modal-footer .oula-message-modal-danger.ant-btn-primary:active {
+  background: var(--ant-color-error-active) !important;
+}

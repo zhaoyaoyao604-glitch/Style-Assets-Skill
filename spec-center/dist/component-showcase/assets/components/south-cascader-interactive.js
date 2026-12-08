@@ -81,18 +81,20 @@
       "#cascader .sf-cascader-search input::placeholder{color:#BFBFBF}",
       "#cascader .sf-cascader-search:focus-within input{color:#262626}",
 
-      /* ── 列容器 ── */
+      /* ── 列与搜索结果共用选项尺寸和间距 ── */
+      "#cascader .sf-cascader-popup{--cascader-option-height:var(--space-2xl,32px);--cascader-option-gap:var(--space-xs,4px);--cascader-menu-padding:var(--space-sm,8px)}",
+      "#cascader :is(.sf-cascader-column,.sf-cascader-results){display:flex;flex-direction:column;gap:var(--cascader-option-gap);padding:var(--cascader-menu-padding) 0}",
       "#cascader .sf-cascader-columns{display:flex}",
-      "#cascader .sf-cascader-column{flex:0 0 140px;width:140px;overflow-y:auto;overflow-x:hidden;padding:8px 0;border-right:1px solid color-mix(in srgb,var(--neutral-border,#D9D9D9) 50%,white)}",
+      "#cascader .sf-cascader-column{flex:0 0 140px;width:140px;overflow-y:auto;overflow-x:hidden;border-right:1px solid color-mix(in srgb,var(--neutral-border,#D9D9D9) 50%,white)}",
       "#cascader .sf-cascader-column:last-child{border-right:0}",
       "#cascader .sf-cascader-column--empty{display:flex;align-items:center;justify-content:center}",
       "#cascader .sf-cascader-empty-hint{color:#BFBFBF;font-size:13px;user-select:none}",
       "#cascader .sf-cascader-column::-webkit-scrollbar{width:4px}",
       "#cascader .sf-cascader-column::-webkit-scrollbar-thumb{background:var(--neutral-border,#D9D9D9);border-radius:2px}",
 
-      /* ── 选项行（外32px，内24px 圆角4 内嵌高亮，匹配设计稿） ── */
-      "#cascader .sf-cascader-row{display:flex;align-items:center;width:100%;height:32px;padding:4px 8px;border:0;background:transparent;color:#595959;font:inherit;font-size:14px;font-weight:400;text-align:left;cursor:pointer;box-sizing:border-box}",
-      "#cascader .sf-cascader-row-inner{display:flex;align-items:center;gap:8px;flex:1;min-width:0;height:24px;padding:2px 8px;border-radius:4px;transition:background 80ms}",
+      /* ── 选项高亮覆盖整行 ── */
+      "#cascader .sf-cascader-row{display:flex;align-items:center;width:100%;height:var(--cascader-option-height);flex:none;padding:0 var(--cascader-menu-padding);border:0;background:transparent;color:#595959;font:inherit;font-size:14px;font-weight:400;line-height:22px;text-align:left;cursor:pointer;box-sizing:border-box}",
+      "#cascader .sf-cascader-row-inner{display:flex;align-items:center;gap:8px;flex:1;min-width:0;height:100%;padding:0 var(--cascader-menu-padding);border-radius:4px;transition:background 80ms}",
       "#cascader .sf-cascader-row:hover .sf-cascader-row-inner{background:var(--neutral-bg-light,#F5F5F5)}",
       "#cascader .sf-cascader-row.is-active{color:#262626;font-weight:500}",
       "#cascader .sf-cascader-row:is(.is-active,.is-selected) .sf-cascader-row-inner{background:var(--color-primary-1,#FFFAE6);color:var(--color-primary-8,#8A4E00)}",
@@ -110,13 +112,13 @@
 
       "#cascader .sf-cascader-row:active .sf-cascader-row-inner,#cascader .sf-cascader-selectall:active{background:var(--neutral-border-light,#E5E5E5)}",
       /* ── 搜索结果 ── */
-      "#cascader .sf-cascader-results{max-height:192px;overflow:auto}",
+      "#cascader .sf-cascader-results{box-sizing:border-box;max-height:calc(6 * var(--cascader-option-height) + 5 * var(--cascader-option-gap) + 2 * var(--cascader-menu-padding));overflow:auto}",
       "#cascader .sf-cascader-empty{padding:24px 12px;color:#929AA6;text-align:center;font-size:13px}",
 
       /* ── 底部全选栏（多选，MasterGo：分割线#EBEDF0 + 复选框全选行） ── */
       "#cascader .sf-cascader-footer{display:flex;flex-direction:column;gap:8px;padding:0 8px 8px}",
       "#cascader .sf-cascader-divider{height:1px;background:#F5F6F8;flex:0 0 auto}",
-      "#cascader .sf-cascader-selectall{display:flex;align-items:center;gap:8px;height:24px;padding:0 8px;border:0;border-radius:4px;background:transparent;color:#595959;font:inherit;font-size:14px;text-align:left;cursor:pointer;transition:background 80ms}",
+      "#cascader .sf-cascader-selectall{display:flex;align-items:center;gap:8px;height:var(--cascader-option-height);padding:0 var(--cascader-menu-padding);border:0;border-radius:4px;background:transparent;color:#595959;font:inherit;font-size:14px;line-height:22px;text-align:left;cursor:pointer;transition:background 80ms}",
       "#cascader .sf-cascader-selectall:hover{background:var(--neutral-bg-light,#F5F5F5)}",
       "#cascader .sf-cascader-count{margin-left:auto;flex:0 0 auto;color:#929AA6;font-size:12px}",
 
